@@ -91,6 +91,7 @@ def sector_frame(px, members: pd.DataFrame, stocks: pd.DataFrame, bench, cfg):
         row["holds"] = float(st["holds_low"].mean())
         row["rs_high"] = float(st["rs_new_high"].mean())
         row["rs_high_n"] = int(st["rs_new_high"].sum())
+        row["dv"] = float(st["dollar_vol"].sum())  # 成員 20 日平均成交額總和，熱力圖格仔大細用
         rows.append(row)
         series[ind] = idx / spy
     return pd.DataFrame(rows).set_index("id"), series
@@ -150,7 +151,7 @@ def run_all(px, uni: pd.DataFrame, cfg, bench):
             "rel": {n: round(float(sec.at[ind, f"rel_{n}"]), 4)
                     for n in cfg["lookbacks"] + [cfg["long_lookback"]]},
             "breadth": round(sec.at[ind, "breadth"], 3), "holds": round(sec.at[ind, "holds"], 3),
-            "rs_high": round(sec.at[ind, "rs_high"], 3), "rs_high_n": int(sec.at[ind, "rs_high_n"]),
+            "rs_high": round(sec.at[ind, "rs_high"], 3), "rs_high_n": int(sec.at[ind, "rs_high_n"]), "dv": round(float(sec.at[ind, "dv"]) / 1e6, 1),
             "rs_series": [None if np.isnan(x) else float(x) for x in s.values],
         })
 

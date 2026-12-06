@@ -29,6 +29,9 @@ h1{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
 .demo{background:var(--accent-soft);color:var(--text-2);border:1px solid var(--line-strong);border-radius:10px;padding:8px 12px;margin-bottom:14px;font-size:13px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px}
 .card h2{font-size:17px;margin:0 0 12px;font-weight:700;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.h-ctl{justify-content:space-between;align-items:center}
+.showctl{display:inline-flex;align-items:center;gap:8px;font-weight:400}
+.showctl .seg button,#hmn button{min-width:40px;padding:5px 10px;font-size:13px}
 .card h2 .sub{font-weight:400;color:var(--text-3);font-size:13px}
 /* 市況 */
 .regime{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
@@ -54,6 +57,18 @@ h1{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
 .lbl{color:var(--text-2);font-size:13px}
 
 /* 資金流入 */
+.hm{position:relative;height:340px;border-radius:8px;overflow:hidden;background:var(--bg)}
+.hm .t{position:absolute;padding:6px 7px;border:2px solid var(--bg);border-radius:6px;overflow:hidden;cursor:pointer;color:#fff;
+  display:flex;flex-direction:column;justify-content:flex-start;gap:1px;line-height:1.2}
+.hm .t:hover{outline:2px solid #fff;outline-offset:-2px;z-index:2}
+.hm .t b{font-size:13px;font-weight:700}
+.hm .t i{font-style:normal;font-size:11px;opacity:.8}
+.hm .t span{font-size:13px;font-weight:700}
+.hm .t.sm b{font-size:11.5px}.hm .t.sm i{display:none}
+.hm .t.xs{padding:3px}.hm .t.xs b,.hm .t.xs i{display:none}.hm .t.xs span{font-size:11px}
+.hm-legend{display:flex;align-items:center;gap:8px;justify-content:center;margin-top:8px;font-size:12px;color:var(--text-3)}
+.hm-scale{width:160px;height:8px;border-radius:4px;background:linear-gradient(90deg,#b3261e,#5a2320,#2a2f2c,#145c32,#1aa64f)}
+@media (max-width:600px){.hm{height:340px}}
 .inflow{display:flex;gap:8px;flex-wrap:wrap}
 .inflow button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 10px;font:inherit;color:var(--text);cursor:pointer;text-align:left}
 .inflow button:hover{border-color:var(--accent)}
@@ -61,7 +76,13 @@ h1{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
 
 /* 板塊卡片列 */
 .grid-head{display:none}
-.group-h{font-size:13px;color:var(--text-3);font-weight:600;padding:14px 4px 6px}
+.group-h{font-size:14px;color:var(--text-2);font-weight:650;padding:16px 4px 8px;display:flex;align-items:center;gap:6px}
+.name .title{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px}
+.grp{font-size:13px;font-weight:600;color:var(--text-2)}
+.dot{color:var(--text-3)}
+.gnum{flex:none;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700}
+details.rest{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+details.rest summary{cursor:pointer;color:var(--text-2);font-weight:600;padding:6px 4px 10px}
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n s" "m m" "t t";gap:8px 12px;
   padding:12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer;background:var(--surface)}
 .row:hover{border-color:var(--line-strong)}
@@ -84,6 +105,12 @@ h1{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
 .tops{display:flex;gap:6px;flex-wrap:wrap}
 .tk{display:inline-block;font-size:13px;font-weight:600;padding:3px 9px;border-radius:7px;border:1px solid var(--line-strong);text-decoration:none;white-space:nowrap}
 .tk:hover{border-color:var(--accent);color:var(--accent)}
+.info{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;
+  border:1px solid var(--text-3);color:var(--text-3);font-size:10px;font-weight:700;font-style:normal;line-height:1;
+  margin-left:4px;cursor:help;vertical-align:1px;user-select:none;flex:none}
+.info:hover,.info:focus{border-color:var(--accent);color:var(--accent);outline:none}
+.tip.box{max-width:280px;white-space:normal;line-height:1.45;font-size:12.5px;padding:8px 10px}
+.en{font-size:12.5px;font-weight:400;color:var(--text-3)}
 .etf{color:var(--text-3);text-decoration:none;border-bottom:1px dotted var(--text-3)}
 
 /* 展開詳情 */
@@ -95,7 +122,8 @@ h1{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
 .dfacts{flex:0 1 260px;font-size:13px;color:var(--text-2);display:grid;grid-template-columns:auto auto;gap:4px 12px}
 .dfacts b{color:var(--text);font-weight:600;text-align:right}
 table.m{width:100%;border-collapse:collapse;font-size:13px}
-table.m th{color:var(--text-3);font-weight:500;font-size:12px;text-align:right;padding:6px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.m th{color:var(--text-3);font-weight:500;font-size:12px;text-align:right;padding:6px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:bottom;line-height:1.25}
+table.m th .en{font-size:11px}
 table.m th:first-child,table.m td:first-child{text-align:left}
 table.m td{padding:6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 .flag{font-size:12px;font-weight:600}
@@ -120,58 +148,68 @@ details.help li{margin:3px 0}
   .score .big{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+details.macro summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700;font-size:16px}
+details.macro summary::-webkit-details-marker{display:none}
+details.macro summary .arrow{color:var(--text-3);font-size:12px;transition:transform .15s}
+details.macro[open] summary .arrow{transform:rotate(90deg)}
+.msum{font-weight:400;font-size:13.5px;color:var(--text-2);flex-basis:100%}
+.mtone{font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid currentColor}
+.st-good{color:var(--good)}.st-bad{color:var(--neg)}.st-watch{color:var(--warn)}.st-neutral{color:var(--text-3)}
+.mlist{display:grid;gap:8px;margin-top:12px}
+.mi{display:grid;grid-template-columns:minmax(0,150px) 90px minmax(0,1fr);gap:4px 12px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:13.5px}
+.mi .nm{font-weight:600}.mi .val{text-align:right;font-weight:700}.mi .val small{display:block;font-weight:400;color:var(--text-3);font-size:11.5px}
+.mi .why{color:var(--text-2)}.mi .why b{margin-right:6px}
+.mwarn{margin-top:10px;padding:8px 10px;border:1px solid var(--warn);border-radius:8px;color:var(--warn);font-size:13px}
+.mnote{margin-top:10px;font-size:12px;color:var(--text-3)}
+@media (max-width:600px){.mi{grid-template-columns:minmax(0,1fr) auto}.mi .why{grid-column:1/-1}}
+.langsw{display:inline-flex;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;margin-left:8px;vertical-align:middle}
+.langsw button{border:0;background:var(--surface);color:var(--text-2);padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.langsw button[aria-pressed=true]{background:var(--accent);color:#000;font-weight:700}
+.hdr-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>板塊輪動 Screener</h1>
-    <div class="meta" id="meta"></div>
+    <h1 data-t="title"></h1>
+    <div class="hdr-r"><div class="meta" id="meta"></div><div class="langsw" id="langsw" role="group" aria-label="Language"><button data-l="zh">中文</button><button data-l="en">EN</button></div></div>
   </header>
-  <div id="demo" class="demo" hidden>示範數據：全部數字係虛構，只用嚟睇版面。放上雲端之後會換成真數據。</div>
+  <div id="demo" class="demo" hidden data-t="demo"></div>
 
   <section class="card" id="regime-card"></section>
+  <section class="card" id="macro-card" hidden></section>
 
   <div class="controls">
-    <span class="lbl">回看日數</span>
-    <div class="seg" id="lb" role="group" aria-label="回看日數"></div>
-    <button class="btn" id="export-all" title="匯出全部強勢板塊頭幾隻股票，喺 TradingView watchlist 匯入">匯出強勢股 → TradingView</button>
+    <span class="lbl" data-t="lookback"></span>
+    <div class="seg" id="lb" role="group"></div>
+    <button class="btn" id="export-all" data-t="exportAll"></button>
   </div>
 
   <section class="card">
-    <h2>資金流入 <span class="sub">10 日內排名升得最多嘅板塊</span></h2>
-    <div class="inflow" id="inflow"></div>
+    <h2 class="h-ctl"><span><span data-t="inflowH"></span><span class="info" tabindex="0" data-tip="inflow">i</span> <span class="sub" data-t="inflowSub"></span></span><span class="showctl"><span class="lbl" data-t="showTop"></span><span class="seg" id="hmn" role="group"></span></span></h2>
+    <div class="hm" id="heatmap"></div>
+    <div class="hm-legend"><span data-t="falling"></span><span class="hm-scale"></span><span data-t="rising"></span></div>
   </section>
 
   <section class="card">
-    <h2>進攻型板塊 <span class="sub">撳一張卡睇 RS 圖同全部成員</span></h2>
+    <h2 class="h-ctl"><span><span data-t="offH"></span> <span class="sub" data-t="offSub"></span></span><span class="showctl"><span class="lbl" data-t="showTop"></span><span class="seg topn" role="group"></span></span></h2>
     <div id="off"></div>
   </section>
 
   <section class="card">
-    <h2>防守型板塊 <span class="sub">公用事業、必需消費、藥廠、醫療服務、房地產信託、電訊</span></h2>
+    <h2 class="h-ctl"><span><span data-t="defH"></span> <span class="sub" data-t="defSub"></span></span><span class="showctl"><span class="lbl" data-t="showTop"></span><span class="seg topn" role="group"></span></span></h2>
     <div id="def"></div>
   </section>
 
   <section class="card">
-    <h2>弱板塊中嘅抗跌股 <span class="sub">板塊分數排下半，但隻股守住前低兼 RS 創新高</span></h2>
+    <h2><span data-t="weakH"></span><span class="info" tabindex="0" data-tip="weak">i</span> <span class="sub" data-t="weakSub"></span></h2>
     <div id="weak"></div>
   </section>
 
   <section class="card">
     <details class="help">
-      <summary>欄位點計</summary>
-      <ul>
-        <li><b>分數</b>：0–100。你揀嘅 N 日相對表現 30%、廣度 25%、守前低比例 20%、RS 新高成員比例 15%、60 日相對表現 10%（全部轉做百分位再加）。</li>
-        <li><b>排名變化</b>：對比 10 日前 / 20 日前嘅排名，升幾多位。由尾升上嚟通常係資金開始流入。</li>
-        <li><b>N 日相對</b>：板塊（成員等權重）N 日回報減 SPY 同期回報。</li>
-        <li><b>廣度</b>：成員入面 20 日跑贏 SPY 嘅比例。</li>
-        <li><b>守前低</b>：最近 10 日最低收市，冇跌穿之前 60 日（唔計最近 10 日）嘅最低收市。</li>
-        <li><b>RS 新高</b>：收市價 ÷ SPY 呢條線創 60 日新高。<b>領先</b> = RS 新高但 SPY 未創新高，係最早嘅強勢訊號。</li>
-        <li><b>跌時縮量</b>：過去 20 日，下跌日平均成交量少過上升日。</li>
-        <li><b>似防守</b>：唔屬防守板塊，但 60 日 beta 低過 0.7，抗跌可能只係因為波動細。</li>
-        <li>股票池：S&amp;P 1500 加 Nasdaq 上市股票，股價 &gt; $10、20 日平均成交額 &gt; $2,000 萬。數據：Yahoo Finance 日線，收市後更新。</li>
-      </ul>
+      <summary data-t="howH"></summary>
+      <ul id="howlist"></ul>
     </details>
   </section>
 </div>
@@ -182,153 +220,340 @@ details.help li{margin:3px 0}
   const D = window.__DATA__ || await fetch('data/latest.json',{cache:'no-store'}).then(r=>r.json());
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const store = (k, v) => { try{ if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); }catch(e){ return null; } };
+
   let N = String(D.default_lookback);
-  try{ const saved = localStorage.getItem('lb'); if (saved && D.lookbacks.map(String).includes(saved)) N = saved; }catch(e){}
+  if (D.lookbacks.map(String).includes(store('lb'))) N = store('lb');
+  let TOPN = [5,10].includes(+store('topn')) ? +store('topn') : 5;
+  let LANG = store('lang') === 'en' ? 'en' : 'zh';
+  let HMN = [5,10,15].includes(+store('hmn')) ? +store('hmn') : 10;
   let openId = null;
+
+  // ---------- 文字（中文 / English） ----------
+  const T = {
+    zh: {
+      macroH:'宏觀背景', macroTone:{good:'偏好', bad:'偏淡', neutral:'中性'}, macroState:{good:'有利', bad:'不利', watch:'留意', neutral:'中性'},
+      macroNames:{us10y:'10 年美債息', curve:'2 年 / 10 年息差', hy_spread:'高收益債息差', dxy:'美元指數', vix:'VIX 恐慌指數', oil:'油價 (WTI)', fed_funds:'聯儲局利率', cpi:'CPI 通脹（按年）', unemployment:'失業率'},
+      macroWarn:'留意：債息急升，但而家最強嘅進攻型板塊屬科技類，兩者有矛盾，要睇佢守唔守得住。',
+      macroNote:'數據：Yahoo Finance 同美聯儲 FRED。解釋用固定規則，係歷史上多數情況，唔係定律；唔會影響板塊評分。',
+      title:'板塊輪動 Screener', demo:'示範數據：全部數字係虛構，只用嚟睇版面。放上雲端之後會換成真數據。',
+      lookback:'回看日數', days:'日', exportAll:'匯出強勢股 → TradingView', exportOne:'匯出呢個板塊',
+      meta:(d,u,n)=>`數據日期 ${d} · 股票池 ${u} 隻 · ${n} 個板塊`,
+      inflowH:'資金流入', inflowSub:'排名升得最多嘅板塊；格仔大細 = 成交額，越綠 = 升得越多', showTop:'顯示頭',
+      falling:'↓ 排名跌', rising:'↑ 排名升',
+      offH:'進攻型板塊', offSub:'由強到弱排名；撳卡睇 RS 圖同成員',
+      defH:'防守型板塊', defSub:'公用事業、必需消費、藥廠、醫療服務、房地產信託、電訊',
+      weakH:'弱板塊中嘅抗跌股', weakSub:'板塊分數排下半，但隻股守住前低兼 RS 創新高',
+      howH:'欄位點計', otherOff:'其他進攻型板塊', otherDef:'其他防守型板塊', count:n=>`${n} 個`,
+      regime:{down:'跌市', recover:'回穩', up:'升市'}, fromHigh:'SPY 距 60 日高位', below:'之下', above:'之上',
+      retest:'指數正在再試前低', retestNote:'留意邊啲板塊守得住', dist50:'距 50 DMA',
+      overall:'總排名', stocks:'隻', up:n=>`↑${n} 位`, down:n=>`↓${n} 位`, flat:'持平',
+      rel:n=>`${n} 日相對`, breadth:'廣度', holds:'守前低', rshigh:'RS 新高', rel60:'60 日相對', rshighN:'RS 新高成員',
+      rsCap:n=>`RS 線：板塊（等權重）÷ SPY，${n} 日，起點 = 100。線向上 = 跑贏大市。`,
+      ticker:'代號', sector:'板塊', priorLow:'前低', rs:'RS', vd:'跌時縮量', downleg:'下跌段相對', beta:'Beta', price:'股價',
+      held:'✓ 守住', broke:'✗ 穿咗', lead:'★ 領先', newHigh:'✓ 新高', lowbeta:'似防守',
+      none:'暫時冇符合條件嘅股票', noRise:'暫時冇板塊排名上升', month:m=>`${m}月`, hmTitle:(n,r,c)=>`${n} · 排名 #${r} · 10 日 ${c} 位`,
+      groups:{'科技':'科技','醫療':'醫療','金融':'金融','工業':'工業','能源及原材料':'能源及原材料','消費':'消費','通訊媒體':'通訊媒體','防守':'防守'},
+      how:[
+        '<b>分數</b>：0–100。你揀嘅 N 日相對表現 30%、廣度 25%、守前低比例 20%、RS 新高成員比例 15%、60 日相對表現 10%（全部轉做百分位再加）。',
+        '<b>排名變化</b>：對比 10 日前 / 20 日前嘅排名，升幾多位。由尾升上嚟通常係資金開始流入。',
+        '<b>N 日相對</b>：板塊（成員等權重）N 日回報減 SPY 同期回報。',
+        '<b>廣度</b>：成員入面 20 日跑贏 SPY 嘅比例。',
+        '<b>DMA</b>：日移動平均線，例如 50 DMA = 過去 50 個交易日收市價嘅平均。',
+        '<b>守前低</b>：最近 10 日最低收市，冇跌穿之前 60 日（唔計最近 10 日）嘅最低收市。',
+        '<b>RS 新高</b>：收市價 ÷ SPY 呢條線創 60 日新高。<b>領先</b> = RS 新高但 SPY 未創新高，係最早嘅強勢訊號。',
+        '<b>跌時縮量</b>：過去 20 日，下跌日平均成交量少過上升日。',
+        '<b>似防守</b>：唔屬防守板塊，但 60 日 beta 低過 0.7，抗跌可能只係因為波動細。',
+        '股票池：S&amp;P 1500 加 Nasdaq 上市股票，股價 &gt; $10、20 日平均成交額 &gt; $2,000 萬。數據：Yahoo Finance，收市後更新。'],
+      tips:{
+        score:'板塊分數 0–100。你揀嘅 N 日相對表現 30%、廣度 25%、守前低比例 20%、RS 新高比例 15%、60 日相對表現 10%，全部轉做百分位再加權。',
+        rc:'排名變化：上面對比 10 日前，下面對比 20 日前，升咗幾多位。由尾升上嚟通常係資金開始流入。',
+        rel:'N 日相對：板塊（成員等權重）N 日回報減 SPY 同期回報。正數 = 跑贏大市。',
+        breadth:'廣度：成員入面 20 日跑贏 SPY 嘅比例。越高代表唔係得一兩隻拉高成個板塊。',
+        holds:'守前低：最近 10 日最低收市，冇跌穿之前 60 日（唔計最近 10 日）嘅最低收市。大市跌嗰陣守得住 = 有人接貨。',
+        rshigh:'RS 新高：收市價 ÷ SPY 呢條線創 60 日新高嘅成員數目。',
+        lead:'領先：RS 線創 60 日新高，但 SPY 本身未創新高。係最早嘅強勢訊號。',
+        vd:'跌時縮量：過去 20 日，下跌日平均成交量少過上升日。代表跌嗰陣冇乜人沽。',
+        downleg:'下跌段相對：由 SPY 60 日高位嗰日計到今日，隻股跌幅減 SPY 跌幅。正數 = 跌少過大市。',
+        d50:'距 50 DMA：收市價距離 50 日移動平均線幾多 %。',
+        beta:'Beta（60 日）：隻股對 SPY 嘅波動敏感度。低過 0.7 會標「似防守」：抗跌可能只係因為波動細。',
+        regime:'市況：跌市 = SPY 由 60 日高位跌 ≥ 5% 或者跌穿 50 DMA；回穩 = 跌市之後重上 20 DMA 兼 5 日冇再創新低；其他 = 升市。',
+        inflow:'資金流入熱力圖：每格係一個板塊。格仔越大 = 成員 20 日平均成交額越大；越綠 = 10 日內排名升得越多。撳格仔會打開嗰個板塊。',
+        weak:'弱板塊中嘅抗跌股：板塊分數排下半，但隻股守住前低兼 RS 線創新高，係逆市強勢股。',
+        rsline:'RS 線：板塊等權重指數 ÷ SPY，起點 = 100。線向上 = 跑贏大市，向下 = 跑輸。',
+        priorlow:'前低：守住 = 最近 10 日最低收市冇跌穿之前 60 日嘅最低收市。'}
+    },
+    en: {
+      macroH:'Macro Backdrop', macroTone:{good:'Positive', bad:'Negative', neutral:'Mixed'}, macroState:{good:'Tailwind', bad:'Headwind', watch:'Watch', neutral:'Neutral'},
+      macroNames:{us10y:'US 10Y yield', curve:'2s10s spread', hy_spread:'High-yield spread', dxy:'US Dollar Index', vix:'VIX', oil:'Oil (WTI)', fed_funds:'Fed funds rate', cpi:'CPI inflation (YoY)', unemployment:'Unemployment rate'},
+      macroWarn:'Watch: yields are jumping, yet the top offensive sector is in tech. That conflicts, so check whether it holds.',
+      macroNote:'Data: Yahoo Finance and the Federal Reserve (FRED). Explanations use fixed rules based on what usually happens, not laws; they do not affect sector scores.',
+      title:'Sector Rotation Screener', demo:'Demo data: all numbers are made up, for layout only. Real data replaces it once deployed.',
+      lookback:'Lookback', days:'D', exportAll:'Export leaders → TradingView', exportOne:'Export this sector',
+      meta:(d,u,n)=>`Data ${d} · ${u} stocks · ${n} sectors`,
+      inflowH:'Money Inflow', inflowSub:'Sectors climbing fastest in rank; size = trading value, greener = bigger climb', showTop:'Show top',
+      falling:'↓ Rank falling', rising:'↑ Rank rising',
+      offH:'Offensive Sectors', offSub:'Ranked strongest first; tap a card for RS chart and members',
+      defH:'Defensive Sectors', defSub:'Utilities, Staples, Pharma, Healthcare Services, REITs, Telecom',
+      weakH:'Resilient Stocks in Weak Sectors', weakSub:'Bottom-half sectors, but the stock holds its prior low and hits an RS high',
+      howH:'How it works', otherOff:'Other offensive sectors', otherDef:'Other defensive sectors', count:n=>`${n}`,
+      regime:{down:'Downtrend', recover:'Stabilizing', up:'Uptrend'}, fromHigh:'SPY from 60D high', below:'Below', above:'Above',
+      retest:'Index retesting prior low', retestNote:'watch which sectors hold', dist50:'vs 50 DMA',
+      overall:'Overall', stocks:'stocks', up:n=>`↑${n}`, down:n=>`↓${n}`, flat:'Flat',
+      rel:n=>`${n}D vs SPY`, breadth:'Breadth', holds:'Holding Low', rshigh:'RS High', rel60:'60D vs SPY', rshighN:'RS High members',
+      rsCap:n=>`RS line: sector (equal-weight) ÷ SPY, ${n} days, start = 100. Rising = outperforming.`,
+      ticker:'Ticker', sector:'Sector', priorLow:'Prior Low', rs:'RS', vd:'Vol Dry-up', downleg:'Down-leg vs SPY', beta:'Beta', price:'Price',
+      held:'✓ Held', broke:'✗ Broke', lead:'★ Leading', newHigh:'✓ New High', lowbeta:'Low-beta',
+      none:'No matches right now', noRise:'No sector climbing yet', month:m=>['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1], hmTitle:(n,r,c)=>`${n} · Rank #${r} · 10D ${c}`,
+      groups:{'科技':'Tech','醫療':'Healthcare','金融':'Financials','工業':'Industrials','能源及原材料':'Energy & Materials','消費':'Consumer','通訊媒體':'Communication','防守':'Defensive'},
+      how:[
+        '<b>Score</b>: 0–100. Your chosen N-day relative performance 30%, breadth 25%, share holding prior low 20%, share at RS high 15%, 60-day relative performance 10% (each converted to a percentile, then weighted).',
+        '<b>Rank change</b>: places gained versus 10 and 20 days ago. A climb from the bottom often means money starting to flow in.',
+        '<b>N-day vs SPY</b>: sector (equal-weight members) N-day return minus SPY return.',
+        '<b>Breadth</b>: share of members beating SPY over 20 days.',
+        '<b>DMA</b>: daily moving average, e.g. 50 DMA = average close of the last 50 trading days.',
+        '<b>Holding low</b>: lowest close of the last 10 days stays above the lowest close of the prior 60 days (excluding the last 10).',
+        '<b>RS high</b>: price ÷ SPY makes a 60-day high. <b>Leading</b> = RS high while SPY has not made a new high, the earliest strength signal.',
+        '<b>Volume dry-up</b>: over 20 days, average volume on down days is lower than on up days.',
+        '<b>Low-beta</b>: not in a defensive sector, but 60-day beta below 0.7, so resilience may just reflect low volatility.',
+        'Universe: S&amp;P 1500 plus Nasdaq-listed stocks, price &gt; $10, 20-day average trading value &gt; $20M. Data: Yahoo Finance, updated after the close.'],
+      tips:{
+        score:'Sector score 0–100: N-day relative performance 30%, breadth 25%, holding prior low 20%, RS high 15%, 60-day relative performance 10%, each as a percentile, then weighted.',
+        rc:'Rank change: top line versus 10 days ago, bottom line versus 20 days ago. A climb from the bottom often means money starting to flow in.',
+        rel:'N-day vs SPY: sector (equal-weight) N-day return minus SPY return. Positive = beating the market.',
+        breadth:'Breadth: share of members beating SPY over 20 days. Higher means the move is not driven by one or two names.',
+        holds:'Holding low: lowest close of the last 10 days stays above the lowest close of the prior 60 days. Holding while the market falls suggests buyers stepping in.',
+        rshigh:'RS high: number of members whose price ÷ SPY line made a 60-day high.',
+        lead:'Leading: RS line at a 60-day high while SPY itself has not made a new high. The earliest strength signal.',
+        vd:'Volume dry-up: over 20 days, average volume on down days is below up days, so few sellers on declines.',
+        downleg:'Down-leg vs SPY: from the day of SPY\'s 60-day high to today, the stock\'s change minus SPY\'s. Positive = fell less than the market.',
+        d50:'vs 50 DMA: how far the close is from the 50-day moving average, in %.',
+        beta:'Beta (60-day): sensitivity to SPY moves. Below 0.7 gets a "Low-beta" tag: resilience may just reflect low volatility.',
+        regime:'Regime: Downtrend = SPY down ≥ 5% from its 60-day high or below the 50 DMA; Stabilizing = back above the 20 DMA with no new low in 5 days; otherwise Uptrend.',
+        inflow:'Money inflow heatmap: each tile is a sector. Bigger = larger 20-day average trading value; greener = bigger rank climb over 10 days. Tap a tile to open that sector.',
+        weak:'Resilient stocks in weak sectors: bottom-half sectors, but the stock holds its prior low and its RS line is at a new high.',
+        rsline:'RS line: sector equal-weight index ÷ SPY, starting at 100. Rising = outperforming, falling = lagging.',
+        priorlow:'Prior low: Held = lowest close of the last 10 days did not break the lowest close of the prior 60 days.'}
+    }
+  };
+  const t = k => T[LANG][k];
+  const EN = {reits:'REITs',utilities:'Utilities',staples:'Consumer Staples',telecom:'Telecom',pharma:'Big Pharma',
+    healthsvc:'Healthcare Services',semis:'Semiconductors',software:'Software',itsvc:'IT Services',hardware:'Hardware & Networking',
+    biotech:'Biotech',medtech:'Medtech & Tools',banks:'Banks',fintech:'Payments & Consumer Finance',capmkts:'Brokers, Asset Mgmt & Exchanges',
+    insurance:'Insurance',aerodef:'Aerospace & Defense',transport:'Transportation',construction:'Construction & Materials',
+    machinery:'Machinery & Electrical',bizsvc:'Business Services',materials:'Materials & Chemicals',energy:'Energy',
+    media:'Internet & Media',homebuild:'Homebuilders & Home',autos:'Autos',travel:'Travel, Leisure & Dining',apparel:'Apparel & Luxury',retail:'Retail'};
+  const secName = s => LANG === 'en' ? (EN[s.id] || s.name) : s.name;
+  const indName = id => { const s = D.sectors.find(x => x.id === id); return s ? secName(s) : id; };
+  const grpName = g => t('groups')[g] || g;
+  const info = k => `<span class="info" tabindex="0" role="button" aria-label="?" data-tip="${k}">i</span>`;
 
   const stocksByInd = {};
   D.stocks.forEach(s => (stocksByInd[s.ind] = stocksByInd[s.ind] || []).push(s));
   const pct = (x,d=1) => x==null ? '–' : (x>0?'+':'') + (x*100).toFixed(d) + '%';
   const tvSym = s => (s.ex ? s.ex+':' : '') + s.s;
   const tvUrl = sym => 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(sym);
-  const tk = s => `<a class="tk" href="${tvUrl(tvSym(s))}" target="_blank" rel="noopener" title="喺 TradingView 開 ${esc(s.s)}">${esc(s.s)}</a>`;
+  const tk = s => `<a class="tk" href="${tvUrl(tvSym(s))}" target="_blank" rel="noopener" title="TradingView: ${esc(s.s)}">${esc(s.s)}</a>`;
   const rankStocks = list => list.slice().sort((a,b) =>
       (b.hl - a.hl) || (b.lead - a.lead) || ((b.rel[N]??-9) - (a.rel[N]??-9)));
-
   const divBar = (x, scale=0.05) => {
     if (x==null) return '<div class="div"><span class="num">–</span></div>';
     const w = Math.min(Math.abs(x)/scale,1)*50;
     const style = x>=0 ? `left:50%;width:${w}%;background:var(--pos)` : `right:50%;width:${w}%;background:var(--neg)`;
     return `<div class="div"><span class="track"><i style="${style}"></i></span><span class="num">${pct(x)}</span></div>`;
   };
-  const rcCell = v => v>0 ? `<span class="u">↑${v} 位</span>` : v<0 ? `<span class="d">↓${-v} 位</span>` : `<span class="d">持平</span>`;
+  const rcCell = v => v>0 ? `<span class="u">${t('up')(v)}</span>` : v<0 ? `<span class="d">${t('down')(-v)}</span>` : `<span class="d">${t('flat')}</span>`;
 
-  function renderMeta(){
-    $('#meta').textContent = `數據日期 ${D.data_date} · 股票池 ${D.universe_size} 隻 · ${D.sectors.length} 個板塊`;
+  function renderStatic(){
+    document.documentElement.lang = LANG === 'en' ? 'en' : 'zh-HK';
+    document.title = t('title');
+    document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); });
+    $('#howlist').innerHTML = t('how').map(x => `<li>${x}</li>`).join('');
+    $('#meta').textContent = t('meta')(D.data_date, D.universe_size, D.sectors.length);
     $('#demo').hidden = !D.demo;
+    document.querySelectorAll('#langsw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === LANG));
   }
 
   function renderRegime(){
     const r = D.regime;
-    const idx = D.indices.map(i => `<div class="i"><div class="s">${esc(i.s)}</div><div class="v">${N} 日 <b>${pct(i.ret[N])}</b></div><div class="v">距 50 日線 ${pct(i.d50)}</div></div>`).join('');
+    const idx = D.indices.map(i => `<div class="i"><div class="s">${esc(i.s)}</div><div class="v">${N}${LANG==='en'?'D':' 日'} <b>${pct(i.ret[N])}</b></div><div class="v">${t('dist50')} ${pct(i.d50)}</div></div>`).join('');
     $('#regime-card').innerHTML = `
       <div class="regime">
-        <span class="chip ${r.state}">${r.state==='down'?'▼':r.state==='up'?'▲':'◆'} ${esc(r.label)}</span>
+        <span class="chip ${r.state}">${r.state==='down'?'▼':r.state==='up'?'▲':'◆'} ${t('regime')[r.state]}</span>${info('regime')}
         <div class="facts">
-          <span>SPY 距 60 日高位 <b>${pct(r.drawdown)}</b></span>
-          <span>50 日線 <b>${r.below_ma_long?'之下':'之上'}</b></span>
-          <span>20 日線 <b>${r.above_ma_short?'之上':'之下'}</b></span>
-          ${r.retest_low?'<span><b style="color:var(--neg)">指數正在再試前低</b>：留意邊啲板塊守得住</span>':''}
+          <span>${t('fromHigh')} <b>${pct(r.drawdown)}</b></span>
+          <span>50 DMA <b>${r.below_ma_long ? t('below') : t('above')}</b></span>
+          <span>20 DMA <b>${r.above_ma_short ? t('above') : t('below')}</b></span>
+          ${r.retest_low ? `<span><b style="color:var(--neg)">${t('retest')}</b>：${t('retestNote')}</span>` : ''}
         </div>
       </div>
       <div class="idx">${idx}</div>`;
   }
 
+  let macroOpen = store('macroOpen') === '1';
+  function renderMacro(){
+    const M = D.macro, card = $('#macro-card');
+    if (!M || !M.items || !M.items.length){ card.hidden = true; return; }
+    card.hidden = false;
+    const fmtVal = i => i.value == null ? '–' : (i.unit === '$' ? '$' + i.value.toFixed(2) : i.value.toFixed(2) + (i.unit === '%' ? '%' : i.unit === 'pp' ? ' pp' : ''));
+    const fmtChg = i => {
+      if (i.change == null) return '';
+      const pctLike = i.change_label.includes('%');
+      const v = pctLike ? (i.change*100).toFixed(1) + '%' : i.change.toFixed(2);
+      return `${i.change > 0 ? '+' : ''}${v} (${i.change_label})`;
+    };
+    const top = D.sectors.filter(s => !s.defensive).sort((a,b) => b.score[N] - a.score[N])[0];
+    const warn = M.rates_up && top && top.group === '科技';
+    card.innerHTML = `<details class="macro"${macroOpen ? ' open' : ''}><summary><span class="arrow">▶</span>${t('macroH')}<span class="mtone st-${M.tone}">${t('macroTone')[M.tone]}</span><span class="msum">${esc(LANG === 'en' ? M.summary_en : M.summary_zh)}</span></summary>
+      <div class="mlist">${M.items.map(i => `<div class="mi"><span class="nm">${esc(t('macroNames')[i.key] || i.key)}</span><span class="val">${fmtVal(i)}<small>${esc(fmtChg(i))}</small></span><span class="why"><b class="st-${i.state}">${t('macroState')[i.state]}</b>${esc(LANG === 'en' ? i.en : i.zh)}</span></div>`).join('')}</div>
+      ${warn ? `<div class="mwarn">${t('macroWarn')}</div>` : ''}
+      <div class="mnote">${t('macroNote')}</div></details>`;
+    card.querySelector('details').addEventListener('toggle', e => { macroOpen = e.target.open; store('macroOpen', macroOpen ? '1' : '0'); });
+  }
+
   function renderLb(){
-    $('#lb').innerHTML = D.lookbacks.map(n => `<button aria-pressed="${String(n)===N}" data-n="${n}">${n} 日</button>`).join('');
-    $('#lb').querySelectorAll('button').forEach(b => b.onclick = () => {
-      N = b.dataset.n; try{localStorage.setItem('lb',N);}catch(e){} renderAll();
+    $('#lb').innerHTML = D.lookbacks.map(n => `<button aria-pressed="${String(n)===N}" data-n="${n}">${n} ${t('days')}</button>`).join('');
+    $('#lb').querySelectorAll('button').forEach(b => b.onclick = () => { N = b.dataset.n; store('lb', N); renderAll(); });
+  }
+
+  function renderTopN(){
+    document.querySelectorAll('.topn').forEach(el => {
+      el.innerHTML = [5,10].map(n => `<button aria-pressed="${n===TOPN}" data-n="${n}">${n}</button>`).join('');
+      el.querySelectorAll('button').forEach(b => b.onclick = () => { TOPN = +b.dataset.n; store('topn', TOPN); renderTables(); });
     });
+  }
+
+  function squarify(list, x, y, w, h, out){
+    if (!list.length) return;
+    const total = list.reduce((a, b) => a + b.v, 0);
+    if (list.length === 1){ out.push({...list[0], x, y, w, h}); return; }
+    const short = Math.min(w, h);
+    let row = [], rowSum = 0, best = Infinity, i = 0;
+    for (; i < list.length; i++){
+      const sum = rowSum + list[i].v, side = sum / total * w * h / short;
+      const worst = Math.max(...[...row, list[i]].map(it => { const l = it.v / total * w * h / side; return Math.max(l / side, side / l); }));
+      if (worst > best) break;
+      best = worst; row.push(list[i]); rowSum = sum;
+    }
+    const frac = rowSum / total;
+    if (w >= h){ const rw = w * frac; let yy = y; row.forEach(it => { const hh = h * it.v / rowSum; out.push({...it, x, y: yy, w: rw, h: hh}); yy += hh; }); squarify(list.slice(i), x + rw, y, w - rw, h, out); }
+    else { const rh = h * frac; let xx = x; row.forEach(it => { const ww = w * it.v / rowSum; out.push({...it, x: xx, y, w: ww, h: rh}); xx += ww; }); squarify(list.slice(i), x, y + rh, w, h - rh, out); }
   }
 
   function renderInflow(){
-    const key = String(D.rank_change[0]);
-    const list = D.sectors.filter(s => s.rank_chg[key][N] > 0)
-      .sort((a,b) => b.rank_chg[key][N] - a.rank_chg[key][N]).slice(0, D.inflow_count);
-    $('#inflow').innerHTML = list.length ? list.map(s =>
-      `<button data-id="${s.id}">${esc(s.name)} <small style="color:var(--text-3)">第 ${s.rank[N]} 名</small><span class="up">↑${s.rank_chg[key][N]}</span></button>`).join('')
-      : '<span class="empty">暫時冇板塊排名明顯上升</span>';
-    $('#inflow').querySelectorAll('button').forEach(b => b.onclick = () => {
-      openId = b.dataset.id; renderTables();
-      const el = document.querySelector(`.row[data-id="${openId}"]`); if (el) el.scrollIntoView({behavior:'smooth',block:'center'});
+    const key = String(D.rank_change[0]), box = $('#heatmap');
+    const items = D.sectors.map(s => ({s, v: s.dv || s.n, c: s.rank_chg[key][N]}))
+      .sort((a,b) => (b.c - a.c) || (b.s.score[N] - a.s.score[N])).slice(0, HMN)
+      .filter(x => x.v > 0).sort((a,b) => b.v - a.v);
+    const color = c => {
+      const k = Math.min(Math.abs(c) / 12, 1), base = [42,47,44];
+      const end = c > 0 ? [26,166,79] : [179,38,30];
+      return c === 0 ? `rgb(${base})` : `rgb(${base.map((x,i) => Math.round(x + (end[i]-x)*k))})`;
+    };
+    const hm = $('#hmn');
+    hm.innerHTML = [5,10,15].map(n => `<button aria-pressed="${n===HMN}" data-n="${n}">${n}</button>`).join('');
+    hm.querySelectorAll('button').forEach(b => b.onclick = () => { HMN = +b.dataset.n; store('hmn', HMN); renderInflow(); });
+    const W = box.clientWidth, H = box.clientHeight;
+    if (!W) return;
+    const out = []; squarify(items, 0, 0, W, H, out);
+    box.innerHTML = out.map(x => {
+      const sz = x.w < 70 || x.h < 44 ? 'xs' : (x.w < 120 || x.h < 64 ? 'sm' : '');
+      const chg = x.c > 0 ? `↑${x.c}` : x.c < 0 ? `↓${-x.c}` : '–';
+      return `<div class="t ${sz}" data-id="${x.s.id}" style="left:${x.x}px;top:${x.y}px;width:${x.w}px;height:${x.h}px;background:${color(x.c)}" title="${esc(t('hmTitle')(secName(x.s), x.s.rank[N], chg))}">
+        <b>${esc(secName(x.s))}</b><i>${esc(grpName(x.s.group))}</i><span>${chg}</span></div>`;
+    }).join('') || `<div class="empty">${t('noRise')}</div>`;
+    box.querySelectorAll('.t').forEach(el => el.onclick = () => {
+      openId = el.dataset.id; renderTables();
+      const r = document.querySelector(`.row[data-id="${openId}"]`); if (r) r.scrollIntoView({behavior:'smooth', block:'center'});
     });
   }
 
-  const HEAD = `<div class="grid-head">
-    <span title="板塊名同成員數">板塊</span><span title="0–100">分數</span>
-    <span title="對比 10 日前 / 20 日前">排名變化 10/20日</span><span title="板塊 N 日回報減 SPY">N 日相對</span>
-    <span title="20 日跑贏 SPY 嘅成員比例">廣度</span><span title="守住前低嘅成員比例">守前低</span>
-    <span title="RS 創 60 日新高嘅成員比例">RS 新高</span><span title="撳代號喺 TradingView 開圖">最強成員</span></div>`;
-
-  function sectorRow(s){
+  function sectorRow(s, pos){
     const tops = rankStocks(stocksByInd[s.id]||[]).slice(0, D.top_n);
     const [k1,k2] = D.rank_change.map(String);
     return `<div class="row ${openId===s.id?'open':''}" data-id="${s.id}">
-      <div class="c-name name">${esc(s.name)}<small>第 ${s.rank[N]} 名 · ${s.n} 隻 · <a class="etf" href="${tvUrl(s.etf)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.etf)}</a></small></div>
-      <div class="c-score score"><span class="rc" title="排名變化：對比 ${k1} 日前 / ${k2} 日前">${rcCell(s.rank_chg[k1][N])}<span>${rcCell(s.rank_chg[k2][N])}</span></span><span class="big" title="分數 0–100">${Math.round(s.score[N])}</span></div>
-      <div class="c-metrics"><span>${N} 日相對 ${divBar(s.rel[N])}</span><span>廣度 <b>${Math.round(s.breadth*100)}%</b></span><span>守前低 <b>${Math.round(s.holds*100)}%</b></span><span>RS 新高 <b>${s.rs_high_n}/${s.n}</b></span></div>
+      <div class="c-name name"><span class="title"><span class="gnum">${pos}</span><span class="grp">${esc(grpName(s.group))}</span><span class="dot">·</span>${esc(secName(s))}</span><small>${t('overall')} #${s.rank[N]} · ${s.n} ${t('stocks')} · <a class="etf" href="${tvUrl(s.etf)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.etf)}</a></small></div>
+      <div class="c-score score"><span class="rc">${rcCell(s.rank_chg[k1][N])}<span>${rcCell(s.rank_chg[k2][N])}</span></span>${info('rc')}<span class="big">${Math.round(s.score[N])}</span>${info('score')}</div>
+      <div class="c-metrics"><span>${t('rel')(N)}${info('rel')} ${divBar(s.rel[N])}</span><span>${t('breadth')}${info('breadth')} <b>${Math.round(s.breadth*100)}%</b></span><span>${t('holds')}${info('holds')} <b>${Math.round(s.holds*100)}%</b></span><span>${t('rshigh')}${info('rshigh')} <b>${s.rs_high_n}/${s.n}</b></span></div>
       <div class="c-tops tops" onclick="event.stopPropagation()">${tops.map(tk).join('')}</div>
     </div>${openId===s.id ? detail(s) : ''}`;
   }
 
   function rsChart(s){
     const narrow = window.innerWidth < 760;
-    const ys = s.rs_series, dates = D.chart_dates, W = narrow ? 360 : 640, H = narrow ? 200 : 170, L = 40, R = 10, T = 10, B = 22;
+    const ys = s.rs_series, dates = D.chart_dates, W = narrow ? 360 : 640, H = narrow ? 200 : 170, L = 40, R = 10, T0 = 10, B = 22;
     const vals = ys.filter(v => v!=null);
     let lo = Math.min(100, ...vals), hi = Math.max(100, ...vals);
     const pad = (hi-lo)*0.08 || 1; lo -= pad; hi += pad;
-    const X = i => L + i*(W-L-R)/(ys.length-1), Y = v => T + (hi-v)*(H-T-B)/(hi-lo);
+    const X = i => L + i*(W-L-R)/(ys.length-1), Y = v => T0 + (hi-v)*(H-T0-B)/(hi-lo);
     const path = ys.map((v,i) => v==null ? '' : `${i&&ys[i-1]!=null?'L':'M'}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join('');
     const raw = (hi-lo)/4, mag = Math.pow(10, Math.floor(Math.log10(raw)));
     const step = [1,2,5,10].map(m => m*mag).find(v => v >= raw);
-    const ticks = []; for (let t = Math.ceil(lo/step)*step; t <= hi; t += step) ticks.push(t);
-    const months = []; dates.forEach((d,i) => { if (i>0 && d.slice(5,7)!==dates[i-1].slice(5,7)) months.push([i, d.slice(5,7)]); });
+    const ticks = []; for (let v = Math.ceil(lo/step)*step; v <= hi; v += step) ticks.push(v);
+    const months = []; dates.forEach((d,i) => { if (i>0 && d.slice(5,7)!==dates[i-1].slice(5,7)) months.push([i, +d.slice(5,7)]); });
     const last = vals[vals.length-1];
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.name)} 相對 SPY 強弱線" data-id="${s.id}">
-      ${ticks.map(t => `<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="var(--text-3)">${+t.toFixed(2)}</text>`).join('')}
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="RS ${esc(secName(s))}" data-id="${s.id}">
+      ${ticks.map(v => `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--text-3)">${+v.toFixed(2)}</text>`).join('')}
       <line x1="${L}" x2="${W-R}" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--text-3)" stroke-dasharray="3 3"/>
-      ${months.filter(([i]) => X(i) < W-R-22).map(([i,m]) => `<text x="${X(i)}" y="${H-6}" font-size="11" fill="var(--text-3)">${+m}月</text>`).join('')}
+      ${months.filter(([i]) => X(i) < W-R-22).map(([i,m]) => `<text x="${X(i)}" y="${H-6}" font-size="11" fill="var(--text-3)">${t('month')(m)}</text>`).join('')}
       <path d="${path}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
       <circle cx="${X(ys.length-1)}" cy="${Y(last)}" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
-      <line class="xh" x1="0" x2="0" y1="${T}" y2="${H-B}" stroke="var(--text-3)" visibility="hidden"/>
-      <rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" class="hit"/>
+      <line class="xh" x1="0" x2="0" y1="${T0}" y2="${H-B}" stroke="var(--text-3)" visibility="hidden"/>
+      <rect x="${L}" y="${T0}" width="${W-L-R}" height="${H-T0-B}" fill="transparent" class="hit"/>
     </svg>`;
   }
 
+  const lowBetaTag = () => `<span class="tag">${t('lowbeta')}</span>${info('beta')}`;
+
   function detail(s){
-    const list = rankStocks(stocksByInd[s.id]||[]);
-    const rows = list.map(x => `<tr>
-      <td>${tk(x)}${x.dlike?'<span class="tag" title="60 日 beta 低過 0.7">似防守</span>':''}</td>
-      <td>${x.hl?'<span class="flag ok">✓ 守住</span>':'<span class="flag no">✗ 穿咗</span>'}</td>
-      <td>${x.lead?'<span class="flag ok">★ 領先</span>':x.rh?'<span class="flag ok">✓ 新高</span>':'<span class="flag no">–</span>'}</td>
-      <td>${x.vd?'<span class="flag ok">✓</span>':'<span class="flag no">–</span>'}</td>
-      <td>${pct(x.rel[N])}</td><td>${pct(x.rel[String(D.long_lookback)])}</td><td>${pct(x.dl)}</td>
+    const L60 = String(D.long_lookback);
+    const rows = rankStocks(stocksByInd[s.id]||[]).map(x => `<tr>
+      <td>${tk(x)}${x.dlike ? lowBetaTag() : ''}</td>
+      <td>${x.hl ? `<span class="flag ok">${t('held')}</span>` : `<span class="flag no">${t('broke')}</span>`}</td>
+      <td>${x.lead ? `<span class="flag ok">${t('lead')}</span>` : x.rh ? `<span class="flag ok">${t('newHigh')}</span>` : '<span class="flag no">–</span>'}</td>
+      <td>${x.vd ? '<span class="flag ok">✓</span>' : '<span class="flag no">–</span>'}</td>
+      <td>${pct(x.rel[N])}</td><td>${pct(x.rel[L60])}</td><td>${pct(x.dl)}</td>
       <td>${pct(x.d50)}</td><td>${x.beta ?? '–'}</td><td>$${x.p}</td></tr>`).join('');
     return `<div class="detail">
       <div class="detail-top">
-        <div class="chart"><div class="cap">RS 線：板塊（等權重）÷ SPY，${D.chart_dates.length} 日，起點 = 100。線向上 = 跑贏大市。</div>${rsChart(s)}</div>
+        <div class="chart"><div class="cap">${t('rsCap')(D.chart_dates.length)}${info('rsline')}</div>${rsChart(s)}</div>
         <div class="dfacts">
-          <span>60 日相對</span><b>${pct(s.rel[String(D.long_lookback)])}</b>
-          <span>RS 新高成員</span><b>${s.rs_high_n} / ${s.n}</b>
-          <span>守前低</span><b>${Math.round(s.holds*100)}%</b>
-          <span>廣度</span><b>${Math.round(s.breadth*100)}%</b>
-          <span></span><b><button class="btn" data-export="${s.id}">匯出呢個板塊</button></b>
+          <span>${t('rel60')}</span><b>${pct(s.rel[L60])}</b>
+          <span>${t('rshighN')}</span><b>${s.rs_high_n} / ${s.n}</b>
+          <span>${t('holds')}</span><b>${Math.round(s.holds*100)}%</b>
+          <span>${t('breadth')}</span><b>${Math.round(s.breadth*100)}%</b>
+          <span></span><b><button class="btn" data-export="${s.id}">${t('exportOne')}</button></b>
         </div>
       </div>
       <div class="tblwrap"><table class="m"><thead><tr>
-        <th>代號</th><th>前低</th><th>RS</th><th>跌時縮量</th><th>${N} 日相對</th><th>${D.long_lookback} 日相對</th>
-        <th title="由 SPY 波段高位計起，跌少過大市幾多">下跌段相對</th><th>距 50 日線</th><th>Beta</th><th>股價</th>
+        <th>${t('ticker')}</th><th>${t('priorLow')}${info('priorlow')}</th><th>${t('rs')}${info('lead')}</th><th>${t('vd')}${info('vd')}</th>
+        <th>${t('rel')(N)}${info('rel')}</th><th>${t('rel')(L60)}</th><th>${t('downleg')}${info('downleg')}</th>
+        <th>${t('dist50')}${info('d50')}</th><th>${t('beta')}${info('beta')}</th><th>${t('price')}</th>
       </tr></thead><tbody>${rows}</tbody></table></div>
     </div>`;
   }
 
+  function listWithRest(list, restLabel){
+    let html = list.slice(0, TOPN).map((s, i) => sectorRow(s, i + 1)).join('');
+    const rest = list.slice(TOPN);
+    if (rest.length){
+      const open = openId && rest.some(s => s.id === openId);
+      html += `<details class="rest"${open ? ' open' : ''}><summary>${restLabel} · ${t('count')(rest.length)}</summary>`
+            + rest.map((s, i) => sectorRow(s, TOPN + i + 1)).join('') + '</details>';
+    }
+    return html;
+  }
+
   function renderTables(){
     const byScore = (a,b) => b.score[N] - a.score[N];
-    const off = D.sectors.filter(s => !s.defensive);
-    let html = HEAD.replace('N 日相對', N+' 日相對');
-    D.group_order.filter(g => g !== '防守').forEach(g => {
-      const list = off.filter(s => s.group === g).sort(byScore);
-      if (list.length) html += `<div class="group-h">${esc(g)}</div>` + list.map(sectorRow).join('');
-    });
-    $('#off').innerHTML = html;
-    $('#def').innerHTML = HEAD.replace('N 日相對', N+' 日相對') + D.sectors.filter(s => s.defensive).sort(byScore).map(sectorRow).join('');
-    document.querySelectorAll('.row').forEach(el => el.onclick = () => {
-      openId = openId === el.dataset.id ? null : el.dataset.id; renderTables();
-    });
+    renderTopN();
+    $('#off').innerHTML = listWithRest(D.sectors.filter(s => !s.defensive).sort(byScore), t('otherOff'));
+    $('#def').innerHTML = listWithRest(D.sectors.filter(s => s.defensive).sort(byScore), t('otherDef'));
+    document.querySelectorAll('.row').forEach(el => el.onclick = () => { openId = openId === el.dataset.id ? null : el.dataset.id; renderTables(); });
     document.querySelectorAll('[data-export]').forEach(b => b.onclick = e => {
       e.stopPropagation();
       const s = D.sectors.find(x => x.id === b.dataset.export);
-      exportList(rankStocks(stocksByInd[s.id]||[]), s.name);
+      exportList(rankStocks(stocksByInd[s.id]||[]), s.id);
     });
     bindCharts();
   }
@@ -336,29 +561,25 @@ details.help li{margin:3px 0}
   function renderWeak(){
     const sorted = D.sectors.slice().sort((a,b) => b.score[N] - a.score[N]);
     const weakIds = new Set(sorted.slice(Math.ceil(sorted.length/2)).map(s => s.id));
-    const name = Object.fromEntries(D.sectors.map(s => [s.id, s.name]));
     const list = D.stocks.filter(s => weakIds.has(s.ind) && s.hl && s.rh)
       .sort((a,b) => (b.rel[N]??-9) - (a.rel[N]??-9)).slice(0, 20);
-    $('#weak').innerHTML = list.length ? `<div class="tblwrap"><table class="m"><thead><tr><th>代號</th><th style="text-align:left">板塊</th><th>${N} 日相對</th><th>RS</th><th>跌時縮量</th><th>Beta</th></tr></thead><tbody>` +
-      list.map(x => `<tr><td>${tk(x)}${x.dlike?'<span class="tag">似防守</span>':''}</td><td style="text-align:left">${esc(name[x.ind])}</td><td>${pct(x.rel[N])}</td>
-        <td>${x.lead?'<span class="flag ok">★ 領先</span>':'<span class="flag ok">✓ 新高</span>'}</td><td>${x.vd?'<span class="flag ok">✓</span>':'–'}</td><td>${x.beta ?? '–'}</td></tr>`).join('') +
-      '</tbody></table></div>' : '<div class="empty">暫時冇符合條件嘅股票</div>';
+    $('#weak').innerHTML = list.length ? `<div class="tblwrap"><table class="m"><thead><tr><th>${t('ticker')}</th><th style="text-align:left">${t('sector')}</th><th>${t('rel')(N)}${info('rel')}</th><th>${t('rs')}${info('lead')}</th><th>${t('vd')}${info('vd')}</th><th>${t('beta')}${info('beta')}</th></tr></thead><tbody>` +
+      list.map(x => `<tr><td>${tk(x)}${x.dlike ? lowBetaTag() : ''}</td><td style="text-align:left">${esc(indName(x.ind))}</td><td>${pct(x.rel[N])}</td>
+        <td>${x.lead ? `<span class="flag ok">${t('lead')}</span>` : `<span class="flag ok">${t('newHigh')}</span>`}</td><td>${x.vd ? '<span class="flag ok">✓</span>' : '–'}</td><td>${x.beta ?? '–'}</td></tr>`).join('') +
+      '</tbody></table></div>' : `<div class="empty">${t('none')}</div>`;
   }
 
   function exportList(list, label){
     if (!list.length) return;
-    const txt = list.map(tvSym).join(',');
-    const blob = new Blob([txt], {type:'text/plain'});
+    const blob = new Blob([list.map(tvSym).join(',')], {type:'text/plain'});
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = `screener_${D.data_date}_${label}.txt`;
+    a.href = URL.createObjectURL(blob); a.download = `screener_${D.data_date}_${label}.txt`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
   $('#export-all').onclick = () => {
     const top = D.sectors.filter(s => !s.defensive).sort((a,b) => b.score[N]-a.score[N]).slice(0, 8);
-    const list = top.flatMap(s => rankStocks(stocksByInd[s.id]||[]).slice(0, D.top_n));
-    exportList(list, `強勢股_${N}日`);
+    exportList(top.flatMap(s => rankStocks(stocksByInd[s.id]||[]).slice(0, D.top_n)), `leaders_${N}d`);
   };
 
   function bindCharts(){
@@ -368,14 +589,14 @@ details.help li{margin:3px 0}
       const hit = svg.querySelector('.hit'), xh = svg.querySelector('.xh');
       const n = s.rs_series.length, x0 = +hit.getAttribute('x'), w = +hit.getAttribute('width');
       const move = ev => {
-        const pt = svg.createSVGPoint(); const e = ev.touches ? ev.touches[0] : ev;
+        const pt = svg.createSVGPoint(), e = ev.touches ? ev.touches[0] : ev;
         pt.x = e.clientX; pt.y = e.clientY;
         const p = pt.matrixTransform(svg.getScreenCTM().inverse());
         const i = Math.max(0, Math.min(n-1, Math.round((p.x - x0)/w*(n-1))));
         const x = x0 + i*w/(n-1);
         xh.setAttribute('x1', x); xh.setAttribute('x2', x); xh.setAttribute('visibility','visible');
         const v = s.rs_series[i];
-        tip.innerHTML = `${D.chart_dates[i]} · RS ${v==null?'–':v.toFixed(1)}`;
+        tip.className = 'tip'; tip.textContent = `${D.chart_dates[i]} · RS ${v==null?'–':v.toFixed(1)}`;
         tip.style.display = 'block'; tip.style.left = (e.clientX + 12) + 'px'; tip.style.top = (e.clientY - 28) + 'px';
       };
       const out = () => { xh.setAttribute('visibility','hidden'); tip.style.display = 'none'; };
@@ -384,7 +605,34 @@ details.help li{margin:3px 0}
     });
   }
 
-  function renderAll(){ renderMeta(); renderRegime(); renderLb(); renderInflow(); renderTables(); renderWeak(); }
+  // ⓘ 解釋：滑鼠放上去、或者手機撳一下
+  (function(){
+    const tip = $('#tip'); let pinned = null;
+    const show = el => {
+      tip.className = 'tip box'; tip.textContent = t('tips')[el.dataset.tip] || '';
+      tip.style.display = 'block';
+      const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+      tip.style.left = Math.min(Math.max(8, r.left + r.width/2 - w/2), window.innerWidth - w - 8) + 'px';
+      let y = r.top - h - 8; if (y < 8) y = r.bottom + 8; tip.style.top = y + 'px';
+    };
+    const hide = () => { tip.style.display = 'none'; tip.className = 'tip'; pinned = null; };
+    document.addEventListener('mouseover', e => { const el = e.target.closest('.info'); if (el) show(el); });
+    document.addEventListener('mouseout', e => { if (e.target.closest('.info') && !pinned) hide(); });
+    document.addEventListener('focusin', e => { const el = e.target.closest('.info'); if (el) show(el); });
+    document.addEventListener('focusout', e => { if (e.target.closest('.info')) hide(); });
+    document.addEventListener('click', e => {
+      const el = e.target.closest('.info');
+      if (el){ e.stopPropagation(); e.preventDefault(); if (pinned === el) hide(); else { show(el); pinned = el; } return; }
+      if (pinned) hide();
+    }, true);
+    window.addEventListener('scroll', () => { if (pinned) hide(); }, {passive:true});
+  })();
+
+  document.querySelectorAll('#langsw button').forEach(b => b.onclick = () => { LANG = b.dataset.l; store('lang', LANG); renderAll(); });
+  const hmRO = new ResizeObserver(() => renderInflow());
+  hmRO.observe($('#heatmap'));
+
+  function renderAll(){ renderStatic(); renderRegime(); renderMacro(); renderLb(); renderInflow(); renderTables(); renderWeak(); }
   renderAll();
 })();
 </script>

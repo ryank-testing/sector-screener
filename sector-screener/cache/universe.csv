@@ -1,0 +1,4195 @@
+symbol,index,gics_sector,label,exchange,industry
+MMM,sp500,Industrials,Industrial Conglomerates,NYSE,machinery
+AOS,sp500,Industrials,Building Products,NYSE,construction
+ABT,sp500,Health Care,Health Care Equipment,NYSE,medtech
+ABBV,sp500,Health Care,Biotechnology,NYSE,biotech
+ACN,sp500,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+ADBE,sp500,Information Technology,Application Software,NASDAQ,software
+AMD,sp500,Information Technology,Semiconductors,NASDAQ,semis
+AES,sp500,Utilities,Independent Power Producers & Energy Traders,,utilities
+AFL,sp500,Financials,Life & Health Insurance,NYSE,insurance
+A,sp500,Health Care,Life Sciences Tools & Services,NYSE,medtech
+APD,sp500,Materials,Industrial Gases,NYSE,materials
+ABNB,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NASDAQ,travel
+AKAM,sp500,Information Technology,Internet Services & Infrastructure,NASDAQ,itsvc
+ALB,sp500,Materials,Specialty Chemicals,NYSE,materials
+ARE,sp500,Real Estate,Office REITs,NYSE,reits
+ALGN,sp500,Health Care,Health Care Supplies,NASDAQ,medtech
+ALLE,sp500,Industrials,Building Products,NYSE,construction
+LNT,sp500,Utilities,Electric Utilities,NASDAQ,utilities
+ALL,sp500,Financials,Property & Casualty Insurance,NYSE,insurance
+GOOGL,sp500,Communication Services,Interactive Media & Services,NASDAQ,media
+GOOG,sp500,Communication Services,Interactive Media & Services,NASDAQ,media
+MO,sp500,Consumer Staples,Tobacco,NYSE,staples
+AMZN,sp500,Consumer Discretionary,Broadline Retail,NASDAQ,retail
+AMCR,sp500,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+AEE,sp500,Utilities,Multi-Utilities,NYSE,utilities
+AEP,sp500,Utilities,Electric Utilities,NASDAQ,utilities
+AXP,sp500,Financials,Consumer Finance,NYSE,fintech
+AIG,sp500,Financials,Multi-line Insurance,NYSE,insurance
+AMT,sp500,Real Estate,Telecom Tower REITs,NYSE,reits
+AWK,sp500,Utilities,Water Utilities,NYSE,utilities
+AMP,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+AME,sp500,Industrials,Electrical Components & Equipment,NYSE,machinery
+AMGN,sp500,Health Care,Biotechnology,NASDAQ,biotech
+APH,sp500,Information Technology,Electronic Components,NYSE,hardware
+ADI,sp500,Information Technology,Semiconductors,NASDAQ,semis
+AON,sp500,Financials,Insurance Brokers,NYSE,insurance
+APA,sp500,Energy,Oil & Gas Exploration & Production,NASDAQ,energy
+APO,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+AAPL,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NASDAQ,hardware
+AMAT,sp500,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+APP,sp500,Communication Services,Advertising,NASDAQ,media
+APTV,sp500,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+ACGL,sp500,Financials,Property & Casualty Insurance,NASDAQ,insurance
+ADM,sp500,Consumer Staples,Agricultural Products & Services,NYSE,staples
+ARES,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+ANET,sp500,Information Technology,Communications Equipment,NYSE,hardware
+AJG,sp500,Financials,Insurance Brokers,NYSE,insurance
+AIZ,sp500,Financials,Multi-line Insurance,NYSE,insurance
+T,sp500,Communication Services,Integrated Telecommunication Services,NYSE,telecom
+ATO,sp500,Utilities,Gas Utilities,NYSE,utilities
+ADSK,sp500,Information Technology,Application Software,NASDAQ,software
+ADP,sp500,Industrials,Human Resource & Employment Services,NASDAQ,bizsvc
+AZO,sp500,Consumer Discretionary,Automotive Retail,NYSE,autos
+AVY,sp500,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+AXON,sp500,Industrials,Aerospace & Defense,NASDAQ,aerodef
+BKR,sp500,Energy,Oil & Gas Equipment & Services,NASDAQ,energy
+BALL,sp500,Materials,"Metal, Glass & Plastic Containers",NYSE,materials
+BAC,sp500,Financials,Diversified Banks,NYSE,banks
+BAX,sp500,Health Care,Health Care Equipment,NYSE,medtech
+BDX,sp500,Health Care,Health Care Equipment,NYSE,medtech
+BRK.B,sp500,Financials,Multi-Sector Holdings,NYSE,
+BBY,sp500,Consumer Discretionary,Computer & Electronics Retail,NYSE,retail
+TECH,sp500,Health Care,Life Sciences Tools & Services,,medtech
+BIIB,sp500,Health Care,Biotechnology,NASDAQ,biotech
+BLK,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+BX,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+XYZ,sp500,Financials,Transaction & Payment Processing Services,NYSE,fintech
+BE,sp500,Industrials,Electrical Components & Equipment,NYSE,machinery
+BNY,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+BA,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+BKNG,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NASDAQ,travel
+BSX,sp500,Health Care,Health Care Equipment,NYSE,medtech
+BMY,sp500,Health Care,Pharmaceuticals,NYSE,pharma
+AVGO,sp500,Information Technology,Semiconductors,NASDAQ,semis
+BR,sp500,Industrials,Data Processing & Outsourced Services,NYSE,itsvc
+BRO,sp500,Financials,Insurance Brokers,NYSE,insurance
+BF.B,sp500,Consumer Staples,Distillers & Vintners,NYSE,staples
+BG,sp500,Consumer Staples,Agricultural Products & Services,NYSE,staples
+BXP,sp500,Real Estate,Office REITs,NYSE,reits
+CHRW,sp500,Industrials,Air Freight & Logistics,NASDAQ,transport
+CDNS,sp500,Information Technology,Application Software,NASDAQ,software
+CPT,sp500,Real Estate,Multi-Family Residential REITs,NYSE,reits
+COF,sp500,Financials,Consumer Finance,NYSE,fintech
+CAH,sp500,Health Care,Health Care Distributors,NYSE,healthsvc
+CCL,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+CARR,sp500,Industrials,Building Products,NYSE,construction
+CVNA,sp500,Consumer Discretionary,Automotive Retail,NYSE,autos
+CASY,sp500,Consumer Staples,Food Retail,NASDAQ,staples
+CAT,sp500,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+CBOE,sp500,Financials,Financial Exchanges & Data,CBOE,capmkts
+CBRE,sp500,Real Estate,Real Estate Services,NYSE,reits
+CDW,sp500,Information Technology,Technology Distributors,NASDAQ,itsvc
+COR,sp500,Health Care,Health Care Distributors,NYSE,healthsvc
+CNC,sp500,Health Care,Managed Health Care,NYSE,healthsvc
+CNP,sp500,Utilities,Multi-Utilities,NYSE,utilities
+CF,sp500,Materials,Fertilizers & Agricultural Chemicals,NYSE,materials
+CRL,sp500,Health Care,Life Sciences Tools & Services,NYSE,medtech
+SCHW,sp500,Financials,Investment Banking & Brokerage,NYSE,banks
+CHTR,sp500,Communication Services,Cable & Satellite,NASDAQ,media
+CVX,sp500,Energy,Integrated Oil & Gas,NYSE,energy
+CMG,sp500,Consumer Discretionary,Restaurants,NYSE,travel
+CB,sp500,Financials,Property & Casualty Insurance,NYSE,insurance
+CHD,sp500,Consumer Staples,Household Products,NYSE,staples
+CIEN,sp500,Information Technology,Communications Equipment,NYSE,hardware
+CI,sp500,Health Care,Health Care Services,NYSE,healthsvc
+CINF,sp500,Financials,Property & Casualty Insurance,NASDAQ,insurance
+CTAS,sp500,Industrials,Diversified Support Services,NASDAQ,bizsvc
+CSCO,sp500,Information Technology,Communications Equipment,NASDAQ,hardware
+C,sp500,Financials,Diversified Banks,NYSE,banks
+CFG,sp500,Financials,Regional Banks,NYSE,banks
+CLX,sp500,Consumer Staples,Household Products,NYSE,staples
+CME,sp500,Financials,Financial Exchanges & Data,NASDAQ,capmkts
+CMS,sp500,Utilities,Multi-Utilities,NYSE,utilities
+KO,sp500,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NYSE,staples
+CTSH,sp500,Information Technology,IT Consulting & Other Services,NASDAQ,itsvc
+COHR,sp500,Information Technology,Electronic Components,NYSE,hardware
+COIN,sp500,Financials,Financial Exchanges & Data,NASDAQ,capmkts
+CL,sp500,Consumer Staples,Household Products,NYSE,staples
+CMCSA,sp500,Communication Services,Cable & Satellite,NASDAQ,media
+FIX,sp500,Industrials,Construction & Engineering,NYSE,construction
+COP,sp500,Energy,Oil & Gas Exploration & Production,NYSE,energy
+ED,sp500,Utilities,Multi-Utilities,NYSE,utilities
+STZ,sp500,Consumer Staples,Distillers & Vintners,NYSE,staples
+CEG,sp500,Utilities,Electric Utilities,NASDAQ,utilities
+COO,sp500,Health Care,Health Care Supplies,NASDAQ,medtech
+CPRT,sp500,Industrials,Diversified Support Services,NASDAQ,bizsvc
+GLW,sp500,Information Technology,Electronic Components,NYSE,hardware
+CPAY,sp500,Financials,Transaction & Payment Processing Services,NYSE,fintech
+CSGP,sp500,Real Estate,Real Estate Services,NASDAQ,reits
+COST,sp500,Consumer Staples,Consumer Staples Merchandise Retail,NASDAQ,staples
+CRH,sp500,Materials,Construction Materials,NYSE,construction
+CRWD,sp500,Information Technology,Systems Software,NASDAQ,software
+CCI,sp500,Real Estate,Telecom Tower REITs,NYSE,reits
+CSX,sp500,Industrials,Rail Transportation,NASDAQ,
+CMI,sp500,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+CVS,sp500,Health Care,Health Care Services,NYSE,healthsvc
+DHR,sp500,Health Care,Life Sciences Tools & Services,NYSE,medtech
+DRI,sp500,Consumer Discretionary,Restaurants,NYSE,travel
+DDOG,sp500,Information Technology,Application Software,NASDAQ,software
+DVA,sp500,Health Care,Health Care Services,NYSE,healthsvc
+DECK,sp500,Consumer Discretionary,Footwear,NYSE,apparel
+DE,sp500,Industrials,Agricultural & Farm Machinery,NYSE,machinery
+DELL,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE,hardware
+DAL,sp500,Industrials,Passenger Airlines,NYSE,transport
+DVN,sp500,Energy,Oil & Gas Exploration & Production,NYSE,energy
+DXCM,sp500,Health Care,Health Care Equipment,NASDAQ,medtech
+FANG,sp500,Energy,Oil & Gas Exploration & Production,NASDAQ,energy
+DLR,sp500,Real Estate,Data Center REITs,NYSE,reits
+DG,sp500,Consumer Staples,Consumer Staples Merchandise Retail,NYSE,staples
+DLTR,sp500,Consumer Staples,Consumer Staples Merchandise Retail,NASDAQ,staples
+D,sp500,Utilities,Multi-Utilities,NYSE,utilities
+DPZ,sp500,Consumer Discretionary,Restaurants,NASDAQ,travel
+DASH,sp500,Consumer Discretionary,Specialized Consumer Services,NASDAQ,
+DOV,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+DOW,sp500,Materials,Commodity Chemicals,NYSE,materials
+DHI,sp500,Consumer Discretionary,Homebuilding,NYSE,homebuild
+DTE,sp500,Utilities,Multi-Utilities,NYSE,utilities
+DUK,sp500,Utilities,Electric Utilities,NYSE,utilities
+DD,sp500,Industrials,Industrial Conglomerates,NYSE,machinery
+ETN,sp500,Industrials,Electrical Components & Equipment,NYSE,machinery
+EBAY,sp500,Consumer Discretionary,Broadline Retail,NASDAQ,retail
+ECHO,sp500,Communication Services,Wireless Telecommunication Services,NASDAQ,telecom
+ECL,sp500,Materials,Specialty Chemicals,NYSE,materials
+EIX,sp500,Utilities,Electric Utilities,NYSE,utilities
+EW,sp500,Health Care,Health Care Equipment,NYSE,medtech
+ELV,sp500,Health Care,Managed Health Care,NYSE,healthsvc
+EME,sp500,Industrials,Construction & Engineering,NYSE,construction
+EMR,sp500,Industrials,Electrical Components & Equipment,NYSE,machinery
+ETR,sp500,Utilities,Electric Utilities,NYSE,utilities
+EOG,sp500,Energy,Oil & Gas Exploration & Production,NYSE,energy
+EQT,sp500,Energy,Oil & Gas Exploration & Production,NYSE,energy
+EFX,sp500,Industrials,Research & Consulting Services,NYSE,bizsvc
+EQIX,sp500,Real Estate,Data Center REITs,NASDAQ,reits
+ERIE,sp500,Financials,Insurance Brokers,NASDAQ,insurance
+ESS,sp500,Real Estate,Multi-Family Residential REITs,NYSE,reits
+EL,sp500,Consumer Staples,Personal Care Products,NYSE,staples
+EG,sp500,Financials,Reinsurance,NYSE,insurance
+EVRG,sp500,Utilities,Electric Utilities,NASDAQ,utilities
+P,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE,hardware
+ES,sp500,Utilities,Electric Utilities,NYSE,utilities
+EXC,sp500,Utilities,Electric Utilities,NASDAQ,utilities
+EXE,sp500,Energy,Oil & Gas Exploration & Production,NASDAQ,energy
+EXPE,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NASDAQ,travel
+EXPD,sp500,Industrials,Air Freight & Logistics,NYSE,transport
+EXR,sp500,Real Estate,Self-Storage REITs,NYSE,reits
+XOM,sp500,Energy,Integrated Oil & Gas,NYSE,energy
+FFIV,sp500,Information Technology,Communications Equipment,NASDAQ,hardware
+FDS,sp500,Financials,Financial Exchanges & Data,NYSE,capmkts
+FICO,sp500,Information Technology,Application Software,NYSE,software
+FAST,sp500,Industrials,Trading Companies & Distributors,NASDAQ,machinery
+FRT,sp500,Real Estate,Retail REITs,NYSE,reits
+FDX,sp500,Industrials,Air Freight & Logistics,NYSE,transport
+FDXF,sp500,Industrials,Cargo Ground Transportation,NYSE,transport
+FERG,sp500,Industrials,Trading Companies & Distributors,NYSE,machinery
+FIS,sp500,Financials,Transaction & Payment Processing Services,NYSE,fintech
+FITB,sp500,Financials,Regional Banks,NYSE,banks
+FSLR,sp500,Information Technology,Semiconductors,NASDAQ,semis
+FE,sp500,Utilities,Electric Utilities,NYSE,utilities
+FISV,sp500,Financials,Transaction & Payment Processing Services,NASDAQ,fintech
+FLEX,sp500,Information Technology,Electronic Manufacturing Services,NASDAQ,hardware
+F,sp500,Consumer Discretionary,Automobile Manufacturers,NYSE,autos
+FTNT,sp500,Information Technology,Systems Software,NASDAQ,software
+FTV,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+FOXA,sp500,Communication Services,Broadcasting,NASDAQ,media
+FOX,sp500,Communication Services,Broadcasting,NASDAQ,media
+BEN,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+FCX,sp500,Materials,Copper,NYSE,materials
+GRMN,sp500,Consumer Discretionary,Consumer Electronics,NYSE,hardware
+IT,sp500,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+GE,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+GEHC,sp500,Health Care,Health Care Equipment,NASDAQ,medtech
+GEV,sp500,Industrials,Heavy Electrical Equipment,NYSE,machinery
+GEN,sp500,Information Technology,Systems Software,NASDAQ,software
+GNRC,sp500,Industrials,Heavy Electrical Equipment,NYSE,machinery
+GD,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+GIS,sp500,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+GM,sp500,Consumer Discretionary,Automobile Manufacturers,NASDAQ,autos
+GPC,sp500,Consumer Discretionary,Distributors,NYSE,retail
+GILD,sp500,Health Care,Biotechnology,NASDAQ,biotech
+GPN,sp500,Financials,Transaction & Payment Processing Services,NYSE,fintech
+GL,sp500,Financials,Life & Health Insurance,NYSE,insurance
+GDDY,sp500,Information Technology,Internet Services & Infrastructure,NYSE,itsvc
+GS,sp500,Financials,Investment Banking & Brokerage,NYSE,banks
+HAL,sp500,Energy,Oil & Gas Equipment & Services,NYSE,energy
+HIG,sp500,Financials,Property & Casualty Insurance,NYSE,insurance
+HAS,sp500,Consumer Discretionary,Leisure Products,NASDAQ,travel
+HCA,sp500,Health Care,Health Care Facilities,NYSE,healthsvc
+DOC,sp500,Real Estate,Health Care REITs,NYSE,reits
+HSIC,sp500,Health Care,Health Care Distributors,NASDAQ,healthsvc
+HSY,sp500,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+HPE,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE,hardware
+HLT,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NASDAQ,travel
+HD,sp500,Consumer Discretionary,Home Improvement Retail,NYSE,retail
+HONA,sp500,Industrials,Aerospace & Defense,NASDAQ,aerodef
+HON,sp500,Industrials,Industrial Conglomerates,NASDAQ,machinery
+HRL,sp500,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+HST,sp500,Real Estate,Hotel & Resort REITs,NASDAQ,reits
+HWM,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+HPQ,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE,hardware
+HUBB,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+HUM,sp500,Health Care,Managed Health Care,NYSE,healthsvc
+HBAN,sp500,Financials,Regional Banks,NASDAQ,banks
+HII,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+IBM,sp500,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+IEX,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+IDXX,sp500,Health Care,Health Care Equipment,NASDAQ,medtech
+ITW,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+ILMN,sp500,Health Care,Life Sciences Tools & Services,NASDAQ,medtech
+INCY,sp500,Health Care,Biotechnology,NASDAQ,biotech
+IR,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+PODD,sp500,Health Care,Health Care Equipment,NASDAQ,medtech
+INTC,sp500,Information Technology,Semiconductors,NASDAQ,semis
+IBKR,sp500,Financials,Investment Banking & Brokerage,NASDAQ,banks
+ICE,sp500,Financials,Financial Exchanges & Data,NYSE,capmkts
+IFF,sp500,Materials,Specialty Chemicals,NYSE,materials
+IP,sp500,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+INTU,sp500,Information Technology,Application Software,NASDAQ,software
+ISRG,sp500,Health Care,Health Care Equipment,NASDAQ,medtech
+IVZ,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+INVH,sp500,Real Estate,Single-Family Residential REITs,NYSE,reits
+IQV,sp500,Health Care,Life Sciences Tools & Services,NYSE,medtech
+IRM,sp500,Real Estate,Other Specialized REITs,NYSE,reits
+JBHT,sp500,Industrials,Cargo Ground Transportation,NASDAQ,transport
+JBL,sp500,Information Technology,Electronic Manufacturing Services,NYSE,hardware
+JKHY,sp500,Financials,Transaction & Payment Processing Services,NASDAQ,fintech
+J,sp500,Industrials,Construction & Engineering,NYSE,construction
+JNJ,sp500,Health Care,Pharmaceuticals,NYSE,pharma
+JCI,sp500,Industrials,Building Products,NYSE,construction
+JPM,sp500,Financials,Diversified Banks,NYSE,banks
+KDP,sp500,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NASDAQ,staples
+KEY,sp500,Financials,Regional Banks,NYSE,banks
+KEYS,sp500,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+KMB,sp500,Consumer Staples,Household Products,NASDAQ,staples
+KIM,sp500,Real Estate,Retail REITs,NYSE,reits
+KMI,sp500,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+KKR,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+KLAC,sp500,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+KHC,sp500,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+KR,sp500,Consumer Staples,Food Retail,NYSE,staples
+LHX,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+LH,sp500,Health Care,Health Care Services,NYSE,healthsvc
+LRCX,sp500,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+LVS,sp500,Consumer Discretionary,Casinos & Gaming,NYSE,travel
+LDOS,sp500,Industrials,Diversified Support Services,NYSE,bizsvc
+LEN,sp500,Consumer Discretionary,Homebuilding,NYSE,homebuild
+LII,sp500,Industrials,Building Products,NYSE,construction
+LLY,sp500,Health Care,Pharmaceuticals,NYSE,pharma
+LIN,sp500,Materials,Industrial Gases,NASDAQ,materials
+LYV,sp500,Communication Services,Movies & Entertainment,NYSE,media
+LMT,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+L,sp500,Financials,Multi-line Insurance,NYSE,insurance
+LOW,sp500,Consumer Discretionary,Home Improvement Retail,NYSE,retail
+LULU,sp500,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NASDAQ,apparel
+LITE,sp500,Information Technology,Communications Equipment,NASDAQ,hardware
+LYB,sp500,Materials,Specialty Chemicals,NYSE,materials
+MTB,sp500,Financials,Regional Banks,NYSE,banks
+MPC,sp500,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+MAR,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NASDAQ,travel
+MRSH,sp500,Financials,Insurance Brokers,NYSE,insurance
+MLM,sp500,Materials,Construction Materials,NYSE,construction
+MRVL,sp500,Information Technology,Semiconductors,NASDAQ,semis
+MAS,sp500,Industrials,Building Products,NYSE,construction
+MA,sp500,Financials,Transaction & Payment Processing Services,NYSE,fintech
+MKC,sp500,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+MCD,sp500,Consumer Discretionary,Restaurants,NYSE,travel
+MCK,sp500,Health Care,Health Care Distributors,NYSE,healthsvc
+MDT,sp500,Health Care,Health Care Equipment,NYSE,medtech
+MRK,sp500,Health Care,Pharmaceuticals,NYSE,pharma
+META,sp500,Communication Services,Interactive Media & Services,NASDAQ,media
+MET,sp500,Financials,Life & Health Insurance,NYSE,insurance
+MTD,sp500,Health Care,Life Sciences Tools & Services,NYSE,medtech
+MGM,sp500,Consumer Discretionary,Casinos & Gaming,NYSE,travel
+MCHP,sp500,Information Technology,Semiconductors,NASDAQ,semis
+MU,sp500,Information Technology,Semiconductors,NASDAQ,semis
+MSFT,sp500,Information Technology,Systems Software,NASDAQ,software
+MAA,sp500,Real Estate,Multi-Family Residential REITs,NYSE,reits
+MRNA,sp500,Health Care,Biotechnology,NASDAQ,biotech
+MDLZ,sp500,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+MPWR,sp500,Information Technology,Semiconductors,NASDAQ,semis
+MNST,sp500,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NASDAQ,staples
+MCO,sp500,Financials,Financial Exchanges & Data,NYSE,capmkts
+MS,sp500,Financials,Investment Banking & Brokerage,NYSE,banks
+MOS,sp500,Materials,Fertilizers & Agricultural Chemicals,NYSE,materials
+MSI,sp500,Information Technology,Communications Equipment,NYSE,hardware
+MSCI,sp500,Financials,Financial Exchanges & Data,NYSE,capmkts
+NDAQ,sp500,Financials,Financial Exchanges & Data,NASDAQ,capmkts
+NTAP,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NASDAQ,hardware
+NFLX,sp500,Communication Services,Movies & Entertainment,NASDAQ,media
+NEM,sp500,Materials,Gold,NYSE,materials
+NWSA,sp500,Communication Services,Publishing,NASDAQ,media
+NWS,sp500,Communication Services,Publishing,NASDAQ,media
+NEE,sp500,Utilities,Multi-Utilities,NYSE,utilities
+NKE,sp500,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+NI,sp500,Utilities,Multi-Utilities,NYSE,utilities
+NDSN,sp500,Industrials,Industrial Machinery & Supplies & Components,NASDAQ,machinery
+NSC,sp500,Industrials,Rail Transportation,NYSE,
+NTRS,sp500,Financials,Asset Management & Custody Banks,NASDAQ,banks
+NOC,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+NCLH,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+NRG,sp500,Utilities,Independent Power Producers & Energy Traders,NYSE,utilities
+NUE,sp500,Materials,Steel,NYSE,materials
+NVDA,sp500,Information Technology,Semiconductors,NASDAQ,semis
+NVR,sp500,Consumer Discretionary,Homebuilding,NYSE,homebuild
+NXPI,sp500,Information Technology,Semiconductors,NASDAQ,semis
+ORLY,sp500,Consumer Discretionary,Automotive Retail,NASDAQ,autos
+OXY,sp500,Energy,Oil & Gas Exploration & Production,NYSE,energy
+OKTA,sp500,Information Technology,Application Software,NASDAQ,software
+ODFL,sp500,Industrials,Cargo Ground Transportation,NASDAQ,transport
+OMC,sp500,Communication Services,Advertising,NYSE,media
+ON,sp500,Information Technology,Semiconductors,NASDAQ,semis
+OKE,sp500,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+ORCL,sp500,Information Technology,Application Software,NYSE,software
+OTIS,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+PCAR,sp500,Industrials,Construction Machinery & Heavy Transportation Equipment,NASDAQ,machinery
+PKG,sp500,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+PLTR,sp500,Information Technology,Application Software,NASDAQ,software
+PANW,sp500,Information Technology,Systems Software,NASDAQ,software
+PH,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+PAYX,sp500,Industrials,Human Resource & Employment Services,NASDAQ,bizsvc
+PYPL,sp500,Financials,Transaction & Payment Processing Services,NASDAQ,fintech
+PNR,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+PEP,sp500,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NASDAQ,staples
+PFE,sp500,Health Care,Pharmaceuticals,NYSE,pharma
+PCG,sp500,Utilities,Multi-Utilities,NYSE,utilities
+PM,sp500,Consumer Staples,Tobacco,NYSE,staples
+PSX,sp500,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+PNW,sp500,Utilities,Multi-Utilities,NYSE,utilities
+PNC,sp500,Financials,Diversified Banks,NYSE,banks
+PPG,sp500,Materials,Specialty Chemicals,NYSE,materials
+PPL,sp500,Utilities,Electric Utilities,NYSE,utilities
+PFG,sp500,Financials,Life & Health Insurance,NASDAQ,insurance
+PG,sp500,Consumer Staples,Personal Care Products,NYSE,staples
+PGR,sp500,Financials,Property & Casualty Insurance,NYSE,insurance
+PLD,sp500,Real Estate,Industrial REITs,NYSE,reits
+PRU,sp500,Financials,Life & Health Insurance,NYSE,insurance
+PTC,sp500,Information Technology,Application Software,NASDAQ,software
+PEG,sp500,Utilities,Electric Utilities,NYSE,utilities
+PSA,sp500,Real Estate,Self-Storage REITs,NYSE,reits
+PHM,sp500,Consumer Discretionary,Homebuilding,NYSE,homebuild
+Q,sp500,Information Technology,Semiconductor Materials & Equipment,NYSE,semis
+QCOM,sp500,Information Technology,Semiconductors,NASDAQ,semis
+PWR,sp500,Industrials,Construction & Engineering,NYSE,construction
+DGX,sp500,Health Care,Health Care Services,NYSE,healthsvc
+RL,sp500,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+RJF,sp500,Financials,Investment Banking & Brokerage,NYSE,banks
+RDDT,sp500,Communication Services,Interactive Media & Services,NYSE,media
+O,sp500,Real Estate,Retail REITs,NYSE,reits
+REG,sp500,Real Estate,Retail REITs,NASDAQ,reits
+REGN,sp500,Health Care,Biotechnology,NASDAQ,biotech
+RF,sp500,Financials,Regional Banks,NYSE,banks
+RSG,sp500,Industrials,Environmental & Facilities Services,NYSE,bizsvc
+RMD,sp500,Health Care,Health Care Equipment,NYSE,medtech
+RVTY,sp500,Health Care,Health Care Equipment,NYSE,medtech
+HOOD,sp500,Financials,Investment Banking & Brokerage,NASDAQ,banks
+ROK,sp500,Industrials,Electrical Components & Equipment,NYSE,machinery
+ROL,sp500,Industrials,Environmental & Facilities Services,NYSE,bizsvc
+ROP,sp500,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+ROST,sp500,Consumer Discretionary,Apparel Retail,NASDAQ,apparel
+RCL,sp500,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+RTX,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+SPGI,sp500,Financials,Financial Exchanges & Data,NYSE,capmkts
+CRM,sp500,Information Technology,Application Software,NYSE,software
+SNDK,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NASDAQ,hardware
+SBAC,sp500,Real Estate,Telecom Tower REITs,NASDAQ,reits
+SLB,sp500,Energy,Oil & Gas Equipment & Services,NYSE,energy
+STX,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NASDAQ,hardware
+SRE,sp500,Utilities,Multi-Utilities,NYSE,utilities
+NOW,sp500,Information Technology,Systems Software,NYSE,software
+SHW,sp500,Materials,Specialty Chemicals,NYSE,materials
+SPG,sp500,Real Estate,Retail REITs,NYSE,reits
+SKYD,sp500,Communication Services,Movies & Entertainment,NYSE,media
+SWKS,sp500,Information Technology,Semiconductors,NASDAQ,semis
+SJM,sp500,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+SW,sp500,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+SNA,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+SOLV,sp500,Health Care,Health Care Technology,NYSE,healthsvc
+SO,sp500,Utilities,Electric Utilities,NYSE,utilities
+LUV,sp500,Industrials,Passenger Airlines,NYSE,transport
+SWK,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+SBUX,sp500,Consumer Discretionary,Restaurants,NASDAQ,travel
+STT,sp500,Financials,Asset Management & Custody Banks,NYSE,banks
+STLD,sp500,Materials,Steel,NASDAQ,materials
+STE,sp500,Health Care,Health Care Equipment,NYSE,medtech
+SYK,sp500,Health Care,Health Care Equipment,NYSE,medtech
+SMCI,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NASDAQ,hardware
+SYF,sp500,Financials,Consumer Finance,NYSE,fintech
+SNPS,sp500,Information Technology,Application Software,NASDAQ,software
+SYY,sp500,Consumer Staples,Food Distributors,NYSE,staples
+TMUS,sp500,Communication Services,Wireless Telecommunication Services,NASDAQ,telecom
+TROW,sp500,Financials,Asset Management & Custody Banks,NASDAQ,banks
+TTWO,sp500,Communication Services,Interactive Home Entertainment,NASDAQ,media
+TPR,sp500,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+TRGP,sp500,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+TGT,sp500,Consumer Staples,Consumer Staples Merchandise Retail,NYSE,staples
+TEL,sp500,Information Technology,Electronic Manufacturing Services,NYSE,hardware
+TDY,sp500,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+TER,sp500,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+TSLA,sp500,Consumer Discretionary,Automobile Manufacturers,NASDAQ,autos
+TXN,sp500,Information Technology,Semiconductors,NASDAQ,semis
+TPL,sp500,Energy,Oil & Gas Exploration & Production,NYSE,energy
+TXT,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+TMO,sp500,Health Care,Life Sciences Tools & Services,NYSE,medtech
+TJX,sp500,Consumer Discretionary,Apparel Retail,NYSE,apparel
+TKO,sp500,Communication Services,Movies & Entertainment,NYSE,media
+TSCO,sp500,Consumer Discretionary,Other Specialty Retail,NASDAQ,retail
+TT,sp500,Industrials,Building Products,NYSE,construction
+TDG,sp500,Industrials,Aerospace & Defense,NYSE,aerodef
+TRV,sp500,Financials,Property & Casualty Insurance,NYSE,insurance
+TRMB,sp500,Information Technology,Application Software,NASDAQ,software
+TFC,sp500,Financials,Diversified Banks,NYSE,banks
+TWLO,sp500,Information Technology,Systems Software,NYSE,software
+TYL,sp500,Information Technology,Application Software,NYSE,software
+TSN,sp500,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+USB,sp500,Financials,Diversified Banks,NYSE,banks
+UBER,sp500,Industrials,Passenger Ground Transportation,NYSE,transport
+UDR,sp500,Real Estate,Multi-Family Residential REITs,NYSE,reits
+ULTA,sp500,Consumer Discretionary,Other Specialty Retail,NASDAQ,retail
+UNP,sp500,Industrials,Rail Transportation,NYSE,
+UAL,sp500,Industrials,Passenger Airlines,,transport
+UPS,sp500,Industrials,Air Freight & Logistics,NYSE,transport
+URI,sp500,Industrials,Trading Companies & Distributors,NYSE,machinery
+UNH,sp500,Health Care,Managed Health Care,NYSE,healthsvc
+UHS,sp500,Health Care,Health Care Facilities,NYSE,healthsvc
+VLO,sp500,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+VEEV,sp500,Health Care,Health Care Technology,NYSE,healthsvc
+VTR,sp500,Real Estate,Health Care REITs,NYSE,reits
+VLTO,sp500,Industrials,Environmental & Facilities Services,NYSE,bizsvc
+VRSN,sp500,Information Technology,Internet Services & Infrastructure,NASDAQ,itsvc
+VRSK,sp500,Industrials,Research & Consulting Services,NASDAQ,bizsvc
+VZ,sp500,Communication Services,Integrated Telecommunication Services,NYSE,telecom
+VRTX,sp500,Health Care,Biotechnology,NASDAQ,biotech
+VRT,sp500,Industrials,Electrical Components & Equipment,NYSE,machinery
+VTRS,sp500,Health Care,Pharmaceuticals,NASDAQ,pharma
+VICI,sp500,Real Estate,Hotel & Resort REITs,NYSE,reits
+V,sp500,Financials,Transaction & Payment Processing Services,NYSE,fintech
+VST,sp500,Utilities,Electric Utilities,NYSE,utilities
+VMRK,sp500,Real Estate,Multi-Family Residential REITs,NYSE,reits
+VMC,sp500,Materials,Construction Materials,NYSE,construction
+VYLR,sp500,Consumer Staples,Agricultural Products & Services,NYSE,staples
+WRB,sp500,Financials,Property & Casualty Insurance,NYSE,insurance
+GWW,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+WAB,sp500,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+WMT,sp500,Consumer Staples,Consumer Staples Merchandise Retail,NASDAQ,staples
+DIS,sp500,Communication Services,Movies & Entertainment,NYSE,media
+WM,sp500,Industrials,Environmental & Facilities Services,NYSE,bizsvc
+WAT,sp500,Health Care,Life Sciences Tools & Services,NYSE,medtech
+WEC,sp500,Utilities,Electric Utilities,NYSE,utilities
+WFC,sp500,Financials,Diversified Banks,NYSE,banks
+WELL,sp500,Real Estate,Health Care REITs,NYSE,reits
+WST,sp500,Health Care,Health Care Supplies,NYSE,medtech
+WDC,sp500,Information Technology,"Technology Hardware, Storage & Peripherals",NASDAQ,hardware
+WY,sp500,Real Estate,Timber REITs,NYSE,reits
+WSM,sp500,Consumer Discretionary,Homefurnishing Retail,NYSE,retail
+WMB,sp500,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+WTW,sp500,Financials,Insurance Brokers,NASDAQ,insurance
+WDAY,sp500,Information Technology,Application Software,NASDAQ,software
+WYNN,sp500,Consumer Discretionary,Casinos & Gaming,NASDAQ,travel
+XEL,sp500,Utilities,Multi-Utilities,NASDAQ,utilities
+XYL,sp500,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+YUM,sp500,Consumer Discretionary,Restaurants,NYSE,travel
+ZBRA,sp500,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+ZBH,sp500,Health Care,Health Care Equipment,NYSE,medtech
+ZTS,sp500,Health Care,Pharmaceuticals,NYSE,pharma
+AA,sp400,Materials,Aluminum,NYSE,materials
+AAL,sp400,Industrials,Passenger Airlines,NASDAQ,transport
+AAON,sp400,Industrials,Building Products,NASDAQ,construction
+ACI,sp400,Consumer Staples,Food Retail,NYSE,staples
+ACM,sp400,Industrials,Construction & Engineering,NYSE,construction
+ADC,sp400,Real Estate,Retail REITs,NYSE,reits
+AEIS,sp400,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+AFG,sp400,Financials,Multi-line Insurance,NYSE,insurance
+AGCO,sp400,Industrials,Agricultural & Farm Machinery,NYSE,machinery
+AGNC,sp400,Financials,Mortgage REITs,NASDAQ,reits
+AHR,sp400,Real Estate,Health Care REITs,NYSE,reits
+AIT,sp400,Industrials,Trading Companies & Distributors,NYSE,machinery
+ALGM,sp400,Information Technology,Semiconductors,NASDAQ,semis
+ALK,sp400,Industrials,Passenger Airlines,NYSE,transport
+ALLY,sp400,Financials,Consumer Finance,NYSE,fintech
+ALSN,sp400,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+ALV,sp400,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+AM,sp400,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+AMG,sp400,Financials,Asset Management & Custody Banks,NYSE,banks
+AMH,sp400,Real Estate,Single-Family Residential REITs,NYSE,reits
+AMKR,sp400,Information Technology,Semiconductors,NASDAQ,semis
+AN,sp400,Consumer Discretionary,Automotive Retail,NYSE,autos
+ANF,sp400,Consumer Discretionary,Apparel Retail,NYSE,apparel
+APG,sp400,Industrials,Construction & Engineering,NYSE,construction
+APPF,sp400,Information Technology,Application Software,NASDAQ,software
+AR,sp400,Energy,Oil & Gas Exploration & Production,NYSE,energy
+ARMK,sp400,Consumer Discretionary,Distributors,NYSE,retail
+ARW,sp400,Information Technology,Technology Distributors,NYSE,itsvc
+ARWR,sp400,Health Care,Biotechnology,NASDAQ,biotech
+ASB,sp400,Financials,Regional Banks,NYSE,banks
+ASH,sp400,Materials,Diversified Chemicals,NYSE,materials
+ATI,sp400,Industrials,Aerospace & Defense,NYSE,aerodef
+ATR,sp400,Materials,"Metal, Glass & Plastic Containers",NYSE,materials
+AVAV,sp400,Industrials,Aerospace & Defense,NASDAQ,aerodef
+AVNT,sp400,Materials,Specialty Chemicals,NYSE,materials
+AVT,sp400,Information Technology,Technology Distributors,NASDAQ,itsvc
+AVTR,sp400,Health Care,Life Sciences Tools & Services,NYSE,medtech
+AXTA,sp400,Materials,Specialty Chemicals,NYSE,materials
+AYI,sp400,Industrials,Electrical Components & Equipment,NYSE,machinery
+BAH,sp400,Industrials,Research & Consulting Services,NYSE,bizsvc
+BBWI,sp400,Consumer Discretionary,Other Specialty Retail,NYSE,retail
+BC,sp400,Consumer Discretionary,Leisure Products,NYSE,travel
+BCO,sp400,Industrials,Security & Alarm Services,NYSE,bizsvc
+BDC,sp400,Information Technology,Electronic Components,NYSE,hardware
+BHF,sp400,Financials,Life & Health Insurance,NASDAQ,insurance
+BILL,sp400,Information Technology,Application Software,NYSE,software
+BIO,sp400,Health Care,Life Sciences Tools & Services,NYSE,medtech
+BJ,sp400,Consumer Staples,Consumer Staples Merchandise Retail,NYSE,staples
+BMRN,sp400,Health Care,Biotechnology,NASDAQ,biotech
+BRKR,sp400,Health Care,Health Care Equipment,NASDAQ,medtech
+BROS,sp400,Consumer Discretionary,Restaurants,NYSE,travel
+BRX,sp400,Real Estate,Retail REITs,NYSE,reits
+BSY,sp400,Information Technology,Application Software,NASDAQ,software
+BTSG,sp400,Health Care,Health Care Services,NASDAQ,healthsvc
+BURL,sp400,Consumer Discretionary,Apparel Retail,NYSE,apparel
+BWA,sp400,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+BWXT,sp400,Industrials,Aerospace & Defense,NYSE,aerodef
+BYD,sp400,Consumer Discretionary,Casinos & Gaming,NYSE,travel
+CACI,sp400,Industrials,Diversified Support Services,NYSE,bizsvc
+CAR,sp400,Industrials,Passenger Ground Transportation,NASDAQ,transport
+CART,sp400,Consumer Staples,Food Retail,NASDAQ,staples
+CAVA,sp400,Consumer Discretionary,Restaurants,NYSE,travel
+CBSH,sp400,Financials,Regional Banks,NASDAQ,banks
+CBT,sp400,Materials,Diversified Chemicals,NYSE,materials
+CCK,sp400,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+CDE,sp400,Materials,Gold,NYSE,materials
+CDP,sp400,Real Estate,Office REITs,NYSE,reits
+CELH,sp400,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NASDAQ,staples
+CFR,sp400,Financials,Regional Banks,,banks
+CG,sp400,Financials,Asset Management & Custody Banks,NASDAQ,banks
+CGNX,sp400,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+CHDN,sp400,Consumer Discretionary,Casinos & Gaming,NASDAQ,travel
+CHE,sp400,Health Care,Health Care Services,NYSE,healthsvc
+CHH,sp400,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+CHRD,sp400,Energy,Oil & Gas Exploration & Production,NASDAQ,energy
+CHWY,sp400,Consumer Discretionary,Other Specialty Retail,NYSE,retail
+CHYM,sp400,Financials,Consumer Finance,NASDAQ,fintech
+CLF,sp400,Materials,Steel,NYSE,materials
+CLH,sp400,Industrials,Environmental & Facilities Services,NYSE,bizsvc
+CMC,sp400,Materials,Steel,NYSE,materials
+CNH,sp400,Industrials,Agricultural & Farm Machinery,NYSE,machinery
+CNM,sp400,Industrials,Trading Companies & Distributors,NYSE,machinery
+CNO,sp400,Financials,Life & Health Insurance,NYSE,insurance
+CNX,sp400,Energy,Oil & Gas Exploration & Production,NYSE,energy
+COKE,sp400,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NASDAQ,staples
+COLB,sp400,Financials,Regional Banks,NASDAQ,banks
+COLM,sp400,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NASDAQ,apparel
+CORT,sp400,Health Care,Pharmaceuticals,NASDAQ,pharma
+CR,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+CRBG,sp400,Financials,Asset Management & Custody Banks,NYSE,banks
+CROX,sp400,Consumer Discretionary,Footwear,NASDAQ,apparel
+CRS,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+CRUS,sp400,Information Technology,Semiconductors,NASDAQ,semis
+CSL,sp400,Industrials,Building Products[5],NYSE,construction
+CTRE,sp400,Real Estate,Health Care REITs,NYSE,reits
+CTVA,sp400,Materials,Fertilizers & Agricultural Chemicals,NYSE,materials
+CUBE,sp400,Real Estate,Industrial REITs,NYSE,reits
+CUZ,sp400,Real Estate,Office REITs,NYSE,reits
+CVLT,sp400,Information Technology,Systems Software,NASDAQ,software
+CW,sp400,Industrials,Aerospace & Defense,NYSE,aerodef
+CXT,sp400,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+CYTK,sp400,Health Care,Biotechnology,NASDAQ,biotech
+DAR,sp400,Consumer Staples,Agricultural Products & Services,NYSE,staples
+DBX,sp400,Information Technology,Application Software,NASDAQ,software
+DCI,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+DINO,sp400,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+DKS,sp400,Consumer Discretionary,Other Specialty Retail,NYSE,retail
+DLB,sp400,Information Technology,Application Software,NYSE,software
+DOCN,sp400,Information Technology,Internet Services & Infrastructure,NYSE,itsvc
+DOCS,sp400,Health Care,Health Care Technology,NYSE,healthsvc
+DOCU,sp400,Information Technology,Application Software,NASDAQ,software
+DT,sp400,Information Technology,Application Software,NYSE,software
+DTM,sp400,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+DUOL,sp400,Consumer Discretionary,Education Services,NASDAQ,bizsvc
+DY,sp400,Industrials,Construction & Engineering,NYSE,construction
+EAT,sp400,Consumer Discretionary,Restaurants,NYSE,travel
+EEFT,sp400,Financials,Transaction & Payment Processing Services,NASDAQ,fintech
+EGP,sp400,Real Estate,Industrial REITs,NYSE,reits
+EHC,sp400,Health Care,Health Care Facilities,NYSE,healthsvc
+ELAN,sp400,Health Care,Pharmaceuticals,NYSE,pharma
+ELF,sp400,Consumer Staples,Personal Care Products,NYSE,staples
+ELS,sp400,Real Estate,Single-Family Residential REITs,NYSE,reits
+ENS,sp400,Industrials,Electrical Components & Equipment,NYSE,machinery
+ENSG,sp400,Health Care,Health Care Facilities,NASDAQ,healthsvc
+ENTG,sp400,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+EPR,sp400,Real Estate,Other Specialized REITs,NYSE,reits
+EQH,sp400,Financials,Diversified Financial Services,NYSE,
+ESAB,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+ESNT,sp400,Financials,Commercial & Residential Mortgage Finance,NYSE,fintech
+EVR,sp400,Financials,Investment Banking & Brokerage,NYSE,banks
+EWBC,sp400,Financials,Regional Banks,NASDAQ,banks
+EXEL,sp400,Health Care,Biotechnology,NASDAQ,biotech
+EXLS,sp400,Industrials,Data Processing & Outsourced Services,NASDAQ,itsvc
+EXP,sp400,Materials,Construction Materials,NYSE,construction
+EXPO,sp400,Industrials,Research & Consulting Services,NASDAQ,bizsvc
+FAF,sp400,Financials,Property & Casualty Insurance,NYSE,insurance
+FBIN,sp400,Industrials,Building Products,NYSE,construction
+FCFS,sp400,Financials,Consumer Finance,NASDAQ,fintech
+FCN,sp400,Industrials,Research & Consulting Services,NYSE,bizsvc
+FFIN,sp400,Financials,Regional Banks,NASDAQ,banks
+FHI,sp400,Financials,Asset Management & Custody Banks,NYSE,banks
+FHN,sp400,Financials,Regional Banks,NYSE,banks
+FIVE,sp400,Consumer Discretionary,Other Specialty Retail,NASDAQ,retail
+FLG,sp400,Financials,Regional Banks,NYSE,banks
+FLR,sp400,Industrials,Construction & Engineering,NYSE,construction
+FLS,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+FN,sp400,Information Technology,Electronic Manufacturing Services,NYSE,hardware
+FNB,sp400,Financials,Regional Banks,NYSE,banks
+FND,sp400,Consumer Discretionary,Home Improvement Retail,NYSE,retail
+FNF,sp400,Financials,Property & Casualty Insurance,NYSE,insurance
+FORM,sp400,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+FOUR,sp400,Financials,Transaction & Payment Processing Services,NYSE,fintech
+FR,sp400,Real Estate,Industrial REITs,NYSE,reits
+FTI,sp400,Energy,Oil & Gas Equipment & Services,NYSE,energy
+G,sp400,Industrials,Data Processing & Outsourced Services,NYSE,itsvc
+GAP,sp400,Consumer Discretionary,Apparel Retail,NYSE,apparel
+GATX,sp400,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+GBCI,sp400,Financials,Regional Banks,NYSE,banks
+GEF,sp400,Materials,"Metal, Glass & Plastic Containers",NYSE,materials
+GGG,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+GHC,sp400,Consumer Discretionary,Education Services,NYSE,bizsvc
+GKOS,sp400,Health Care,Health Care Equipment,NYSE,medtech
+GLPI,sp400,Real Estate,Other Specialized REITs,NASDAQ,reits
+GME,sp400,Consumer Discretionary,Computer & Electronics Retail,NYSE,retail
+GMED,sp400,Health Care,Health Care Equipment,NYSE,medtech
+GNTX,sp400,Consumer Discretionary,Automotive Parts & Equipment,NASDAQ,autos
+GPK,sp400,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+GWRE,sp400,Information Technology,Application Software,NYSE,software
+GXO,sp400,Industrials,Air Freight & Logistics,NYSE,transport
+H,sp400,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+HAE,sp400,Health Care,Health Care Supplies,NYSE,medtech
+HALO,sp400,Health Care,Biotechnology,NASDAQ,biotech
+HGV,sp400,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+HIMS,sp400,Health Care,Health Care Services,NYSE,healthsvc
+HL,sp400,Materials,Silver,NYSE,materials
+HLI,sp400,Financials,Investment Banking & Brokerage,NYSE,banks
+HLNE,sp400,Financials,Asset Management & Custody Banks,NASDAQ,banks
+HOG,sp400,Consumer Discretionary,Motorcycle Manufacturers,NYSE,autos
+HOMB,sp400,Financials,Regional Banks,NYSE,banks
+HQY,sp400,Health Care,Managed Health Care,NASDAQ,healthsvc
+HR,sp400,Real Estate,Health Care REITs,NYSE,reits
+HRB,sp400,Consumer Discretionary,Specialized Consumer Services,NYSE,
+HUBS,sp400,Information Technology,Application Software,NYSE,software
+HWC,sp400,Financials,Regional Banks,NASDAQ,banks
+HXL,sp400,Industrials,Aerospace & Defense,NYSE,aerodef
+HZN,sp400,Utilities,Multi-Utilities,NYSE,utilities
+IBOC,sp400,Financials,Regional Banks,,banks
+IDA,sp400,Utilities,Electric Utilities,NYSE,utilities
+IDCC,sp400,Information Technology,Communications Equipment,NASDAQ,hardware
+IESC,sp400,Industrials,Construction & Engineering,NASDAQ,construction
+INGR,sp400,Consumer Staples,Agricultural Products & Services,NYSE,staples
+IPGP,sp400,Information Technology,Electronic Manufacturing Services,NASDAQ,hardware
+IRT,sp400,Real Estate,Multi-Family Residential REITs,NYSE,reits
+ITT,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+JAZZ,sp400,Health Care,Pharmaceuticals,NASDAQ,pharma
+JEF,sp400,Financials,Multi-Sector Holdings,NYSE,
+JHX,sp400,Materials,Construction Materials,NYSE,construction
+JLL,sp400,Real Estate,Real Estate Services,NYSE,reits
+KBH,sp400,Consumer Discretionary,Homebuilding,NYSE,homebuild
+KBR,sp400,Industrials,Diversified Support Services,NYSE,bizsvc
+KD,sp400,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+KEX,sp400,Industrials,Marine Transportation,NYSE,transport
+KNF,sp400,Materials,Construction Materials,NYSE,construction
+KNSL,sp400,Financials,Property & Casualty Insurance,NYSE,insurance
+KNX,sp400,Industrials,Cargo Ground Transportation,NYSE,transport
+KRC,sp400,Real Estate,Office REITs,NYSE,reits
+KRG,sp400,Real Estate,Retail REITs,NYSE,reits
+KRYS,sp400,Health Care,Biotechnology,NASDAQ,biotech
+KTOS,sp400,Industrials,Aerospace & Defense,NASDAQ,aerodef
+LAD,sp400,Consumer Discretionary,Automotive Retail,NYSE,autos
+LAMR,sp400,Real Estate,Other Specialized REITs,NASDAQ,reits
+LEA,sp400,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+LECO,sp400,Industrials,Industrial Machinery & Supplies & Components,NASDAQ,machinery
+LFUS,sp400,Information Technology,Electronic Components,NASDAQ,hardware
+LIVN,sp400,Health Care,Health Care Equipment,NASDAQ,medtech
+LNTH,sp400,Health Care,Health Care Supplies,NASDAQ,medtech
+LOPE,sp400,Consumer Discretionary,Education Services,NASDAQ,bizsvc
+LPX,sp400,Industrials,Building Products,NYSE,construction
+LSCC,sp400,Information Technology,Semiconductors,NASDAQ,semis
+LSTR,sp400,Industrials,Cargo Ground Transportation,NASDAQ,transport
+M,sp400,Consumer Discretionary,Broadline Retail,NYSE,retail
+MANH,sp400,Information Technology,Application Software,NASDAQ,software
+MAT,sp400,Consumer Discretionary,Leisure Products,NASDAQ,travel
+MEDP,sp400,Health Care,Life Sciences Tools & Services,NASDAQ,medtech
+MIDD,sp400,Industrials,Industrial Machinery & Supplies & Components,NASDAQ,machinery
+MKSI,sp400,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+MLI,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+MMS,sp400,Industrials,Data Processing & Outsourced Services,NYSE,itsvc
+MOG.A,sp400,Industrials,Aerospace & Defense,NYSE,aerodef
+MOH,sp400,Health Care,Managed Health Care,NYSE,healthsvc
+MORN,sp400,Financials,Financial Exchanges & Data,NASDAQ,capmkts
+MP,sp400,Materials,Diversified Metals & Mining,NYSE,materials
+MSA,sp400,Industrials,Office Services & Supplies,NYSE,bizsvc
+MSM,sp400,Industrials,Trading Companies & Distributors,NYSE,machinery
+MTDR,sp400,Energy,Oil & Gas Exploration & Production,NYSE,energy
+MTG,sp400,Financials,Reinsurance,NYSE,insurance
+MTN,sp400,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+MTSI,sp400,Information Technology,Semiconductors,NASDAQ,semis
+MTZ,sp400,Industrials,Construction & Engineering,NYSE,construction
+MUR,sp400,Energy,Oil & Gas Exploration & Production,NYSE,energy
+MUSA,sp400,Consumer Discretionary,Automotive Retail,NYSE,autos
+MZTI,sp400,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+NBIX,sp400,Health Care,Biotechnology,NASDAQ,biotech
+NEU,sp400,Materials,Specialty Chemicals,NYSE,materials
+NFG,sp400,Utilities,Gas Utilities,NYSE,utilities
+NJR,sp400,Utilities,Gas Utilities,NYSE,utilities
+NLY,sp400,Financials,Mortgage REITs,NYSE,reits
+NNN,sp400,Real Estate,Retail REITs,NYSE,reits
+NOV,sp400,Energy,Oil & Gas Equipment & Services,NYSE,energy
+NOVT,sp400,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+NTNX,sp400,Information Technology,Systems Software,NASDAQ,software
+NVST,sp400,Health Care,Health Care Supplies,NYSE,medtech
+NVT,sp400,Industrials,Electrical Components & Equipment,NYSE,machinery
+NXST,sp400,Communication Services,Broadcasting,NASDAQ,media
+NXT,sp400,Industrials,Electrical Components & Equipment,NASDAQ,machinery
+NYT,sp400,Communication Services,Publishing,NYSE,media
+OC,sp400,Industrials,Building Products,NYSE,construction
+OGE,sp400,Utilities,Multi-Utilities,NYSE,utilities
+OGS,sp400,Utilities,Gas Utilities,NYSE,utilities
+OHI,sp400,Real Estate,Health Care REITs,NYSE,reits
+OLED,sp400,Information Technology,Semiconductors,NASDAQ,semis
+OLLI,sp400,Consumer Discretionary,Broadline Retail,NASDAQ,retail
+ONB,sp400,Financials,Regional Banks,NASDAQ,banks
+ONTO,sp400,Information Technology,Semiconductor Materials & Equipment,NYSE,semis
+OPCH,sp400,Health Care,Health Care Facilities,NASDAQ,healthsvc
+ORA,sp400,Utilities,Renewable Electricity,NYSE,utilities
+ORI,sp400,Financials,Property & Casualty Insurance,NYSE,insurance
+OSK,sp400,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+OVV,sp400,Energy,Oil & Gas Exploration & Production,NYSE,energy
+OZK,sp400,Financials,Regional Banks,NASDAQ,banks
+PAG,sp400,Consumer Discretionary,Automotive Retail,NYSE,autos
+PATH,sp400,Information Technology,Systems Software,NYSE,software
+PAYC,sp400,Industrials,Human Resource & Employment Services[25],NYSE,bizsvc
+PB,sp400,Financials,Regional Banks,NYSE,banks
+PBF,sp400,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+PCTY,sp400,Industrials,Human Resource & Employment Services,NASDAQ,bizsvc
+PEGA,sp400,Information Technology,Application Software,NASDAQ,software
+PEN,sp400,Health Care,Health Care Equipment,NYSE,medtech
+PFGC,sp400,Consumer Staples,Food Distributors,NYSE,staples
+PII,sp400,Consumer Discretionary,Leisure Products,NYSE,travel
+PINS,sp400,Communication Services,Interactive Media & Services[26],NYSE,media
+PK,sp400,Real Estate,Hotel & Resort REITs,NYSE,reits
+PLNT,sp400,Consumer Discretionary,Leisure Facilities,NYSE,travel
+PNFP,sp400,Financials,Regional Banks,NYSE,banks
+POR,sp400,Utilities,Electric Utilities,NYSE,utilities
+POST,sp400,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+PPC,sp400,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+PR,sp400,Energy,Oil & Gas Exploration & Production,NYSE,energy
+PRI,sp400,Financials,Life & Health Insurance,NYSE,insurance
+PSN,sp400,Industrials,Aerospace & Defense,NYSE,aerodef
+PVH,sp400,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+QLYS,sp400,Information Technology,Systems Software,NASDAQ,software
+R,sp400,Industrials,Cargo Ground Transportation,NYSE,transport
+RBA,sp400,Industrials,Diversified Support Services,NYSE,bizsvc
+RBC,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+REXR,sp400,Real Estate,Industrial REITs,NYSE,reits
+RGA,sp400,Financials,Reinsurance,NYSE,insurance
+RGEN,sp400,Health Care,Biotechnology,NASDAQ,biotech
+RGLD,sp400,Materials,Gold,NASDAQ,materials
+RH,sp400,Consumer Discretionary,Homefurnishing Retail,NYSE,retail
+RIG,sp400,Energy,Oil & Gas Drilling[29],NYSE,energy
+RLI,sp400,Financials,Property & Casualty Insurance,NYSE,insurance
+RMBS,sp400,Information Technology,Semiconductors,NASDAQ,semis
+RNR,sp400,Financials,Reinsurance,NYSE,insurance
+ROIV,sp400,Health Care,Biotechnology,NASDAQ,biotech
+RPM,sp400,Materials,Specialty Chemicals,NYSE,materials
+RRC,sp400,Energy,Oil & Gas Exploration & Production,NYSE,energy
+RRX,sp400,Industrials,Electrical Components & Equipment,NYSE,machinery
+RS,sp400,Materials,Steel,NYSE,materials
+RYAN,sp400,Financials,Insurance Brokers,NYSE,insurance
+RYN,sp400,Real Estate,Timber REITs,NYSE,reits
+SAIA,sp400,Industrials,Cargo Ground Transportation,NASDAQ,transport
+SAIC,sp400,Industrials,Diversified Support Services,NASDAQ,bizsvc
+SANM,sp400,Information Technology,Electronic Manufacturing Services,NASDAQ,hardware
+SARO,sp400,Industrials,Aerospace & Defense,NYSE,aerodef
+SBRA,sp400,Real Estate,Health Care REITs,NASDAQ,reits
+SCI,sp400,Consumer Discretionary,Specialized Consumer Services,NYSE,
+SEIC,sp400,Financials,Asset Management & Custody Banks,NASDAQ,banks
+SF,sp400,Financials,Investment Banking & Brokerage,NYSE,banks
+SFM,sp400,Consumer Staples,Food Retail,NASDAQ,staples
+SGI,sp400,Consumer Discretionary,Home Furnishings,NYSE,homebuild
+SHC,sp400,Health Care,Health Care Services,NASDAQ,healthsvc
+SIGI,sp400,Financials,Property & Casualty Insurance,NASDAQ,insurance
+SIRI,sp400,Communication Services,Broadcasting,NASDAQ,media
+SITM,sp400,Information Technology,Semiconductors,NASDAQ,semis
+SLAB,sp400,Information Technology,Semiconductors,NASDAQ,semis
+SLGN,sp400,Materials,"Metal, Glass & Plastic Containers",NYSE,materials
+SLM,sp400,Financials,Consumer Finance,NASDAQ,fintech
+SMG,sp400,Materials,Fertilizers & Agricultural Chemicals,NYSE,materials
+SMTC,sp400,Information Technology,Semiconductors,NASDAQ,semis
+SNX,sp400,Information Technology,Technology Distributors,NYSE,itsvc
+SOLS,sp400,Materials,Specialty Chemicals,NASDAQ,materials
+SON,sp400,Materials,Paper & Plastic Packaging Products & Materials,NYSE,materials
+SPXC,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+SR,sp400,Utilities,Gas Utilities,NYSE,utilities
+SSB,sp400,Financials,Regional Banks,NYSE,banks
+SSD,sp400,Industrials,Building Products,NYSE,construction
+ST,sp400,Industrials,Electrical Components & Equipment,NYSE,machinery
+STAG,sp400,Real Estate,Industrial REITs,NYSE,reits
+STRL,sp400,Industrials,Construction & Engineering,NASDAQ,construction
+STWD,sp400,Financials,Mortgage REITs,NYSE,reits
+SUI,sp400,Real Estate,Single-Family Residential REITs,NYSE,reits
+SWX,sp400,Utilities,Gas Utilities,NYSE,utilities
+SYNA,sp400,Information Technology,Semiconductors,NASDAQ,semis
+TEX,sp400,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+THC,sp400,Health Care,Health Care Facilities,NYSE,healthsvc
+THG,sp400,Financials,Property & Casualty Insurance,NYSE,insurance
+THO,sp400,Consumer Discretionary,Leisure Products,NYSE,travel
+TKR,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+TLN,sp400,Utilities,Independent Power Producers & Energy Traders,NASDAQ,utilities
+TNL,sp400,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+TOL,sp400,Consumer Discretionary,Homebuilding,NYSE,homebuild
+TOST,sp400,Financials,Transaction & Payment Processing Services,NYSE,fintech
+TREX,sp400,Industrials,Building Products,NYSE,construction
+TRU,sp400,Industrials,Research & Consulting Services,NYSE,bizsvc
+TTC,sp400,Industrials,Agricultural & Farm Machinery,NYSE,machinery
+TTEK,sp400,Industrials,Construction & Engineering,NASDAQ,construction
+TTMI,sp400,Information Technology,Electronic Manufacturing Services,NASDAQ,hardware
+TXCP[35],sp400,Financials,Regional Banks,,banks
+TXNM,sp400,Utilities,Electric Utilities,NYSE,utilities
+TXRH,sp400,Consumer Discretionary,Restaurants,NASDAQ,travel
+UBSI,sp400,Financials,Regional Banks,,banks
+UFPI,sp400,Industrials,Building Products,NASDAQ,construction
+UGI,sp400,Utilities,Gas Utilities,NYSE,utilities
+ULS,sp400,Industrials,Research & Consulting Services,NYSE,bizsvc
+UMBF,sp400,Financials,Regional Banks,NASDAQ,banks
+UNM,sp400,Financials,Life & Health Insurance,NYSE,insurance
+USFD,sp400,Consumer Staples,Food Distributors,NYSE,staples
+UTHR,sp400,Health Care,Biotechnology,,biotech
+VC,sp400,Consumer Discretionary,Automotive Parts & Equipment,NASDAQ,autos
+VFC,sp400,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+VIAV,sp400,Information Technology,Communications Equipment,NASDAQ,hardware
+VICR,sp400,Industrials,Electrical Components & Equipment,NASDAQ,machinery
+VLY,sp400,Financials,Regional Banks,NASDAQ,banks
+VMI,sp400,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+VNO,sp400,Real Estate,Office REITs,NYSE,reits
+VNOM,sp400,Energy,Oil & Gas Storage & Transportation,NASDAQ,energy
+VNT,sp400,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+VOYA,sp400,Financials,Multi-Sector Holdings,NYSE,
+VVV,sp400,Consumer Discretionary,Automotive Retail,NYSE,autos
+WAL,sp400,Financials,Regional Banks,NYSE,banks
+WCC,sp400,Industrials,Trading Companies & Distributors,NYSE,machinery
+WEX,sp400,Financials,Transaction & Payment Processing Services,NYSE,fintech
+WFRD,sp400,Energy,Oil & Gas Equipment & Services,NASDAQ,energy
+WH,sp400,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+WHR,sp400,Consumer Discretionary,Household Appliances,NYSE,homebuild
+WING,sp400,Consumer Discretionary,Restaurants,NASDAQ,travel
+WLK,sp400,Materials,Specialty Chemicals,NYSE,materials
+WMG,sp400,Communication Services,Movies & Entertainment,NASDAQ,media
+WMS,sp400,Industrials,Building Products,NYSE,construction
+WPC,sp400,Real Estate,Diversified REITs,NYSE,reits
+WSO,sp400,Industrials,Trading Companies & Distributors,NYSE,machinery
+WTFC,sp400,Financials,Regional Banks,NASDAQ,banks
+WTRG,sp400,Utilities,Water Utilities,NYSE,utilities
+WTS,sp400,Industrials,Building Products,NYSE,construction
+WWD,sp400,Industrials,Electrical Components & Equipment,NASDAQ,machinery
+XPO,sp400,Industrials,Cargo Ground Transportation,NYSE,transport
+XRAY,sp400,Health Care,Health Care Supplies,NASDAQ,medtech
+YETI,sp400,Consumer Discretionary,Leisure Products,NYSE,travel
+ZION,sp400,Financials,Regional Banks,NASDAQ,banks
+AAMI,sp600,Financials,Asset Management & Custody Banks,NYSE,banks
+AAP,sp600,Consumer Discretionary,Automotive Retail,NYSE,autos
+AAT,sp600,Real Estate,Diversified REITs,NYSE,reits
+ABCB,sp600,Financials,Regional Banks,NYSE,banks
+ABG,sp600,Consumer Discretionary,Automotive Retail,NYSE,autos
+ABM,sp600,Industrials,Environmental & Facilities Services,NYSE,bizsvc
+ABR,sp600,Financials,Mortgage REITs,NYSE,reits
+ACA,sp600,Industrials,Construction & Engineering,,construction
+ACAD,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+ACHC,sp600,Health Care,Health Care Facilities,NASDAQ,healthsvc
+ACIW,sp600,Information Technology,Application Software,NASDAQ,software
+ACLS,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+ACMR,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+ACT,sp600,Financials,Commercial & Residential Mortgage Finance,NASDAQ,fintech
+ADAM,sp600,Real Estate,Mortgage REITs,NASDAQ,reits
+ADEA,sp600,Information Technology,IT Consulting & Other Services,NASDAQ,itsvc
+ADIG,sp600,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+ADMA,sp600,Health Care,Biotechnology,NASDAQ,biotech
+ADNT,sp600,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+ADT,sp600,Consumer Discretionary,Specialized Consumer Services,NYSE,
+ADUS,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+AEO,sp600,Consumer Discretionary,Apparel Retail,NYSE,apparel
+AESI,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+AGNT,sp600,Real Estate,Real Estate Services,NASDAQ,reits
+AGO,sp600,Financials,Property & Casualty Insurance,NYSE,insurance
+AGX,sp600,Industrials,Construction & Engineering,NYSE,construction
+AGYS,sp600,Information Technology,Application Software,NASDAQ,software
+AHCO,sp600,Health Care,Health Care Equipment,NASDAQ,medtech
+AIN,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+AIR,sp600,Industrials,Aerospace & Defense,NYSE,aerodef
+AKR,sp600,Real Estate,Retail REITs,NYSE,reits
+ALG,sp600,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+ALGT,sp600,Industrials,Passenger Airlines,NASDAQ,transport
+ALHC,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+ALKS,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+ALRM,sp600,Financials,Application Software,NASDAQ,software
+AMN,sp600,Health Care,Health Care Services,NYSE,healthsvc
+AMPH,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+AMR,sp600,Materials,Steel,NYSE,materials
+AMRX,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+AMSF,sp600,Financials,Property & Casualty Insurance,NASDAQ,insurance
+AMTM,sp600,Industrials,Diversified Support Services,NYSE,bizsvc
+ANDE,sp600,Consumer Staples,Food Distributors,NASDAQ,staples
+ANIP,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+AORT,sp600,Health Care,Health Care Equipment,NYSE,medtech
+AOSL,sp600,Information Technology,Semiconductors,NASDAQ,semis
+APAM,sp600,Financials,Asset Management & Custody Banks,NYSE,banks
+APLE,sp600,Real Estate,Hotel & Resort REITs,NYSE,reits
+APOG,sp600,Industrials,Building Products,NASDAQ,construction
+ARCB,sp600,Industrials,Cargo Ground Transportation,NASDAQ,transport
+ARLO,sp600,Information Technology,Communications Equipment,NYSE,hardware
+AROC,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+ARR,sp600,Real Estate,Mortgage REITs,NYSE,reits
+ASO,sp600,Consumer Discretionary,Other Specialty Retail,NASDAQ,retail
+ASTE,sp600,Industrials,Construction Machinery & Heavy Transportation Equipment,NASDAQ,machinery
+ASTH,sp600,Health Care,Health Care Facilities,NASDAQ,healthsvc
+ATEN,sp600,Information Technology,Systems Software,NYSE,software
+ATMU,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+AUB,sp600,Financials,Regional Banks,NYSE,banks
+AVA,sp600,Utilities,Multi-Utilities,NYSE,utilities
+AWI,sp600,Industrials,Building Products,NYSE,construction
+AWR,sp600,Utilities,Water Utilities,NYSE,utilities
+AX,sp600,Financials,Regional Banks,NYSE,banks
+AZTA,sp600,Health Care,Life Sciences Tools & Services,NASDAQ,medtech
+AZZ,sp600,Industrials,Heavy Electrical Equipment,NYSE,machinery
+BANC,sp600,Financials,Regional Banks,NYSE,banks
+BANF,sp600,Financials,Regional Banks,NASDAQ,banks
+BANR,sp600,Financials,Regional Banks,NASDAQ,banks
+BBT,sp600,Financials,Regional Banks,NYSE,banks
+BCC,sp600,Industrials,Building Products,NYSE,construction
+BCPC,sp600,Materials,Specialty Chemicals,NASDAQ,materials
+BFAM,sp600,Consumer Discretionary,Specialized Consumer Services,NYSE,
+BFH,sp600,Financials,Consumer Finance,NYSE,fintech
+BFS,sp600,Real Estate,Retail REITs,NYSE,reits
+BGC,sp600,Financials,Investment Banking & Brokerage,NASDAQ,banks
+BHE,sp600,Information Technology,Electronic Manufacturing Services,NYSE,hardware
+BJRI,sp600,Consumer Discretionary,Restaurants,NASDAQ,travel
+BKE,sp600,Consumer Discretionary,Apparel Retail,NYSE,apparel
+BKU,sp600,Financials,Regional Banks,NYSE,banks
+BL,sp600,Information Technology,Application Software,NASDAQ,software
+BLFS,sp600,Health Care,Health Care Supplies,,medtech
+BLKB,sp600,Information Technology,Application Software,NASDAQ,software
+BMI,sp600,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+BNL,sp600,Real Estate,Industrial REITs,NYSE,reits
+BOH,sp600,Financials,Regional Banks,NYSE,banks
+BOOT,sp600,Consumer Discretionary,Apparel Retail,NYSE,apparel
+BOX,sp600,Information Technology,Application Software,NYSE,software
+BRC,sp600,Industrials,Commercial Printing,NYSE,
+BTU,sp600,Energy,Coal & Consumable Fuels,NYSE,energy
+BXMT,sp600,Financials,Mortgage REITs,NYSE,reits
+CACC,sp600,Financials,Specialized Finance,NASDAQ,
+CAG,sp600,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+CAKE,sp600,Consumer Discretionary,Restaurants,NASDAQ,travel
+CALM,sp600,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+CALX,sp600,Information Technology,Application Software,NYSE,software
+CALY,sp600,Consumer Discretionary,Leisure Products,NYSE,travel
+CARG,sp600,Communication Services,Interactive Media & Services,NASDAQ,media
+CASH,sp600,Financials,Regional Banks,NASDAQ,banks
+CATY,sp600,Financials,Regional Banks,NASDAQ,banks
+CBRL,sp600,Consumer Discretionary,Restaurants,NASDAQ,travel
+CBU,sp600,Financials,Regional Banks,NYSE,banks
+CC,sp600,Materials,Diversified Chemicals,NYSE,materials
+CCOI,sp600,Communication Services,Alternative Carriers,NASDAQ,
+CCS,sp600,Consumer Discretionary,Homebuilding,NYSE,homebuild
+CE,sp600,Materials,Specialty Chemicals,NYSE,materials
+CENT,sp600,Consumer Staples,Household Products,NASDAQ,staples
+CENTA,sp600,Consumer Staples,Household Products,NASDAQ,staples
+CENX,sp600,Materials,Aluminum,NASDAQ,materials
+CERT,sp600,Health Care,Health Care Technology,NASDAQ,healthsvc
+CFFN,sp600,Financials,Regional Banks,NASDAQ,banks
+CHCO,sp600,Financials,Regional Banks,NASDAQ,banks
+CHEF,sp600,Consumer Staples,Food Distributors,NASDAQ,staples
+CLSK,sp600,Information Technology,Internet Services & Infrastructure,NASDAQ,itsvc
+CNK,sp600,Communication Services,Movies & Entertainment,NYSE,media
+CNMD,sp600,Health Care,Health Care Equipment,NYSE,medtech
+CNR,sp600,Energy,Coal & Consumable Fuels,NYSE,energy
+CNS,sp600,Financials,Asset Management & Custody Banks,NYSE,banks
+CNXC,sp600,Industrials,Data Processing & Outsourced Services,NASDAQ,itsvc
+CNXN,sp600,Information Technology,Technology Distributors,NASDAQ,itsvc
+COCO,sp600,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NASDAQ,staples
+COHU,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+COLL,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+CON,sp600,Health Care,Health Care Services,NYSE,healthsvc
+COTY,sp600,Consumer Staples,Personal Care Products,NYSE,staples
+CPB,sp600,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+CPF,sp600,Financials,Regional Banks,NYSE,banks
+CPK,sp600,Utilities,Gas Utilities,NYSE,utilities
+CRC,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+CRGY,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+CRI,sp600,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+CRK,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+CRSR,sp600,Information Technology,"Technology Hardware, Storage & Peripherals",NASDAQ,hardware
+CRVL,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+CSR,sp600,Real Estate,Multi-Family Residential REITs,NYSE,reits
+CSW,sp600,Industrials,Industrial Conglomerates,NYSE,machinery
+CTS,sp600,Information Technology,Electronic Manufacturing Services,NYSE,hardware
+CUBI,sp600,Financials,Regional Banks,NYSE,banks
+CURB,sp600,Real Estate,Retail REITs,NYSE,reits
+CVBF,sp600,Financials,Regional Banks,NASDAQ,banks
+CVCO,sp600,Consumer Discretionary,Homebuilding,NASDAQ,homebuild
+CVI,sp600,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+CVSA,sp600,Consumer Discretionary,Education Services,NYSE,bizsvc
+CWEN,sp600,Utilities,Renewable Electricity,NYSE,utilities
+CWEN.A,sp600,Utilities,Renewable Electricity,,utilities
+CWK,sp600,Real Estate,Real Estate Services,NYSE,reits
+CWST,sp600,Industrials,Environmental & Facilities Services,NASDAQ,bizsvc
+CWT,sp600,Utilities,Water Utilities,NYSE,utilities
+CXM,sp600,Information Technology,Application Software,NYSE,software
+CXW,sp600,Industrials,Diversified Support Services,NYSE,bizsvc
+CZR,sp600,Consumer Discretionary,Casinos & Gaming,NASDAQ,travel
+DAN,sp600,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+DAVE,sp600,Financials,Consumer Finance,NASDAQ,fintech
+DBD,sp600,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+DCH,sp600,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+DCOM,sp600,Financials,Regional Banks,NYSE,banks
+DEA,sp600,Real Estate,Office REITs,NYSE,reits
+DEI,sp600,Real Estate,Office REITs,NYSE,reits
+DFH,sp600,Consumer Discretionary,Homebuilding,NYSE,homebuild
+DFIN,sp600,Financials,Financial Exchanges & Data,NYSE,capmkts
+DGII,sp600,Information Technology,Communications Equipment,NASDAQ,hardware
+DIOD,sp600,Information Technology,Semiconductors,NASDAQ,semis
+DLX,sp600,Industrials,Commercial Printing,NYSE,
+DMC,sp600,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+DNOW,sp600,Industrials,Trading Companies & Distributors,NYSE,machinery
+DORM,sp600,Consumer Discretionary,Automotive Parts & Equipment,NASDAQ,autos
+DRH,sp600,Real Estate,Hotel & Resort REITs,NASDAQ,reits
+DV,sp600,Communication Services,Advertising,,media
+DXC,sp600,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+DXPE,sp600,Industrials,Trading Companies & Distributors,NASDAQ,machinery
+EBC,sp600,Financials,Regional Banks,NASDAQ,banks
+ECG,sp600,Industrials,Construction & Engineering,NYSE,construction
+ECPG,sp600,Financials,Consumer Finance,NASDAQ,fintech
+EFC,sp600,Financials,Specialized Finance,NYSE,
+EFOR,sp600,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+EGBN,sp600,Financials,Regional Banks,NASDAQ,banks
+EIG,sp600,Financials,Property & Casualty Insurance,NYSE,insurance
+EMN,sp600,Materials,Specialty Chemicals,NYSE,materials
+ENOV,sp600,Health Care,Health Care Equipment,NYSE,medtech
+ENPH,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+ENR,sp600,Consumer Staples,Household Products,NYSE,staples
+ENVA,sp600,Financials,Consumer Finance,NYSE,fintech
+EPAC,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+EPAM,sp600,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+EPC,sp600,Consumer Staples,Household Products,NYSE,staples
+EPRT,sp600,Real Estate,Diversified REITs,NYSE,reits
+ESE,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+ESI,sp600,Materials,Specialty Chemicals,NYSE,materials
+ETSY,sp600,Consumer Discretionary,Broadline Retail,NYSE,retail
+EVTC,sp600,Financials,Transaction & Payment Processing Services,NYSE,fintech
+EXTR,sp600,Information Technology,Communications Equipment,NASDAQ,hardware
+EYE,sp600,Consumer Discretionary,Other Specialty Retail,NASDAQ,retail
+EZPW,sp600,Financials,Consumer Finance,NASDAQ,fintech
+FA,sp600,Industrials,Human Resource & Employment Services,NASDAQ,bizsvc
+FBK,sp600,Financials,Regional Banks,NYSE,banks
+FBNC,sp600,Financials,Regional Banks,NASDAQ,banks
+FBP,sp600,Financials,Regional Banks,NYSE,banks
+FBRT,sp600,Real Estate,Mortgage REITs,NYSE,reits
+FCF,sp600,Financials,Regional Banks,NYSE,banks
+FCPT,sp600,Real Estate,Other Specialized REITs,NYSE,reits
+FELE,sp600,Industrials,Industrial Machinery & Supplies & Components,NASDAQ,machinery
+FFBC,sp600,Financials,Regional Banks,NASDAQ,banks
+FG,sp600,Financials,Life & Health Insurance,NYSE,insurance
+FHB,sp600,Financials,Regional Banks,NASDAQ,banks
+FIBK,sp600,Financials,Regional Banks,NASDAQ,banks
+FIVN,sp600,Information Technology,Application Software,NASDAQ,software
+FIZZ,sp600,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NASDAQ,staples
+FLO,sp600,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+FMC,sp600,Materials,Fertilizers & Agricultural Chemicals,NYSE,materials
+FOXF,sp600,Consumer Discretionary,Automotive Parts & Equipment,NASDAQ,autos
+FRPT,sp600,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+FSS,sp600,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+FTDR,sp600,Consumer Discretionary,Specialized Consumer Services,NASDAQ,
+FTRE,sp600,Health Care,Biotechnology,NASDAQ,biotech
+FUL,sp600,Materials,Specialty Chemicals,NYSE,materials
+FULT,sp600,Financials,Regional Banks,NASDAQ,banks
+FUN,sp600,Consumer Discretionary,Leisure Facilities,NYSE,travel
+GBX,sp600,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+GEO,sp600,Industrials,Environmental & Facilities Services,NYSE,bizsvc
+GFF,sp600,Industrials,Building Products,NYSE,construction
+GIII,sp600,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NASDAQ,apparel
+GNL,sp600,Real Estate,Diversified REITs,NYSE,reits
+GNW,sp600,Financials,Multi-line Insurance,NYSE,insurance
+GO,sp600,Consumer Staples,Food Retail,NASDAQ,staples
+GOLF,sp600,Consumer Discretionary,Leisure Products,NYSE,travel
+GPI,sp600,Consumer Discretionary,Automotive Retail,NYSE,autos
+GPOR,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+GRBK,sp600,Consumer Discretionary,Homebuilding,NYSE,homebuild
+GSHD,sp600,Financials,Insurance Brokers,NASDAQ,insurance
+GT,sp600,Consumer Discretionary,Tires & Rubber,NASDAQ,
+GTES,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+GTM,sp600,Communication Services,Interactive Media & Services,NASDAQ,media
+GTY,sp600,Real Estate,Retail REITs,NYSE,reits
+GVA,sp600,Industrials,Construction & Engineering,NYSE,construction
+HAFC,sp600,Financials,Regional Banks,NASDAQ,banks
+HASI,sp600,Financials,Specialized Finance,NYSE,
+HAYW,sp600,Industrials,Electrical Components & Equipment,NYSE,machinery
+HCC,sp600,Materials,Steel,NYSE,materials
+HCI,sp600,Financials,Property & Casualty Insurance,NYSE,insurance
+HCSG,sp600,Industrials,Environmental & Facilities Services,NASDAQ,bizsvc
+HE,sp600,Utilities,Electric Utilities,NYSE,utilities
+HFWA,sp600,Financials,Regional Banks,NASDAQ,banks
+HIW,sp600,Real Estate,Office REITs,NYSE,reits
+HLIT,sp600,Information Technology,Communications Equipment,NASDAQ,hardware
+HLX,sp600,Energy,Oil & Gas Equipment & Services,,energy
+HMN,sp600,Financials,Multi-line Insurance,NYSE,insurance
+HNI,sp600,Industrials,Office Services & Supplies,NYSE,bizsvc
+HOPE,sp600,Financials,Regional Banks,NASDAQ,banks
+HP,sp600,Energy,Oil & Gas Drilling,NYSE,energy
+HRMY,sp600,Health Care,Biotechnology,NASDAQ,biotech
+HSTM,sp600,Health Care,Health Care Technology,NASDAQ,healthsvc
+HTH,sp600,Financials,Regional Banks,NYSE,banks
+HTLD,sp600,Industrials,Cargo Ground Transportation,NASDAQ,transport
+HTO,sp600,Utilities,Water Utilities,NASDAQ,utilities
+HUBG,sp600,Industrials,Air Freight & Logistics,NASDAQ,transport
+HWKN,sp600,Materials,Commodity Chemicals,NASDAQ,materials
+HZO,sp600,Consumer Discretionary,Other Specialty Retail,,retail
+IART,sp600,Health Care,Health Care Equipment,NASDAQ,medtech
+IBP,sp600,Consumer Discretionary,Homebuilding,NYSE,homebuild
+ICHR,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+ICUI,sp600,Health Care,Health Care Supplies,NASDAQ,medtech
+IIPR,sp600,Real Estate,Industrial REITs,NYSE,reits
+INDB,sp600,Financials,Regional Banks,NASDAQ,banks
+INDV,sp600,Health Care,Pharmaceuticals,,pharma
+INSP,sp600,Health Care,Health Care Equipment,NYSE,medtech
+INSW,sp600,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+INVA,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+INVX,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+IOSP,sp600,Materials,Specialty Chemicals,NASDAQ,materials
+IPAR,sp600,Consumer Staples,Household Products,NASDAQ,staples
+IRDM,sp600,Communication Services,Alternative Carriers,NASDAQ,
+ITGR,sp600,Health Care,Health Care Equipment,,medtech
+ITRI,sp600,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+IVT,sp600,Real Estate,Retail REITs,NYSE,reits
+JBGS,sp600,Real Estate,Office REITs,NYSE,reits
+JBLU,sp600,Industrials,Passenger Airlines,NASDAQ,transport
+JBSS,sp600,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+JBTM,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+JJSF,sp600,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+JOE,sp600,Real Estate,Real Estate Development,NYSE,reits
+JXN,sp600,Financials,Life & Health Insurance,NYSE,insurance
+KAI,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+KALU,sp600,Materials,Aluminum,NASDAQ,materials
+KFY,sp600,Industrials,Human Resource & Employment Services,NYSE,bizsvc
+KGS,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+KLIC,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+KMPR,sp600,Financials,Multi-line Insurance,NYSE,insurance
+KMT,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+KMX,sp600,Consumer Discretionary,Automotive Retail,NYSE,autos
+KN,sp600,Information Technology,Electronic Components,NYSE,hardware
+KNTK,sp600,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+KOP,sp600,Materials,Commodity Chemicals,NYSE,materials
+KRMN,sp600,Industrials,Aerospace & Defense,NYSE,aerodef
+KSS,sp600,Consumer Discretionary,Broadline Retail,NYSE,retail
+KTB,sp600,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+KWR,sp600,Materials,Specialty Chemicals,NYSE,materials
+LAUR,sp600,Consumer Discretionary,Education Services,NASDAQ,bizsvc
+LAZ,sp600,Financials,Diversified Capital Markets,NYSE,capmkts
+LBRT,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+LCII,sp600,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+LEG,sp600,Consumer Discretionary,Home Furnishings,,homebuild
+LEU,sp600,Energy,Coal & Consumable Fuels,NYSE,energy
+LFST,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+LGIH,sp600,Consumer Discretionary,Homebuilding,NASDAQ,homebuild
+LIF,sp600,Information Technology,Application Software,NASDAQ,software
+LGND,sp600,Health Care,Biotechnology,NASDAQ,biotech
+LKFN,sp600,Financials,Regional Banks,NASDAQ,banks
+LKQ,sp600,Consumer Discretionary,Distributors,NASDAQ,retail
+LMAT,sp600,Health Care,Health Care Equipment,NASDAQ,medtech
+LNC,sp600,Financials,Multi-line Insurance,NYSE,insurance
+LNN,sp600,Materials,Agricultural & Farm Machinery,NYSE,machinery
+LPG,sp600,Energy,Oil & Gas Storage & Transportation,NYSE,energy
+LQDA,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+LQDT,sp600,Industrials,Diversified Support Services,NASDAQ,bizsvc
+LRN,sp600,Consumer Discretionary,Education Services,NYSE,bizsvc
+LTC,sp600,Real Estate,Health Care REITs,NYSE,reits
+LTH,sp600,Consumer Discretionary,Leisure Facilities,NYSE,travel
+LUMN,sp600,Communication Services,Alternative Carriers,NASDAQ,
+LW,sp600,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+LXP,sp600,Real Estate,Diversified REITs,,reits
+LYFT,sp600,Industrials,Passenger Ground Transportation,NASDAQ,transport
+LZ,sp600,Industrials,Research & Consulting Services,NASDAQ,bizsvc
+LZB,sp600,Consumer Discretionary,Home Furnishings,NYSE,homebuild
+MAC,sp600,Real Estate,Retail REITs,NYSE,reits
+MAN,sp600,Industrials,Human Resource & Employment Services,NYSE,bizsvc
+MARA,sp600,Information Technology,Internet Services & Infrastructure,NASDAQ,itsvc
+MATW,sp600,Consumer Discretionary,Specialized Consumer Services,NASDAQ,
+MATX,sp600,Industrials,Marine Transportation,NYSE,transport
+MBC,sp600,Industrials,Building Products,NYSE,construction
+MBGL,sp600,Industrials,Data Processing & Outsourced Services,NYSE,itsvc
+MBIN,sp600,Financials,Regional Banks,NASDAQ,banks
+MC,sp600,Financials,Investment Banking & Brokerage,NYSE,banks
+MCRI,sp600,Consumer Discretionary,Casinos & Gaming,NASDAQ,travel
+MCY,sp600,Financials,Property & Casualty Insurance,NYSE,insurance
+MD,sp600,Health Care,Health Care Services,NYSE,healthsvc
+MDU,sp600,Utilities,Multi-Utilities,NYSE,utilities
+MFP,sp600,Industrials,Industrial Machinery & Supplies & Components,NASDAQ,machinery
+MGEE,sp600,Utilities,Electric Utilities,NASDAQ,utilities
+MGY,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+MHK,sp600,Consumer Discretionary,Home Furnishings,NYSE,homebuild
+MHO,sp600,Consumer Discretionary,Homebuilding,NYSE,homebuild
+MIR,sp600,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+MKTX,sp600,Financials,Financial Exchanges & Data,NASDAQ,capmkts
+MLKN,sp600,Industrials,Office Services & Supplies,NASDAQ,bizsvc
+MMI,sp600,Real Estate,Real Estate Services,NYSE,reits
+MMSI,sp600,Health Care,Health Care Supplies,NASDAQ,medtech
+MPT,sp600,Real Estate,Health Care REITs,NYSE,reits
+MRCY,sp600,Industrials,Electrical Components & Equipment,NASDAQ,machinery
+MRP,sp600,Real Estate,Single-Family Residential REITs,NYSE,reits
+MRTN,sp600,Industrials,Cargo Ground Transportation,NASDAQ,transport
+MSEX,sp600,Utilities,Water Utilities,NASDAQ,utilities
+MSGK,sp600,Communication Services,Movies & Entertainment,NYSE,media
+MTCH,sp600,Communication Services,Interactive Media & Services,NASDAQ,media
+MTH,sp600,Consumer Discretionary,Homebuilding,NYSE,homebuild
+MTRN,sp600,Materials,Diversified Metals & Mining,NYSE,materials
+MTUS,sp600,Materials,Steel,NYSE,materials
+MTX,sp600,Materials,Specialty Chemicals,NYSE,materials
+MWA,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+MXL,sp600,Information Technology,Semiconductors,NASDAQ,semis
+MYRG,sp600,Industrials,Construction & Engineering,NASDAQ,construction
+NABL,sp600,Information Technology,Systems Software,NYSE,software
+NATL,sp600,Financials,Transaction & Payment Processing Services,NYSE,fintech
+NAVI,sp600,Financials,Consumer Finance,NASDAQ,fintech
+NBHC,sp600,Financials,Regional Banks,NYSE,banks
+NBTB,sp600,Financials,Regional Banks,NASDAQ,banks
+NE,sp600,Energy,Oil & Gas Drilling,NYSE,energy
+NEO,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+NEOG,sp600,Health Care,Health Care Supplies,NASDAQ,medtech
+NGVT,sp600,Materials,Specialty Chemicals,NYSE,materials
+NHC,sp600,Health Care,Health Care Facilities,AMEX,healthsvc
+NHI,sp600,Real Estate,Health Care REITs,NYSE,reits
+NIC,sp600,Financials,Regional Banks,NYSE,banks
+NMIH,sp600,Financials,Commercial & Residential Mortgage Finance,NASDAQ,fintech
+NOG,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+NPK,sp600,Industrials,Aerospace & Defense,NYSE,aerodef
+NPO,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+NSIT,sp600,Industrials,Technology Distributors,NASDAQ,itsvc
+NSP,sp600,Industrials,Human Resource & Employment Services,NYSE,bizsvc
+NSSC,sp600,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+NTCT,sp600,Information Technology,Communications Equipment,NASDAQ,hardware
+NTST,sp600,Real Estate,Retail REITs,NYSE,reits
+NWBI,sp600,Financials,Regional Banks,NASDAQ,banks
+NWL,sp600,Consumer Discretionary,Housewares & Specialties,NASDAQ,homebuild
+NWN,sp600,Utilities,Gas Utilities,NYSE,utilities
+NX,sp600,Industrials,Building Products,NYSE,construction
+NXRT,sp600,Real Estate,Multi-Family Residential REITs,NYSE,reits
+OFG,sp600,Financials,Regional Banks,NYSE,banks
+OGN,sp600,Health Care,Pharmaceuticals,NYSE,pharma
+OI,sp600,Materials,"Metal, Glass & Plastic Containers",NYSE,materials
+OII,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+OMCL,sp600,Health Care,Health Care Technology,NASDAQ,healthsvc
+OPLN,sp600,Industrials,Diversified Support Services,NYSE,bizsvc
+OSIS,sp600,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+OSW,sp600,Consumer Discretionary,Leisure Facilities,NASDAQ,travel
+OTTR,sp600,Utilities,Electric Utilities,NASDAQ,utilities
+OUT,sp600,Real Estate,Other Specialized REITs,NYSE,reits
+PAHC,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+PARR,sp600,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+PAYO,sp600,Financials,Transaction & Payment Processing Services,NASDAQ,fintech
+PATK,sp600,Consumer Discretionary,Automotive Parts & Equipment,NASDAQ,autos
+PBH,sp600,Health Care,Pharmaceuticals,NYSE,pharma
+PBI,sp600,Industrials,Office Services & Supplies,NYSE,bizsvc
+PCRX,sp600,Health Care,Pharmaceuticals,,pharma
+PDFS,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+PEB,sp600,Real Estate,Hotel & Resort REITs,NYSE,reits
+PECO,sp600,Real Estate,Retail REITs,NASDAQ,reits
+PENG,sp600,Information Technology,Semiconductors,NASDAQ,semis
+PENN,sp600,Consumer Discretionary,Casinos & Gaming,NASDAQ,travel
+PFBC,sp600,Financials,Regional Banks,,banks
+PFS,sp600,Financials,Regional Banks,NYSE,banks
+PGNY,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+PHIN,sp600,Consumer Discretionary,Automotive Retail,NYSE,autos
+PI,sp600,Information Technology,Electronic Equipment & Instruments,NASDAQ,hardware
+PIPR,sp600,Financials,Investment Banking & Brokerage,NYSE,banks
+PJT,sp600,Financials,Investment Banking & Brokerage,NYSE,banks
+PLAB,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+PLMR,sp600,Financials,Property & Casualty Insurance,NASDAQ,insurance
+PLUS,sp600,Information Technology,Technology Distributors,NASDAQ,itsvc
+PLXS,sp600,Information Technology,Electronic Manufacturing Services,NASDAQ,hardware
+PMT,sp600,Real Estate,Mortgage REITs,NYSE,reits
+POOL,sp600,Consumer Discretionary,Distributors,NASDAQ,retail
+POWI,sp600,Information Technology,Semiconductors,NASDAQ,semis
+POWL,sp600,Industrials,Electrical Components & Equipment,NASDAQ,machinery
+PPLI,sp600,Communication Services,Interactive Media & Services,NASDAQ,media
+PRDO,sp600,Consumer Discretionary,Education Services,NASDAQ,bizsvc
+PRG,sp600,Financials,Consumer Finance,NYSE,fintech
+PRGO,sp600,Health Care,Pharmaceuticals,NYSE,pharma
+PRGS,sp600,Information Technology,Systems Software,NASDAQ,software
+PRIM,sp600,Industrials,Construction & Engineering,NYSE,construction
+PRK,sp600,Financials,Regional Banks,AMEX,banks
+PRKS,sp600,Consumer Discretionary,Leisure Facilities,NYSE,travel
+PRLB,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+PRSU,sp600,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+PRVA,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+PSMT,sp600,Consumer Staples,Consumer Staples Merchandise Retail,NASDAQ,staples
+PTCT,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+PTEN,sp600,Energy,Oil & Gas Drilling,NASDAQ,energy
+PTGX,sp600,Health Care,Biotechnology,NASDAQ,biotech
+PTON,sp600,Consumer Discretionary,Leisure Products,NASDAQ,travel
+PZZA,sp600,Consumer Discretionary,Restaurants,NASDAQ,travel
+QDEL,sp600,Health Care,Health Care Supplies,NASDAQ,medtech
+QNST,sp600,Communication Services,Interactive Media & Services,NASDAQ,media
+QRVO,sp600,Information Technology,Semiconductors,,semis
+QTWO,sp600,Information Technology,Application Software,NYSE,software
+RAMP,sp600,Information Technology,Application Software,,software
+RAL,sp600,Information Technology,Electronic Equipment & Instruments,NYSE,hardware
+RCUS,sp600,Health Care,Biotechnology,NYSE,biotech
+RDN,sp600,Financials,Property & Casualty Insurance,NYSE,insurance
+RDNT,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+RELY,sp600,Financials,Transaction & Payment Processing Services,NASDAQ,fintech
+RES,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+REYN,sp600,Consumer Staples,Household Products,NASDAQ,staples
+REX,sp600,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+REZI,sp600,Industrials,Trading Companies & Distributors,NYSE,machinery
+RHI,sp600,Industrials,Human Resource & Employment Services,NYSE,bizsvc
+RHP,sp600,Real Estate,Hotel & Resort REITs,NYSE,reits
+RITM,sp600,Financials,Mortgage REITs,NYSE,reits
+RNG,sp600,Information Technology,Application Software,NYSE,software
+RNST,sp600,Financials,Regional Banks,NYSE,banks
+ROAD,sp600,Industrials,Construction & Engineering,NASDAQ,construction
+ROCK,sp600,Industrials,Building Products,NASDAQ,construction
+ROG,sp600,Information Technology,Electronic Components,NYSE,hardware
+RRR,sp600,Consumer Discretionary,Casinos & Gaming,NASDAQ,travel
+RSI,sp600,Consumer Discretionary,Casinos & Gaming,NYSE,travel
+RUN,sp600,Industrials,Building Products,NASDAQ,construction
+RUSHA,sp600,Industrials,Construction Machinery & Heavy Transportation Equipment,NASDAQ,machinery
+RXO,sp600,Industrials,Cargo Ground Transportation,NYSE,transport
+SAFE,sp600,Real Estate,Other Specialized REITs,NYSE,reits
+SABR,sp600,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NASDAQ,travel
+SAFT,sp600,Financials,Property & Casualty Insurance,NASDAQ,insurance
+SAH,sp600,Consumer Discretionary,Automotive Retail,NYSE,autos
+SBCF,sp600,Financials,Regional Banks,NASDAQ,banks
+SBH,sp600,Consumer Discretionary,Other Specialty Retail,NYSE,retail
+SBSI,sp600,Financials,Regional Banks,NYSE,banks
+SCHL,sp600,Consumer Discretionary,Publishing,NASDAQ,media
+SCL,sp600,Materials,Specialty Chemicals,NYSE,materials
+SCSC,sp600,Information Technology,Technology Distributors,NASDAQ,itsvc
+SDGR,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+SEDG,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+SEI,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+SEZL,sp600,Financials,Transaction & Payment Processing Services,NASDAQ,fintech
+SFBS,sp600,Financials,Regional Banks,NYSE,banks
+SFNC,sp600,Financials,Regional Banks,NASDAQ,banks
+SHAK,sp600,Consumer Discretionary,Restaurants,NYSE,travel
+SHEN,sp600,Communication Services,Wireless Telecommunication Services,NASDAQ,telecom
+SHO,sp600,Real Estate,Hotel & Resort REITs,NYSE,reits
+SHOO,sp600,Consumer Discretionary,Footwear,NASDAQ,apparel
+SIG,sp600,Consumer Discretionary,Other Specialty Retail,NYSE,retail
+SKT,sp600,Real Estate,Retail REITs,NYSE,reits
+SKY,sp600,Consumer Discretionary,Homebuilding,NYSE,homebuild
+SKYW,sp600,Industrials,Passenger Airlines,NASDAQ,transport
+SLG,sp600,Real Estate,Office REITs,NYSE,reits
+SLVM,sp600,Materials,Paper Products,NYSE,materials
+SM,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+SMP,sp600,Consumer Discretionary,Automotive Parts & Equipment,NYSE,autos
+SMPL,sp600,Consumer Staples,Packaged Foods & Meats,NASDAQ,staples
+SNDR,sp600,Industrials,Cargo Ground Transportation,NYSE,transport
+SNEX,sp600,Financials,Investment Banking & Brokerage,NASDAQ,banks
+SONO,sp600,Consumer Discretionary,Consumer Electronics,NASDAQ,hardware
+SPHR,sp600,Communication Services,Movies & Entertainment,NYSE,media
+SPNT,sp600,Financials,Reinsurance,NYSE,insurance
+SPSC,sp600,Information Technology,Application Software,NASDAQ,software
+SRPT,sp600,Health Care,Biotechnology,NASDAQ,biotech
+STAA,sp600,Health Care,Health Care Equipment,NASDAQ,medtech
+STBA,sp600,Financials,Regional Banks,NASDAQ,banks
+STC,sp600,Financials,Property & Casualty Insurance,NYSE,insurance
+STEP,sp600,Financials,Asset Management & Custody Banks,NASDAQ,banks
+STRA,sp600,Consumer Discretionary,Education Services,NASDAQ,bizsvc
+SUPN,sp600,Health Care,Pharmaceuticals,NASDAQ,pharma
+SXI,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+SXT,sp600,Materials,Specialty Chemicals,NYSE,materials
+TALO,sp600,Energy,Oil & Gas Exploration & Production,NYSE,energy
+TBBK,sp600,Financials,Regional Banks,NASDAQ,banks
+TDC,sp600,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+TDS,sp600,Communication Services,Integrated Telecommunication Services,NYSE,telecom
+TDW,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+TFIN,sp600,Financials,Regional Banks,NYSE,banks
+TFX,sp600,Health Care,Health Care Equipment,NYSE,medtech
+TGTX,sp600,Health Care,Biotechnology,NASDAQ,biotech
+THRM,sp600,Consumer Discretionary,Automotive Parts & Equipment,NASDAQ,autos
+TILE,sp600,Industrials,Office Services & Supplies,NASDAQ,bizsvc
+TMDX,sp600,Health Care,Health Care Equipment,NASDAQ,medtech
+TMP,sp600,Financials,Regional Banks,AMEX,banks
+TNC,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+TNDM,sp600,Health Care,Health Care Equipment,NASDAQ,medtech
+TPC,sp600,Industrials,Construction & Engineering,NYSE,construction
+TR,sp600,Consumer Staples,Packaged Foods & Meats,NYSE,staples
+TRIP,sp600,Communication Services,Interactive Media & Services,NASDAQ,media
+TRMK,sp600,Financials,Regional Banks,NASDAQ,banks
+TRN,sp600,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE,machinery
+TRNO,sp600,Real Estate,Industrial REITs,NYSE,reits
+TRST,sp600,Financials,Regional Banks,NASDAQ,banks
+TRUP,sp600,Financials,Life & Health Insurance,NASDAQ,insurance
+UA,sp600,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+UAA,sp600,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+UCB,sp600,Financials,Regional Banks,NYSE,banks
+UCTT,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+UE,sp600,Real Estate,Retail REITs,NYSE,reits
+UFCS,sp600,Financials,Property & Casualty Insurance,,insurance
+UFPT,sp600,Health Care,Health Care Equipment,NASDAQ,medtech
+UNF,sp600,Industrials,Diversified Support Services,NYSE,bizsvc
+UNFI,sp600,Consumer Staples,Food Retail,NYSE,staples
+UNIT,sp600,Communication Services,Alternative Carriers,,
+UPBD,sp600,Consumer Discretionary,Computer & Electronics Retail,NASDAQ,retail
+UPWK,sp600,Industrials,Human Resource & Employment Services,NASDAQ,bizsvc
+URBN,sp600,Consumer Discretionary,Apparel Retail,NASDAQ,apparel
+USLM,sp600,Materials,Construction Materials,,construction
+USPH,sp600,Health Care,Health Care Facilities,NYSE,healthsvc
+UTI,sp600,Consumer Discretionary,Education Services,NYSE,bizsvc
+UTL,sp600,Utilities,Electric Utilities,NYSE,utilities
+UVV,sp600,Consumer Staples,Tobacco,NYSE,staples
+VAC,sp600,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE,travel
+VCEL,sp600,Health Care,Biotechnology,NASDAQ,biotech
+VCTR,sp600,Financials,Asset Management & Custody Banks,NASDAQ,banks
+VCYT,sp600,Health Care,Health Care Services,NASDAQ,healthsvc
+VECO,sp600,Information Technology,Semiconductor Materials & Equipment,NASDAQ,semis
+VGNT,sp600,Consumer Discretionary,Other Specialty Retail,NYSE,retail
+VIR,sp600,Health Care,Biotechnology,NASDAQ,biotech
+VIRT,sp600,Financials,Financial Exchanges & Data,NYSE,capmkts
+VRRM,sp600,Industrials,Data Processing & Outsourced Services,NASDAQ,itsvc
+VRTS,sp600,Financials,Asset Management & Custody Banks,NYSE,banks
+VSAT,sp600,Information Technology,Communications Equipment,NASDAQ,hardware
+VSEC,sp600,Industrials,Aerospace & Defense,NASDAQ,aerodef
+VSH,sp600,Information Technology,Electronic Components,NYSE,hardware
+VSNT,sp600,Communication Services,Cable & Satellite,NASDAQ,media
+VSTS,sp600,Industrials,Diversified Support Services,NYSE,bizsvc
+VSXY,sp600,Consumer Discretionary,Apparel Retail,NYSE,apparel
+VTOL,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+VVX,sp600,Industrials,Aerospace & Defense,NYSE,aerodef
+VYX,sp600,Information Technology,IT Consulting & Other Services,NYSE,itsvc
+WABC,sp600,Financials,Regional Banks,NASDAQ,banks
+WAFD,sp600,Financials,Regional Banks,NASDAQ,banks
+WAY,sp600,Health Care,Health Care Technology,NASDAQ,healthsvc
+WD,sp600,Financials,Commercial & Residential Mortgage Finance,NYSE,fintech
+WDFC,sp600,Consumer Staples,Household Products,NASDAQ,staples
+WEN,sp600,Consumer Discretionary,Restaurants,NASDAQ,travel
+WERN,sp600,Industrials,Cargo Ground Transportation,NASDAQ,transport
+WGO,sp600,Consumer Discretionary,Automobile Manufacturers,NYSE,autos
+WHD,sp600,Energy,Oil & Gas Equipment & Services,NYSE,energy
+WINA,sp600,Consumer Discretionary,Other Specialty Retail,NASDAQ,retail
+WKC,sp600,Energy,Oil & Gas Refining & Marketing,NYSE,energy
+WLY,sp600,Communication Services,Publishing,NYSE,media
+WOR,sp600,Industrials,Building Products,NYSE,construction
+WRBY,sp600,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE,apparel
+WRLD,sp600,Financials,Consumer Finance,NASDAQ,fintech
+WS,sp600,Materials,Steel,NYSE,materials
+WSBC,sp600,Financials,Regional Banks,NASDAQ,banks
+WSC,sp600,Industrials,Office Services & Supplies,NASDAQ,bizsvc
+WSFS,sp600,Financials,Regional Banks,NASDAQ,banks
+WT,sp600,Financials,Asset Management & Custody Banks,NYSE,banks
+WU,sp600,Financials,Transaction & Payment Processing Services,NYSE,fintech
+WWW,sp600,Consumer Discretionary,Footwear,NYSE,apparel
+XHR,sp600,Real Estate,Hotel & Resort REITs,NYSE,reits
+XNCR,sp600,Health Care,Biotechnology,NASDAQ,biotech
+XPEL,sp600,Consumer Discretionary,Automotive Parts & Equipment,NASDAQ,autos
+YELP,sp600,Communication Services,Interactive Media & Services,NYSE,media
+YOU,sp600,Information Technology,Application Software,NYSE,software
+ZD,sp600,Communication Services,Advertising,NASDAQ,media
+ZWS,sp600,Industrials,Industrial Machinery & Supplies & Components,NYSE,machinery
+AACI,nasdaq,,,NASDAQ,
+AACO,nasdaq,,,NASDAQ,
+AACP,nasdaq,,,NASDAQ,
+AAME,nasdaq,,,NASDAQ,
+AAOI,nasdaq,,,NASDAQ,
+AAPG,nasdaq,,,NASDAQ,
+AARD,nasdaq,,,NASDAQ,
+ABAT,nasdaq,,,NASDAQ,
+ABCL,nasdaq,,,NASDAQ,
+ABEO,nasdaq,,,NASDAQ,
+ABLV,nasdaq,,,NASDAQ,
+ABOS,nasdaq,,,NASDAQ,
+ABSI,nasdaq,,,NASDAQ,
+ABTC,nasdaq,,,NASDAQ,
+ABTS,nasdaq,,,NASDAQ,
+ABUS,nasdaq,,,NASDAQ,
+ABVC,nasdaq,,,NASDAQ,
+ACAA,nasdaq,,,NASDAQ,
+ACB,nasdaq,,,NASDAQ,
+ACCL,nasdaq,,,NASDAQ,
+ACCV,nasdaq,,,NASDAQ,
+ACDC,nasdaq,,,NASDAQ,
+ACET,nasdaq,,,NASDAQ,
+ACFN,nasdaq,,,NASDAQ,
+ACGC,nasdaq,,,NASDAQ,
+ACIC,nasdaq,,,NASDAQ,
+ACIU,nasdaq,,,NASDAQ,
+ACNB,nasdaq,,,NASDAQ,
+ACNT,nasdaq,,,NASDAQ,
+ACOG,nasdaq,,,NASDAQ,
+ACON,nasdaq,,,NASDAQ,
+ACRS,nasdaq,,,NASDAQ,
+ACRV,nasdaq,,,NASDAQ,
+ACTG,nasdaq,,,NASDAQ,
+ACTU,nasdaq,,,NASDAQ,
+ACXP,nasdaq,,,NASDAQ,
+ADAC,nasdaq,,,NASDAQ,
+ADAG,nasdaq,,,NASDAQ,
+ADBT,nasdaq,,,NASDAQ,
+ADGM,nasdaq,,,NASDAQ,
+ADPT,nasdaq,,,NASDAQ,
+ADRX,nasdaq,,,NASDAQ,
+ADSE,nasdaq,,,NASDAQ,
+ADTN,nasdaq,,,NASDAQ,
+ADUR,nasdaq,,,NASDAQ,
+ADV,nasdaq,,,NASDAQ,
+ADVB,nasdaq,,,NASDAQ,
+AEAQ,nasdaq,,,NASDAQ,
+AEBI,nasdaq,,,NASDAQ,
+AEC,nasdaq,,,NASDAQ,
+AEHL,nasdaq,,,NASDAQ,
+AEHR,nasdaq,,,NASDAQ,
+AEI,nasdaq,,,NASDAQ,
+AEMD,nasdaq,,,NASDAQ,
+AENT,nasdaq,,,NASDAQ,
+AERT,nasdaq,,,NASDAQ,
+AESP,nasdaq,,,NASDAQ,
+AETR,nasdaq,,,NASDAQ,
+AEVA,nasdaq,,,NASDAQ,
+AEYE,nasdaq,,,NASDAQ,
+AFCG,nasdaq,,,NASDAQ,
+AFJK,nasdaq,,,NASDAQ,
+AFRI,nasdaq,,,NASDAQ,
+AFRM,nasdaq,,,NASDAQ,
+AFYA,nasdaq,,,NASDAQ,
+AGCC,nasdaq,,,NASDAQ,
+AGEN,nasdaq,,,NASDAQ,
+AGIO,nasdaq,,,NASDAQ,
+AGLT,nasdaq,,,NASDAQ,
+AGMB,nasdaq,,,NASDAQ,
+AGMH,nasdaq,,,NASDAQ,
+AGPU,nasdaq,,,NASDAQ,
+AGRZ,nasdaq,,,NASDAQ,
+AGXI,nasdaq,,,NASDAQ,
+AHMA,nasdaq,,,NASDAQ,
+AIAI,nasdaq,,,NASDAQ,
+AIBZ,nasdaq,,,NASDAQ,
+AIDX,nasdaq,,,NASDAQ,
+AIFA,nasdaq,,,NASDAQ,
+AIFC,nasdaq,,,NASDAQ,
+AIFF,nasdaq,,,NASDAQ,
+AIFU,nasdaq,,,NASDAQ,
+AIIO,nasdaq,,,NASDAQ,
+AIIR,nasdaq,,,NASDAQ,
+AIMD,nasdaq,,,NASDAQ,
+AIOK,nasdaq,,,NASDAQ,
+AIOS,nasdaq,,,NASDAQ,
+AIOT,nasdaq,,,NASDAQ,
+AIP,nasdaq,,,NASDAQ,
+AIRE,nasdaq,,,NASDAQ,
+AIRG,nasdaq,,,NASDAQ,
+AIRJ,nasdaq,,,NASDAQ,
+AIRO,nasdaq,,,NASDAQ,
+AIRS,nasdaq,,,NASDAQ,
+AIRT,nasdaq,,,NASDAQ,
+AISP,nasdaq,,,NASDAQ,
+AKAN,nasdaq,,,NASDAQ,
+AKBA,nasdaq,,,NASDAQ,
+AKTS,nasdaq,,,NASDAQ,
+ALAB,nasdaq,,,NASDAQ,
+ALCO,nasdaq,,,NASDAQ,
+ALDX,nasdaq,,,NASDAQ,
+ALEC,nasdaq,,,NASDAQ,
+ALF,nasdaq,,,NASDAQ,
+ALGS,nasdaq,,,NASDAQ,
+ALIS,nasdaq,,,NASDAQ,
+ALKT,nasdaq,,,NASDAQ,
+ALLO,nasdaq,,,NASDAQ,
+ALLR,nasdaq,,,NASDAQ,
+ALLT,nasdaq,,,NASDAQ,
+ALM,nasdaq,,,NASDAQ,
+ALMR,nasdaq,,,NASDAQ,
+ALMS,nasdaq,,,NASDAQ,
+ALMU,nasdaq,,,NASDAQ,
+ALNT,nasdaq,,,NASDAQ,
+ALNY,nasdaq,,,NASDAQ,
+ALOY,nasdaq,,,NASDAQ,
+ALP,nasdaq,,,NASDAQ,
+ALPS,nasdaq,,,NASDAQ,
+ALPX,nasdaq,,,NASDAQ,
+ALRS,nasdaq,,,NASDAQ,
+ALT,nasdaq,,,NASDAQ,
+ALTI,nasdaq,,,NASDAQ,
+ALTO,nasdaq,,,NASDAQ,
+ALVO,nasdaq,,,NASDAQ,
+ALXO,nasdaq,,,NASDAQ,
+ALZN,nasdaq,,,NASDAQ,
+AMAC,nasdaq,,,NASDAQ,
+AMAL,nasdaq,,,NASDAQ,
+AMAN,nasdaq,,,NASDAQ,
+AMBA,nasdaq,,,NASDAQ,
+AMCI,nasdaq,,,NASDAQ,
+AMCX,nasdaq,,,NASDAQ,
+AMIX,nasdaq,,,NASDAQ,
+AMLX,nasdaq,,,NASDAQ,
+AMOD,nasdaq,,,NASDAQ,
+AMPG,nasdaq,,,NASDAQ,
+AMPL,nasdaq,,,NASDAQ,
+AMRO,nasdaq,,,NASDAQ,
+AMSC,nasdaq,,,NASDAQ,
+AMSS,nasdaq,,,NASDAQ,
+AMST,nasdaq,,,NASDAQ,
+AMTX,nasdaq,,,NASDAQ,
+ANAB,nasdaq,,,NASDAQ,
+ANGH,nasdaq,,,NASDAQ,
+ANGI,nasdaq,,,NASDAQ,
+ANGO,nasdaq,,,NASDAQ,
+ANIK,nasdaq,,,NASDAQ,
+ANIX,nasdaq,,,NASDAQ,
+ANNA,nasdaq,,,NASDAQ,
+ANNX,nasdaq,,,NASDAQ,
+ANPA,nasdaq,,,NASDAQ,
+ANT,nasdaq,,,NASDAQ,
+ANTA,nasdaq,,,NASDAQ,
+ANTX,nasdaq,,,NASDAQ,
+AOUT,nasdaq,,,NASDAQ,
+APAC,nasdaq,,,NASDAQ,
+APC,nasdaq,,,NASDAQ,
+APEI,nasdaq,,,NASDAQ,
+API,nasdaq,,,NASDAQ,
+APLD,nasdaq,,,NASDAQ,
+APLM,nasdaq,,,NASDAQ,
+APMC,nasdaq,,,NASDAQ,
+APMD,nasdaq,,,NASDAQ,
+APPN,nasdaq,,,NASDAQ,
+APPS,nasdaq,,,NASDAQ,
+APRE,nasdaq,,,NASDAQ,
+APUR,nasdaq,,,NASDAQ,
+APVO,nasdaq,,,NASDAQ,
+APWC,nasdaq,,,NASDAQ,
+APXT,nasdaq,,,NASDAQ,
+APYX,nasdaq,,,NASDAQ,
+AQB,nasdaq,,,NASDAQ,
+AQMS,nasdaq,,,NASDAQ,
+AQST,nasdaq,,,NASDAQ,
+ARAI,nasdaq,,,NASDAQ,
+ARAY,nasdaq,,,NASDAQ,
+ARBB,nasdaq,,,NASDAQ,
+ARBE,nasdaq,,,NASDAQ,
+ARCC,nasdaq,,,NASDAQ,
+ARCI,nasdaq,,,NASDAQ,
+ARCL,nasdaq,,,NASDAQ,
+ARCT,nasdaq,,,NASDAQ,
+ARDX,nasdaq,,,NASDAQ,
+AREC,nasdaq,,,NASDAQ,
+ARHS,nasdaq,,,NASDAQ,
+ARKO,nasdaq,,,NASDAQ,
+ARKR,nasdaq,,,NASDAQ,
+AROW,nasdaq,,,NASDAQ,
+ARQ,nasdaq,,,NASDAQ,
+ARQQ,nasdaq,,,NASDAQ,
+ARQT,nasdaq,,,NASDAQ,
+ARRY,nasdaq,,,NASDAQ,
+ARTC,nasdaq,,,NASDAQ,
+ARTL,nasdaq,,,NASDAQ,
+ARTNA,nasdaq,,,NASDAQ,
+ARTV,nasdaq,,,NASDAQ,
+ARTW,nasdaq,,,NASDAQ,
+ARVN,nasdaq,,,NASDAQ,
+ARXS,nasdaq,,,NASDAQ,
+ASBP,nasdaq,,,NASDAQ,
+ASLE,nasdaq,,,NASDAQ,
+ASMB,nasdaq,,,NASDAQ,
+ASML,nasdaq,,,NASDAQ,
+ASND,nasdaq,,,NASDAQ,
+ASPC,nasdaq,,,NASDAQ,
+ASPE,nasdaq,,,NASDAQ,
+ASPI,nasdaq,,,NASDAQ,
+ASPS,nasdaq,,,NASDAQ,
+ASRV,nasdaq,,,NASDAQ,
+ASST,nasdaq,,,NASDAQ,
+ASTC,nasdaq,,,NASDAQ,
+ASTI,nasdaq,,,NASDAQ,
+ASTL,nasdaq,,,NASDAQ,
+ASTS,nasdaq,,,NASDAQ,
+ASUR,nasdaq,,,NASDAQ,
+ASYS,nasdaq,,,NASDAQ,
+ATCX,nasdaq,,,NASDAQ,
+ATEC,nasdaq,,,NASDAQ,
+ATER,nasdaq,,,NASDAQ,
+ATEX,nasdaq,,,NASDAQ,
+ATGL,nasdaq,,,NASDAQ,
+ATHR,nasdaq,,,NASDAQ,
+ATLC,nasdaq,,,NASDAQ,
+ATLO,nasdaq,,,NASDAQ,
+ATLQ,nasdaq,,,NASDAQ,
+ATLX,nasdaq,,,NASDAQ,
+ATNI,nasdaq,,,NASDAQ,
+ATOM,nasdaq,,,NASDAQ,
+ATOS,nasdaq,,,NASDAQ,
+ATPC,nasdaq,,,NASDAQ,
+ATRA,nasdaq,,,NASDAQ,
+ATRC,nasdaq,,,NASDAQ,
+ATRO,nasdaq,,,NASDAQ,
+ATTO,nasdaq,,,NASDAQ,
+ATTT,nasdaq,,,NASDAQ,
+ATXG,nasdaq,,,NASDAQ,
+ATYR,nasdaq,,,NASDAQ,
+AUBN,nasdaq,,,NASDAQ,
+AUC,nasdaq,,,NASDAQ,
+AUDC,nasdaq,,,NASDAQ,
+AUGO,nasdaq,,,NASDAQ,
+AUID,nasdaq,,,NASDAQ,
+AUPH,nasdaq,,,NASDAQ,
+AUR,nasdaq,,,NASDAQ,
+AURA,nasdaq,,,NASDAQ,
+AURE,nasdaq,,,NASDAQ,
+AUUD,nasdaq,,,NASDAQ,
+AVAH,nasdaq,,,NASDAQ,
+AVAT,nasdaq,,,NASDAQ,
+AVBH,nasdaq,,,NASDAQ,
+AVBP,nasdaq,,,NASDAQ,
+AVIR,nasdaq,,,NASDAQ,
+AVLN,nasdaq,,,NASDAQ,
+AVNW,nasdaq,,,NASDAQ,
+AVO,nasdaq,,,NASDAQ,
+AVPT,nasdaq,,,NASDAQ,
+AVR,nasdaq,,,NASDAQ,
+AVTX,nasdaq,,,NASDAQ,
+AVX,nasdaq,,,NASDAQ,
+AVXL,nasdaq,,,NASDAQ,
+AVZO,nasdaq,,,NASDAQ,
+AWRE,nasdaq,,,NASDAQ,
+AXG,nasdaq,,,NASDAQ,
+AXGN,nasdaq,,,NASDAQ,
+AXIN,nasdaq,,,NASDAQ,
+AXNX,nasdaq,,,NASDAQ,
+AXSM,nasdaq,,,NASDAQ,
+AXTI,nasdaq,,,NASDAQ,
+AYA,nasdaq,,,NASDAQ,
+AYTU,nasdaq,,,NASDAQ,
+AZ,nasdaq,,,NASDAQ,
+AZI,nasdaq,,,NASDAQ,
+AZIO,nasdaq,,,NASDAQ,
+AZR,nasdaq,,,NASDAQ,
+BACC,nasdaq,,,NASDAQ,
+BAER,nasdaq,,,NASDAQ,
+BAFN,nasdaq,,,NASDAQ,
+BAND,nasdaq,,,NASDAQ,
+BANL,nasdaq,,,NASDAQ,
+BANX,nasdaq,,,NASDAQ,
+BAOS,nasdaq,,,NASDAQ,
+BATRA,nasdaq,,,NASDAQ,
+BATRK,nasdaq,,,NASDAQ,
+BBCI,nasdaq,,,NASDAQ,
+BBCP,nasdaq,,,NASDAQ,
+BBGI,nasdaq,,,NASDAQ,
+BBIO,nasdaq,,,NASDAQ,
+BBLG,nasdaq,,,NASDAQ,
+BBNX,nasdaq,,,NASDAQ,
+BBOT,nasdaq,,,NASDAQ,
+BBSI,nasdaq,,,NASDAQ,
+BBTX,nasdaq,,,NASDAQ,
+BCAL,nasdaq,,,NASDAQ,
+BCAX,nasdaq,,,NASDAQ,
+BCBP,nasdaq,,,NASDAQ,
+BCCQ,nasdaq,,,NASDAQ,
+BCDA,nasdaq,,,NASDAQ,
+BCG,nasdaq,,,NASDAQ,
+BCIC,nasdaq,,,NASDAQ,
+BCML,nasdaq,,,NASDAQ,
+BCRX,nasdaq,,,NASDAQ,
+BCTX,nasdaq,,,NASDAQ,
+BDAI,nasdaq,,,NASDAQ,
+BDCI,nasdaq,,,NASDAQ,
+BDMD,nasdaq,,,NASDAQ,
+BDSX,nasdaq,,,NASDAQ,
+BDTX,nasdaq,,,NASDAQ,
+BEAG,nasdaq,,,NASDAQ,
+BEAM,nasdaq,,,NASDAQ,
+BEAT,nasdaq,,,NASDAQ,
+BEEM,nasdaq,,,NASDAQ,
+BEEP,nasdaq,,,NASDAQ,
+BELFA,nasdaq,,,NASDAQ,
+BELFB,nasdaq,,,NASDAQ,
+BENF,nasdaq,,,NASDAQ,
+BETR,nasdaq,,,NASDAQ,
+BFC,nasdaq,,,NASDAQ,
+BFLR,nasdaq,,,NASDAQ,
+BFRG,nasdaq,,,NASDAQ,
+BFRI,nasdaq,,,NASDAQ,
+BFST,nasdaq,,,NASDAQ,
+BGDE,nasdaq,,,NASDAQ,
+BGIN,nasdaq,,,NASDAQ,
+BGL,nasdaq,,,NASDAQ,
+BGLC,nasdaq,,,NASDAQ,
+BGM,nasdaq,,,NASDAQ,
+BGMS,nasdaq,,,NASDAQ,
+BHAV,nasdaq,,,NASDAQ,
+BHFAL,nasdaq,,,NASDAQ,
+BHRB,nasdaq,,,NASDAQ,
+BHST,nasdaq,,,NASDAQ,
+BIAF,nasdaq,,,NASDAQ,
+BID,nasdaq,,,NASDAQ,
+BIOA,nasdaq,,,NASDAQ,
+BIOT,nasdaq,,,NASDAQ,
+BIOX,nasdaq,,,NASDAQ,
+BIRD,nasdaq,,,NASDAQ,
+BIVI,nasdaq,,,NASDAQ,
+BIXI,nasdaq,,,NASDAQ,
+BIYA,nasdaq,,,NASDAQ,
+BJDX,nasdaq,,,NASDAQ,
+BKYI,nasdaq,,,NASDAQ,
+BLBD,nasdaq,,,NASDAQ,
+BLDP,nasdaq,,,NASDAQ,
+BLIN,nasdaq,,,NASDAQ,
+BLIV,nasdaq,,,NASDAQ,
+BLLN,nasdaq,,,NASDAQ,
+BLMN,nasdaq,,,NASDAQ,
+BLNE,nasdaq,,,NASDAQ,
+BLNK,nasdaq,,,NASDAQ,
+BLRK,nasdaq,,,NASDAQ,
+BLSM,nasdaq,,,NASDAQ,
+BLUW,nasdaq,,,NASDAQ,
+BLZE,nasdaq,,,NASDAQ,
+BLZR,nasdaq,,,NASDAQ,
+BMBL,nasdaq,,,NASDAQ,
+BMEA,nasdaq,,,NASDAQ,
+BMGL,nasdaq,,,NASDAQ,
+BMHL,nasdaq,,,NASDAQ,
+BMM,nasdaq,,,NASDAQ,
+BMMX,nasdaq,,,NASDAQ,
+BMR,nasdaq,,,NASDAQ,
+BMRA,nasdaq,,,NASDAQ,
+BMRC,nasdaq,,,NASDAQ,
+BNAI,nasdaq,,,NASDAQ,
+BNC,nasdaq,,,NASDAQ,
+BNGO,nasdaq,,,NASDAQ,
+BNKK,nasdaq,,,NASDAQ,
+BNTC,nasdaq,,,NASDAQ,
+BODI,nasdaq,,,NASDAQ,
+BOF,nasdaq,,,NASDAQ,
+BOKF,nasdaq,,,NASDAQ,
+BOLD,nasdaq,,,NASDAQ,
+BOLT,nasdaq,,,NASDAQ,
+BON,nasdaq,,,NASDAQ,
+BOOM,nasdaq,,,NASDAQ,
+BOSC,nasdaq,,,NASDAQ,
+BOT,nasdaq,,,NASDAQ,
+BOTJ,nasdaq,,,NASDAQ,
+BOXL,nasdaq,,,NASDAQ,
+BPAC,nasdaq,,,NASDAQ,
+BPOP,nasdaq,,,NASDAQ,
+BPRN,nasdaq,,,NASDAQ,
+BRAG,nasdaq,,,NASDAQ,
+BRAI,nasdaq,,,NASDAQ,
+BRBI,nasdaq,,,NASDAQ,
+BRCB,nasdaq,,,NASDAQ,
+BREZ,nasdaq,,,NASDAQ,
+BRFH,nasdaq,,,NASDAQ,
+BRID,nasdaq,,,NASDAQ,
+BRKH,nasdaq,,,NASDAQ,
+BRLS,nasdaq,,,NASDAQ,
+BRLT,nasdaq,,,NASDAQ,
+BRNX,nasdaq,,,NASDAQ,
+BRRK,nasdaq,,,NASDAQ,
+BRTM,nasdaq,,,NASDAQ,
+BRTX,nasdaq,,,NASDAQ,
+BRUN,nasdaq,,,NASDAQ,
+BRVE,nasdaq,,,NASDAQ,
+BRZE,nasdaq,,,NASDAQ,
+BSAA,nasdaq,,,NASDAQ,
+BSBK,nasdaq,,,NASDAQ,
+BSEM,nasdaq,,,NASDAQ,
+BSET,nasdaq,,,NASDAQ,
+BSIN,nasdaq,,,NASDAQ,
+BSP,nasdaq,,,NASDAQ,
+BSRR,nasdaq,,,NASDAQ,
+BSVN,nasdaq,,,NASDAQ,
+BTBD,nasdaq,,,NASDAQ,
+BTBT,nasdaq,,,NASDAQ,
+BTCS,nasdaq,,,NASDAQ,
+BTCT,nasdaq,,,NASDAQ,
+BTDR,nasdaq,,,NASDAQ,
+BTLN,nasdaq,,,NASDAQ,
+BTMD,nasdaq,,,NASDAQ,
+BTOC,nasdaq,,,NASDAQ,
+BTQ,nasdaq,,,NASDAQ,
+BTTC,nasdaq,,,NASDAQ,
+BULL,nasdaq,,,NASDAQ,
+BUSE,nasdaq,,,NASDAQ,
+BUUU,nasdaq,,,NASDAQ,
+BVC,nasdaq,,,NASDAQ,
+BVFL,nasdaq,,,NASDAQ,
+BVS,nasdaq,,,NASDAQ,
+BWB,nasdaq,,,NASDAQ,
+BWEN,nasdaq,,,NASDAQ,
+BWFG,nasdaq,,,NASDAQ,
+BWIN,nasdaq,,,NASDAQ,
+BXBL,nasdaq,,,NASDAQ,
+BYAH,nasdaq,,,NASDAQ,
+BYFC,nasdaq,,,NASDAQ,
+BYND,nasdaq,,,NASDAQ,
+BYRN,nasdaq,,,NASDAQ,
+BYSI,nasdaq,,,NASDAQ,
+BZ,nasdaq,,,NASDAQ,
+BZAI,nasdaq,,,NASDAQ,
+BZFD,nasdaq,,,NASDAQ,
+CAAS,nasdaq,,,NASDAQ,
+CABA,nasdaq,,,NASDAQ,
+CABR,nasdaq,,,NASDAQ,
+CAC,nasdaq,,,NASDAQ,
+CADL,nasdaq,,,NASDAQ,
+CAE,nasdaq,,,NASDAQ,
+CAES,nasdaq,,,NASDAQ,
+CAI,nasdaq,,,NASDAQ,
+CAII,nasdaq,,,NASDAQ,
+CALC,nasdaq,,,NASDAQ,
+CAMP,nasdaq,,,NASDAQ,
+CAMT,nasdaq,,,NASDAQ,
+CAPN,nasdaq,,,NASDAQ,
+CAPR,nasdaq,,,NASDAQ,
+CAPS,nasdaq,,,NASDAQ,
+CAQ,nasdaq,,,NASDAQ,
+CARE,nasdaq,,,NASDAQ,
+CARL,nasdaq,,,NASDAQ,
+CASK,nasdaq,,,NASDAQ,
+CASS,nasdaq,,,NASDAQ,
+CAST,nasdaq,,,NASDAQ,
+CATL,nasdaq,,,NASDAQ,
+CBAT,nasdaq,,,NASDAQ,
+CBC,nasdaq,,,NASDAQ,
+CBFV,nasdaq,,,NASDAQ,
+CBIO,nasdaq,,,NASDAQ,
+CBK,nasdaq,,,NASDAQ,
+CBLL,nasdaq,,,NASDAQ,
+CBNK,nasdaq,,,NASDAQ,
+CBRS,nasdaq,,,NASDAQ,
+CBUS,nasdaq,,,NASDAQ,
+CCAP,nasdaq,,,NASDAQ,
+CCAQ,nasdaq,,,NASDAQ,
+CCB,nasdaq,,,NASDAQ,
+CCBG,nasdaq,,,NASDAQ,
+CCC,nasdaq,,,NASDAQ,
+CCCC,nasdaq,,,NASDAQ,
+CCCT,nasdaq,,,NASDAQ,
+CCD,nasdaq,,,NASDAQ,
+CCEC,nasdaq,,,NASDAQ,
+CCEP,nasdaq,,,NASDAQ,
+CCG,nasdaq,,,NASDAQ,
+CCII,nasdaq,,,NASDAQ,
+CCLD,nasdaq,,,NASDAQ,
+CCNE,nasdaq,,,NASDAQ,
+CCSI,nasdaq,,,NASDAQ,
+CCTG,nasdaq,,,NASDAQ,
+CD,nasdaq,,,NASDAQ,
+CDIO,nasdaq,,,NASDAQ,
+CDLX,nasdaq,,,NASDAQ,
+CDNA,nasdaq,,,NASDAQ,
+CDNL,nasdaq,,,NASDAQ,
+CDRO,nasdaq,,,NASDAQ,
+CDT,nasdaq,,,NASDAQ,
+CDTG,nasdaq,,,NASDAQ,
+CDXS,nasdaq,,,NASDAQ,
+CDZI,nasdaq,,,NASDAQ,
+CELC,nasdaq,,,NASDAQ,
+CELU,nasdaq,,,NASDAQ,
+CELZ,nasdaq,,,NASDAQ,
+CENN,nasdaq,,,NASDAQ,
+CEPF,nasdaq,,,NASDAQ,
+CEPL,nasdaq,,,NASDAQ,
+CEPO,nasdaq,,,NASDAQ,
+CEPS,nasdaq,,,NASDAQ,
+CEPV,nasdaq,,,NASDAQ,
+CERS,nasdaq,,,NASDAQ,
+CETX,nasdaq,,,NASDAQ,
+CETY,nasdaq,,,NASDAQ,
+CEVA,nasdaq,,,NASDAQ,
+CFBK,nasdaq,,,NASDAQ,
+CFFI,nasdaq,,,NASDAQ,
+CGBD,nasdaq,,,NASDAQ,
+CGC,nasdaq,,,NASDAQ,
+CGCF,nasdaq,,,NASDAQ,
+CGEM,nasdaq,,,NASDAQ,
+CGEN,nasdaq,,,NASDAQ,
+CGNT,nasdaq,,,NASDAQ,
+CGO,nasdaq,,,NASDAQ,
+CGON,nasdaq,,,NASDAQ,
+CGTL,nasdaq,,,NASDAQ,
+CGTX,nasdaq,,,NASDAQ,
+CHAI,nasdaq,,,NASDAQ,
+CHAR,nasdaq,,,NASDAQ,
+CHCI,nasdaq,,,NASDAQ,
+CHEC,nasdaq,,,NASDAQ,
+CHGA,nasdaq,,,NASDAQ,
+CHKP,nasdaq,,,NASDAQ,
+CHMG,nasdaq,,,NASDAQ,
+CHNR,nasdaq,,,NASDAQ,
+CHPG,nasdaq,,,NASDAQ,
+CHR,nasdaq,,,NASDAQ,
+CHRN,nasdaq,,,NASDAQ,
+CHRS,nasdaq,,,NASDAQ,
+CHSN,nasdaq,,,NASDAQ,
+CHW,nasdaq,,,NASDAQ,
+CHWM,nasdaq,,,NASDAQ,
+CHY,nasdaq,,,NASDAQ,
+CIFR,nasdaq,,,NASDAQ,
+CIGI,nasdaq,,,NASDAQ,
+CIGL,nasdaq,,,NASDAQ,
+CIIT,nasdaq,,,NASDAQ,
+CING,nasdaq,,,NASDAQ,
+CIRC,nasdaq,,,NASDAQ,
+CISO,nasdaq,,,NASDAQ,
+CISS,nasdaq,,,NASDAQ,
+CIVB,nasdaq,,,NASDAQ,
+CJMB,nasdaq,,,NASDAQ,
+CLAR,nasdaq,,,NASDAQ,
+CLBK,nasdaq,,,NASDAQ,
+CLBT,nasdaq,,,NASDAQ,
+CLDX,nasdaq,,,NASDAQ,
+CLFD,nasdaq,,,NASDAQ,
+CLIK,nasdaq,,,NASDAQ,
+CLIR,nasdaq,,,NASDAQ,
+CLMB,nasdaq,,,NASDAQ,
+CLMT,nasdaq,,,NASDAQ,
+CLNE,nasdaq,,,NASDAQ,
+CLNN,nasdaq,,,NASDAQ,
+CLOV,nasdaq,,,NASDAQ,
+CLPS,nasdaq,,,NASDAQ,
+CLPT,nasdaq,,,NASDAQ,
+CLRB,nasdaq,,,NASDAQ,
+CLRO,nasdaq,,,NASDAQ,
+CLST,nasdaq,,,NASDAQ,
+CLWT,nasdaq,,,NASDAQ,
+CLYD,nasdaq,,,NASDAQ,
+CLYM,nasdaq,,,NASDAQ,
+CMCO,nasdaq,,,NASDAQ,
+CMCT,nasdaq,,,NASDAQ,
+CMND,nasdaq,,,NASDAQ,
+CMPR,nasdaq,,,NASDAQ,
+CMPS,nasdaq,,,NASDAQ,
+CMPX,nasdaq,,,NASDAQ,
+CMRC,nasdaq,,,NASDAQ,
+CMTL,nasdaq,,,NASDAQ,
+CNCK,nasdaq,,,NASDAQ,
+CNDT,nasdaq,,,NASDAQ,
+CNET,nasdaq,,,NASDAQ,
+CNEY,nasdaq,,,NASDAQ,
+CNL,nasdaq,,,NASDAQ,
+CNOB,nasdaq,,,NASDAQ,
+CNSP,nasdaq,,,NASDAQ,
+CNSY,nasdaq,,,NASDAQ,
+CNTB,nasdaq,,,NASDAQ,
+CNTN,nasdaq,,,NASDAQ,
+CNTX,nasdaq,,,NASDAQ,
+CNTY,nasdaq,,,NASDAQ,
+CNVS,nasdaq,,,NASDAQ,
+CNXU,nasdaq,,,NASDAQ,
+COAG,nasdaq,,,NASDAQ,
+COCH,nasdaq,,,NASDAQ,
+COCP,nasdaq,,,NASDAQ,
+CODA,nasdaq,,,NASDAQ,
+CODX,nasdaq,,,NASDAQ,
+COFS,nasdaq,,,NASDAQ,
+COGT,nasdaq,,,NASDAQ,
+COOT,nasdaq,,,NASDAQ,
+CORZ,nasdaq,,,NASDAQ,
+COSM,nasdaq,,,NASDAQ,
+COYA,nasdaq,,,NASDAQ,
+CPBI,nasdaq,,,NASDAQ,
+CPHC,nasdaq,,,NASDAQ,
+CPIX,nasdaq,,,NASDAQ,
+CPOP,nasdaq,,,NASDAQ,
+CPSH,nasdaq,,,NASDAQ,
+CPSS,nasdaq,,,NASDAQ,
+CPZ,nasdaq,,,NASDAQ,
+CRAC,nasdaq,,,NASDAQ,
+CRAI,nasdaq,,,NASDAQ,
+CRAN,nasdaq,,,NASDAQ,
+CRAQ,nasdaq,,,NASDAQ,
+CRBP,nasdaq,,,NASDAQ,
+CRBU,nasdaq,,,NASDAQ,
+CRCT,nasdaq,,,NASDAQ,
+CRDF,nasdaq,,,NASDAQ,
+CRDL,nasdaq,,,NASDAQ,
+CRDO,nasdaq,,,NASDAQ,
+CRE,nasdaq,,,NASDAQ,
+CREX,nasdaq,,,NASDAQ,
+CRGO,nasdaq,,,NASDAQ,
+CRIS,nasdaq,,,NASDAQ,
+CRMD,nasdaq,,,NASDAQ,
+CRML,nasdaq,,,NASDAQ,
+CRMN,nasdaq,,,NASDAQ,
+CRNC,nasdaq,,,NASDAQ,
+CRNT,nasdaq,,,NASDAQ,
+CRON,nasdaq,,,NASDAQ,
+CRSP,nasdaq,,,NASDAQ,
+CRTO,nasdaq,,,NASDAQ,
+CRVO,nasdaq,,,NASDAQ,
+CRVS,nasdaq,,,NASDAQ,
+CRWS,nasdaq,,,NASDAQ,
+CRWV,nasdaq,,,NASDAQ,
+CSAI,nasdaq,,,NASDAQ,
+CSBR,nasdaq,,,NASDAQ,
+CSHR,nasdaq,,,NASDAQ,
+CSIQ,nasdaq,,,NASDAQ,
+CSPI,nasdaq,,,NASDAQ,
+CSQ,nasdaq,,,NASDAQ,
+CSTE,nasdaq,,,NASDAQ,
+CSTL,nasdaq,,,NASDAQ,
+CSWC,nasdaq,,,NASDAQ,
+CTAA,nasdaq,,,NASDAQ,
+CTKB,nasdaq,,,NASDAQ,
+CTMX,nasdaq,,,NASDAQ,
+CTNM,nasdaq,,,NASDAQ,
+CTNT,nasdaq,,,NASDAQ,
+CTOR,nasdaq,,,NASDAQ,
+CTRM,nasdaq,,,NASDAQ,
+CTRN,nasdaq,,,NASDAQ,
+CTSO,nasdaq,,,NASDAQ,
+CTW,nasdaq,,,NASDAQ,
+CTXR,nasdaq,,,NASDAQ,
+CTY,nasdaq,,,NASDAQ,
+CUB,nasdaq,,,NASDAQ,
+CUE,nasdaq,,,NASDAQ,
+CULP,nasdaq,,,NASDAQ,
+CUPR,nasdaq,,,NASDAQ,
+CURI,nasdaq,,,NASDAQ,
+CURR,nasdaq,,,NASDAQ,
+CURX,nasdaq,,,NASDAQ,
+CV,nasdaq,,,NASDAQ,
+CVGI,nasdaq,,,NASDAQ,
+CVKD,nasdaq,,,NASDAQ,
+CVRX,nasdaq,,,NASDAQ,
+CVV,nasdaq,,,NASDAQ,
+CWCO,nasdaq,,,NASDAQ,
+CWD,nasdaq,,,NASDAQ,
+CXAI,nasdaq,,,NASDAQ,
+CXDO,nasdaq,,,NASDAQ,
+CXII,nasdaq,,,NASDAQ,
+CYAB,nasdaq,,,NASDAQ,
+CYCU,nasdaq,,,NASDAQ,
+CYN,nasdaq,,,NASDAQ,
+CYPH,nasdaq,,,NASDAQ,
+CYRX,nasdaq,,,NASDAQ,
+CZFS,nasdaq,,,NASDAQ,
+CZNC,nasdaq,,,NASDAQ,
+CZZL,nasdaq,,,NASDAQ,
+DAAQ,nasdaq,,,NASDAQ,
+DAIC,nasdaq,,,NASDAQ,
+DAIO,nasdaq,,,NASDAQ,
+DAKT,nasdaq,,,NASDAQ,
+DARE,nasdaq,,,NASDAQ,
+DAVI,nasdaq,,,NASDAQ,
+DBCA,nasdaq,,,NASDAQ,
+DBGI,nasdaq,,,NASDAQ,
+DCBO,nasdaq,,,NASDAQ,
+DCGO,nasdaq,,,NASDAQ,
+DCOY,nasdaq,,,NASDAQ,
+DCTH,nasdaq,,,NASDAQ,
+DCX,nasdaq,,,NASDAQ,
+DDI,nasdaq,,,NASDAQ,
+DEFT,nasdaq,,,NASDAQ,
+DERM,nasdaq,,,NASDAQ,
+DETX,nasdaq,,,NASDAQ,
+DFDV,nasdaq,,,NASDAQ,
+DFLI,nasdaq,,,NASDAQ,
+DFNS,nasdaq,,,NASDAQ,
+DFSC,nasdaq,,,NASDAQ,
+DFTX,nasdaq,,,NASDAQ,
+DGICA,nasdaq,,,NASDAQ,
+DGICB,nasdaq,,,NASDAQ,
+DGNX,nasdaq,,,NASDAQ,
+DGXX,nasdaq,,,NASDAQ,
+DH,nasdaq,,,NASDAQ,
+DHC,nasdaq,,,NASDAQ,
+DIBS,nasdaq,,,NASDAQ,
+DJCO,nasdaq,,,NASDAQ,
+DJT,nasdaq,,,NASDAQ,
+DKI,nasdaq,,,NASDAQ,
+DKNG,nasdaq,,,NASDAQ,
+DLHC,nasdaq,,,NASDAQ,
+DLO,nasdaq,,,NASDAQ,
+DLPN,nasdaq,,,NASDAQ,
+DLTH,nasdaq,,,NASDAQ,
+DLXY,nasdaq,,,NASDAQ,
+DMAA,nasdaq,,,NASDAQ,
+DMAC,nasdaq,,,NASDAQ,
+DMII,nasdaq,,,NASDAQ,
+DMRA,nasdaq,,,NASDAQ,
+DMRC,nasdaq,,,NASDAQ,
+DNLI,nasdaq,,,NASDAQ,
+DNMX,nasdaq,,,NASDAQ,
+DNTH,nasdaq,,,NASDAQ,
+DNUT,nasdaq,,,NASDAQ,
+DOGZ,nasdaq,,,NASDAQ,
+DOMH,nasdaq,,,NASDAQ,
+DOO,nasdaq,,,NASDAQ,
+DOX,nasdaq,,,NASDAQ,
+DPRO,nasdaq,,,NASDAQ,
+DPU,nasdaq,,,NASDAQ,
+DRDB,nasdaq,,,NASDAQ,
+DRIO,nasdaq,,,NASDAQ,
+DRK,nasdaq,,,NASDAQ,
+DRMA,nasdaq,,,NASDAQ,
+DRS,nasdaq,,,NASDAQ,
+DRTS,nasdaq,,,NASDAQ,
+DRUG,nasdaq,,,NASDAQ,
+DRVN,nasdaq,,,NASDAQ,
+DSAC,nasdaq,,,NASDAQ,
+DSGN,nasdaq,,,NASDAQ,
+DSGX,nasdaq,,,NASDAQ,
+DSP,nasdaq,,,NASDAQ,
+DSWL,nasdaq,,,NASDAQ,
+DSY,nasdaq,,,NASDAQ,
+DTCX,nasdaq,,,NASDAQ,
+DTI,nasdaq,,,NASDAQ,
+DTIL,nasdaq,,,NASDAQ,
+DTSQ,nasdaq,,,NASDAQ,
+DTSS,nasdaq,,,NASDAQ,
+DTST,nasdaq,,,NASDAQ,
+DUKR,nasdaq,,,NASDAQ,
+DUO,nasdaq,,,NASDAQ,
+DUOT,nasdaq,,,NASDAQ,
+DWSN,nasdaq,,,NASDAQ,
+DWTX,nasdaq,,,NASDAQ,
+DXLG,nasdaq,,,NASDAQ,
+DXR,nasdaq,,,NASDAQ,
+DXST,nasdaq,,,NASDAQ,
+DYAI,nasdaq,,,NASDAQ,
+DYN,nasdaq,,,NASDAQ,
+DYOR,nasdaq,,,NASDAQ,
+EBON,nasdaq,,,NASDAQ,
+ECBK,nasdaq,,,NASDAQ,
+ECOR,nasdaq,,,NASDAQ,
+ECX,nasdaq,,,NASDAQ,
+EDBL,nasdaq,,,NASDAQ,
+EDHL,nasdaq,,,NASDAQ,
+EDIT,nasdaq,,,NASDAQ,
+EDRY,nasdaq,,,NASDAQ,
+EDSA,nasdaq,,,NASDAQ,
+EDTK,nasdaq,,,NASDAQ,
+EDUC,nasdaq,,,NASDAQ,
+EEIQ,nasdaq,,,NASDAQ,
+EFOI,nasdaq,,,NASDAQ,
+EFSC,nasdaq,,,NASDAQ,
+EFSI,nasdaq,,,NASDAQ,
+EFTY,nasdaq,,,NASDAQ,
+EGAN,nasdaq,,,NASDAQ,
+EGHA,nasdaq,,,NASDAQ,
+EGHT,nasdaq,,,NASDAQ,
+EH,nasdaq,,,NASDAQ,
+EHGO,nasdaq,,,NASDAQ,
+EHLD,nasdaq,,,NASDAQ,
+EHTH,nasdaq,,,NASDAQ,
+EIKN,nasdaq,,,NASDAQ,
+EJH,nasdaq,,,NASDAQ,
+ELAB,nasdaq,,,NASDAQ,
+ELBM,nasdaq,,,NASDAQ,
+ELDN,nasdaq,,,NASDAQ,
+ELE,nasdaq,,,NASDAQ,
+ELMT,nasdaq,,,NASDAQ,
+ELOG,nasdaq,,,NASDAQ,
+ELOX,nasdaq,,,NASDAQ,
+ELPW,nasdaq,,,NASDAQ,
+ELRY,nasdaq,,,NASDAQ,
+ELTK,nasdaq,,,NASDAQ,
+ELTX,nasdaq,,,NASDAQ,
+ELUT,nasdaq,,,NASDAQ,
+ELVA,nasdaq,,,NASDAQ,
+ELVN,nasdaq,,,NASDAQ,
+ELVR,nasdaq,,,NASDAQ,
+ELWT,nasdaq,,,NASDAQ,
+EMAT,nasdaq,,,NASDAQ,
+EMBC,nasdaq,,,NASDAQ,
+EMIS,nasdaq,,,NASDAQ,
+EML,nasdaq,,,NASDAQ,
+EMPD,nasdaq,,,NASDAQ,
+ENGN,nasdaq,,,NASDAQ,
+ENGS,nasdaq,,,NASDAQ,
+ENLT,nasdaq,,,NASDAQ,
+ENLV,nasdaq,,,NASDAQ,
+ENSC,nasdaq,,,NASDAQ,
+ENTA,nasdaq,,,NASDAQ,
+ENTX,nasdaq,,,NASDAQ,
+ENVB,nasdaq,,,NASDAQ,
+ENVX,nasdaq,,,NASDAQ,
+EOCN,nasdaq,,,NASDAQ,
+EOLS,nasdaq,,,NASDAQ,
+EOSE,nasdaq,,,NASDAQ,
+EPOW,nasdaq,,,NASDAQ,
+EPRX,nasdaq,,,NASDAQ,
+EPSM,nasdaq,,,NASDAQ,
+EPSN,nasdaq,,,NASDAQ,
+EQ,nasdaq,,,NASDAQ,
+EQPT,nasdaq,,,NASDAQ,
+ERAS,nasdaq,,,NASDAQ,
+ERII,nasdaq,,,NASDAQ,
+ERNA,nasdaq,,,NASDAQ,
+ESCA,nasdaq,,,NASDAQ,
+ESEA,nasdaq,,,NASDAQ,
+ESLA,nasdaq,,,NASDAQ,
+ESLT,nasdaq,,,NASDAQ,
+ESOA,nasdaq,,,NASDAQ,
+ESQ,nasdaq,,,NASDAQ,
+ESTA,nasdaq,,,NASDAQ,
+ESYN,nasdaq,,,NASDAQ,
+ETON,nasdaq,,,NASDAQ,
+ETOR,nasdaq,,,NASDAQ,
+ETRA,nasdaq,,,NASDAQ,
+ETS,nasdaq,,,NASDAQ,
+EU,nasdaq,,,NASDAQ,
+EUDA,nasdaq,,,NASDAQ,
+EURK,nasdaq,,,NASDAQ,
+EVCM,nasdaq,,,NASDAQ,
+EVER,nasdaq,,,NASDAQ,
+EVGN,nasdaq,,,NASDAQ,
+EVGO,nasdaq,,,NASDAQ,
+EVLV,nasdaq,,,NASDAQ,
+EVOX,nasdaq,,,NASDAQ,
+EVRL,nasdaq,,,NASDAQ,
+EWAV,nasdaq,,,NASDAQ,
+EWTX,nasdaq,,,NASDAQ,
+EXFY,nasdaq,,,NASDAQ,
+EXOZ,nasdaq,,,NASDAQ,
+EXYN,nasdaq,,,NASDAQ,
+EYPT,nasdaq,,,NASDAQ,
+EZGO,nasdaq,,,NASDAQ,
+FABC,nasdaq,,,NASDAQ,
+FAC,nasdaq,,,NASDAQ,
+FACT,nasdaq,,,NASDAQ,
+FAMI,nasdaq,,,NASDAQ,
+FATE,nasdaq,,,NASDAQ,
+FATN,nasdaq,,,NASDAQ,
+FBDT,nasdaq,,,NASDAQ,
+FBGL,nasdaq,,,NASDAQ,
+FBIO,nasdaq,,,NASDAQ,
+FBIZ,nasdaq,,,NASDAQ,
+FBLA,nasdaq,,,NASDAQ,
+FBLG,nasdaq,,,NASDAQ,
+FBYD,nasdaq,,,NASDAQ,
+FCAP,nasdaq,,,NASDAQ,
+FCDH,nasdaq,,,NASDAQ,
+FCEL,nasdaq,,,NASDAQ,
+FCHL,nasdaq,,,NASDAQ,
+FCNCA,nasdaq,,,NASDAQ,
+FCUV,nasdaq,,,NASDAQ,
+FDBC,nasdaq,,,NASDAQ,
+FDGX,nasdaq,,,NASDAQ,
+FDMM,nasdaq,,,NASDAQ,
+FDMT,nasdaq,,,NASDAQ,
+FDSB,nasdaq,,,NASDAQ,
+FDUS,nasdaq,,,NASDAQ,
+FDVS,nasdaq,,,NASDAQ,
+FEAM,nasdaq,,,NASDAQ,
+FEBO,nasdaq,,,NASDAQ,
+FEIM,nasdaq,,,NASDAQ,
+FEMY,nasdaq,,,NASDAQ,
+FENC,nasdaq,,,NASDAQ,
+FER,nasdaq,,,NASDAQ,
+FERA,nasdaq,,,NASDAQ,
+FFAI,nasdaq,,,NASDAQ,
+FFR,nasdaq,,,NASDAQ,
+FFTT,nasdaq,,,NASDAQ,
+FGBI,nasdaq,,,NASDAQ,
+FGI,nasdaq,,,NASDAQ,
+FGII,nasdaq,,,NASDAQ,
+FGL,nasdaq,,,NASDAQ,
+FHTX,nasdaq,,,NASDAQ,
+FIEE,nasdaq,,,NASDAQ,
+FIGR,nasdaq,,,NASDAQ,
+FIGX,nasdaq,,,NASDAQ,
+FINW,nasdaq,,,NASDAQ,
+FIP,nasdaq,,,NASDAQ,
+FISI,nasdaq,,,NASDAQ,
+FISN,nasdaq,,,NASDAQ,
+FJDI,nasdaq,,,NASDAQ,
+FKWL,nasdaq,,,NASDAQ,
+FLD,nasdaq,,,NASDAQ,
+FLGT,nasdaq,,,NASDAQ,
+FLL,nasdaq,,,NASDAQ,
+FLNA,nasdaq,,,NASDAQ,
+FLNC,nasdaq,,,NASDAQ,
+FLNT,nasdaq,,,NASDAQ,
+FLSC,nasdaq,,,NASDAQ,
+FLUX,nasdaq,,,NASDAQ,
+FLWS,nasdaq,,,NASDAQ,
+FLXS,nasdaq,,,NASDAQ,
+FLY,nasdaq,,,NASDAQ,
+FLYE,nasdaq,,,NASDAQ,
+FLYW,nasdaq,,,NASDAQ,
+FMAC,nasdaq,,,NASDAQ,
+FMAO,nasdaq,,,NASDAQ,
+FMBH,nasdaq,,,NASDAQ,
+FMFC,nasdaq,,,NASDAQ,
+FMNB,nasdaq,,,NASDAQ,
+FMST,nasdaq,,,NASDAQ,
+FNKO,nasdaq,,,NASDAQ,
+FNLC,nasdaq,,,NASDAQ,
+FNUC,nasdaq,,,NASDAQ,
+FNWB,nasdaq,,,NASDAQ,
+FNWD,nasdaq,,,NASDAQ,
+FOFO,nasdaq,,,NASDAQ,
+FORR,nasdaq,,,NASDAQ,
+FOSL,nasdaq,,,NASDAQ,
+FOXX,nasdaq,,,NASDAQ,
+FRAF,nasdaq,,,NASDAQ,
+FRBA,nasdaq,,,NASDAQ,
+FRBT,nasdaq,,,NASDAQ,
+FRD,nasdaq,,,NASDAQ,
+FRGT,nasdaq,,,NASDAQ,
+FRHC,nasdaq,,,NASDAQ,
+FRME,nasdaq,,,NASDAQ,
+FRMI,nasdaq,,,NASDAQ,
+FRMM,nasdaq,,,NASDAQ,
+FRNM,nasdaq,,,NASDAQ,
+FROG,nasdaq,,,NASDAQ,
+FRPH,nasdaq,,,NASDAQ,
+FRSH,nasdaq,,,NASDAQ,
+FRST,nasdaq,,,NASDAQ,
+FRTT,nasdaq,,,NASDAQ,
+FRVO,nasdaq,,,NASDAQ,
+FSBC,nasdaq,,,NASDAQ,
+FSBW,nasdaq,,,NASDAQ,
+FSHP,nasdaq,,,NASDAQ,
+FSLY,nasdaq,,,NASDAQ,
+FSTR,nasdaq,,,NASDAQ,
+FSUN,nasdaq,,,NASDAQ,
+FSV,nasdaq,,,NASDAQ,
+FTAI,nasdaq,,,NASDAQ,
+FTCI,nasdaq,,,NASDAQ,
+FTEK,nasdaq,,,NASDAQ,
+FTFT,nasdaq,,,NASDAQ,
+FTH,nasdaq,,,NASDAQ,
+FTHA,nasdaq,,,NASDAQ,
+FTHM,nasdaq,,,NASDAQ,
+FTLF,nasdaq,,,NASDAQ,
+FUFU,nasdaq,,,NASDAQ,
+FULC,nasdaq,,,NASDAQ,
+FUND,nasdaq,,,NASDAQ,
+FUSB,nasdaq,,,NASDAQ,
+FUSE,nasdaq,,,NASDAQ,
+FVAV,nasdaq,,,NASDAQ,
+FVCB,nasdaq,,,NASDAQ,
+FVN,nasdaq,,,NASDAQ,
+FWAC,nasdaq,,,NASDAQ,
+FWDI,nasdaq,,,NASDAQ,
+FWONA,nasdaq,,,NASDAQ,
+FWONK,nasdaq,,,NASDAQ,
+FWRD,nasdaq,,,NASDAQ,
+FWRG,nasdaq,,,NASDAQ,
+FXAC,nasdaq,,,NASDAQ,
+FXHO,nasdaq,,,NASDAQ,
+FXNC,nasdaq,,,NASDAQ,
+GABC,nasdaq,,,NASDAQ,
+GAIA,nasdaq,,,NASDAQ,
+GAIN,nasdaq,,,NASDAQ,
+GALT,nasdaq,,,NASDAQ,
+GAME,nasdaq,,,NASDAQ,
+GANX,nasdaq,,,NASDAQ,
+GASS,nasdaq,,,NASDAQ,
+GAUZ,nasdaq,,,NASDAQ,
+GBC,nasdaq,,,NASDAQ,
+GBDC,nasdaq,,,NASDAQ,
+GBFH,nasdaq,,,NASDAQ,
+GBLI,nasdaq,,,NASDAQ,
+GCBC,nasdaq,,,NASDAQ,
+GCGR,nasdaq,,,NASDAQ,
+GCL,nasdaq,,,NASDAQ,
+GCMG,nasdaq,,,NASDAQ,
+GCT,nasdaq,,,NASDAQ,
+GDC,nasdaq,,,NASDAQ,
+GDEV,nasdaq,,,NASDAQ,
+GDHG,nasdaq,,,NASDAQ,
+GDRX,nasdaq,,,NASDAQ,
+GDTC,nasdaq,,,NASDAQ,
+GDYN,nasdaq,,,NASDAQ,
+GECC,nasdaq,,,NASDAQ,
+GEG,nasdaq,,,NASDAQ,
+GELS,nasdaq,,,NASDAQ,
+GEMI,nasdaq,,,NASDAQ,
+GENB,nasdaq,,,NASDAQ,
+GENK,nasdaq,,,NASDAQ,
+GEOS,nasdaq,,,NASDAQ,
+GERN,nasdaq,,,NASDAQ,
+GEVO,nasdaq,,,NASDAQ,
+GFAI,nasdaq,,,NASDAQ,
+GFS,nasdaq,,,NASDAQ,
+GFUZ,nasdaq,,,NASDAQ,
+GGR,nasdaq,,,NASDAQ,
+GH,nasdaq,,,NASDAQ,
+GHRS,nasdaq,,,NASDAQ,
+GHXI,nasdaq,,,NASDAQ,
+GIBO,nasdaq,,,NASDAQ,
+GIFT,nasdaq,,,NASDAQ,
+GIGM,nasdaq,,,NASDAQ,
+GILT,nasdaq,,,NASDAQ,
+GIPR,nasdaq,,,NASDAQ,
+GITS,nasdaq,,,NASDAQ,
+GIW,nasdaq,,,NASDAQ,
+GIX,nasdaq,,,NASDAQ,
+GIXI,nasdaq,,,NASDAQ,
+GLAD,nasdaq,,,NASDAQ,
+GLBE,nasdaq,,,NASDAQ,
+GLBS,nasdaq,,,NASDAQ,
+GLE,nasdaq,,,NASDAQ,
+GLIBA,nasdaq,,,NASDAQ,
+GLIBK,nasdaq,,,NASDAQ,
+GLND,nasdaq,,,NASDAQ,
+GLNG,nasdaq,,,NASDAQ,
+GLOO,nasdaq,,,NASDAQ,
+GLRE,nasdaq,,,NASDAQ,
+GLSI,nasdaq,,,NASDAQ,
+GLUE,nasdaq,,,NASDAQ,
+GLXG,nasdaq,,,NASDAQ,
+GLXY,nasdaq,,,NASDAQ,
+GMEX,nasdaq,,,NASDAQ,
+GMHS,nasdaq,,,NASDAQ,
+GMM,nasdaq,,,NASDAQ,
+GNLN,nasdaq,,,NASDAQ,
+GNLX,nasdaq,,,NASDAQ,
+GNPX,nasdaq,,,NASDAQ,
+GNSS,nasdaq,,,NASDAQ,
+GOAI,nasdaq,,,NASDAQ,
+GOGO,nasdaq,,,NASDAQ,
+GOOD,nasdaq,,,NASDAQ,
+GOSS,nasdaq,,,NASDAQ,
+GOVX,nasdaq,,,NASDAQ,
+GOW,nasdaq,,,NASDAQ,
+GP,nasdaq,,,NASDAQ,
+GPAC,nasdaq,,,NASDAQ,
+GPAT,nasdaq,,,NASDAQ,
+GPRE,nasdaq,,,NASDAQ,
+GPRO,nasdaq,,,NASDAQ,
+GRAB,nasdaq,,,NASDAQ,
+GRAL,nasdaq,,,NASDAQ,
+GRAN,nasdaq,,,NASDAQ,
+GRCE,nasdaq,,,NASDAQ,
+GRDX,nasdaq,,,NASDAQ,
+GRI,nasdaq,,,NASDAQ,
+GRML,nasdaq,,,NASDAQ,
+GRNQ,nasdaq,,,NASDAQ,
+GROW,nasdaq,,,NASDAQ,
+GRPN,nasdaq,,,NASDAQ,
+GRRR,nasdaq,,,NASDAQ,
+GRSD,nasdaq,,,NASDAQ,
+GRWG,nasdaq,,,NASDAQ,
+GSAT,nasdaq,,,NASDAQ,
+GSBC,nasdaq,,,NASDAQ,
+GSHR,nasdaq,,,NASDAQ,
+GSIT,nasdaq,,,NASDAQ,
+GSIW,nasdaq,,,NASDAQ,
+GSM,nasdaq,,,NASDAQ,
+GSRF,nasdaq,,,NASDAQ,
+GSRV,nasdaq,,,NASDAQ,
+GSUN,nasdaq,,,NASDAQ,
+GTBP,nasdaq,,,NASDAQ,
+GTEC,nasdaq,,,NASDAQ,
+GTEN,nasdaq,,,NASDAQ,
+GTERA,nasdaq,,,NASDAQ,
+GTIM,nasdaq,,,NASDAQ,
+GTLB,nasdaq,,,NASDAQ,
+GTX,nasdaq,,,NASDAQ,
+GUAC,nasdaq,,,NASDAQ,
+GUER,nasdaq,,,NASDAQ,
+GURE,nasdaq,,,NASDAQ,
+GUTS,nasdaq,,,NASDAQ,
+GVH,nasdaq,,,NASDAQ,
+GWAV,nasdaq,,,NASDAQ,
+GWRS,nasdaq,,,NASDAQ,
+GXAI,nasdaq,,,NASDAQ,
+GYGY,nasdaq,,,NASDAQ,
+GYRE,nasdaq,,,NASDAQ,
+GYRO,nasdaq,,,NASDAQ,
+HACQ,nasdaq,,,NASDAQ,
+HAIN,nasdaq,,,NASDAQ,
+HAO,nasdaq,,,NASDAQ,
+HAPN,nasdaq,,,NASDAQ,
+HAVA,nasdaq,,,NASDAQ,
+HBCP,nasdaq,,,NASDAQ,
+HBIO,nasdaq,,,NASDAQ,
+HBNB,nasdaq,,,NASDAQ,
+HBNC,nasdaq,,,NASDAQ,
+HBT,nasdaq,,,NASDAQ,
+HCAC,nasdaq,,,NASDAQ,
+HCAI,nasdaq,,,NASDAQ,
+HCAT,nasdaq,,,NASDAQ,
+HCHL,nasdaq,,,NASDAQ,
+HCIC,nasdaq,,,NASDAQ,
+HCKT,nasdaq,,,NASDAQ,
+HCMA,nasdaq,,,NASDAQ,
+HCWB,nasdaq,,,NASDAQ,
+HDRN,nasdaq,,,NASDAQ,
+HDSN,nasdaq,,,NASDAQ,
+HELE,nasdaq,,,NASDAQ,
+HELP,nasdaq,,,NASDAQ,
+HERZ,nasdaq,,,NASDAQ,
+HFBL,nasdaq,,,NASDAQ,
+HFFG,nasdaq,,,NASDAQ,
+HGBL,nasdaq,,,NASDAQ,
+HHS,nasdaq,,,NASDAQ,
+HIFS,nasdaq,,,NASDAQ,
+HIHO,nasdaq,,,NASDAQ,
+HIND,nasdaq,,,NASDAQ,
+HIT,nasdaq,,,NASDAQ,
+HITI,nasdaq,,,NASDAQ,
+HIVE,nasdaq,,,NASDAQ,
+HKPD,nasdaq,,,NASDAQ,
+HLMN,nasdaq,,,NASDAQ,
+HLP,nasdaq,,,NASDAQ,
+HLXC,nasdaq,,,NASDAQ,
+HMH,nasdaq,,,NASDAQ,
+HMR,nasdaq,,,NASDAQ,
+HNNA,nasdaq,,,NASDAQ,
+HNRG,nasdaq,,,NASDAQ,
+HNST,nasdaq,,,NASDAQ,
+HNVR,nasdaq,,,NASDAQ,
+HOFT,nasdaq,,,NASDAQ,
+HOLO,nasdaq,,,NASDAQ,
+HOUR,nasdaq,,,NASDAQ,
+HOVR,nasdaq,,,NASDAQ,
+HOWL,nasdaq,,,NASDAQ,
+HPAI,nasdaq,,,NASDAQ,
+HPK,nasdaq,,,NASDAQ,
+HQ,nasdaq,,,NASDAQ,
+HQI,nasdaq,,,NASDAQ,
+HROW,nasdaq,,,NASDAQ,
+HRTX,nasdaq,,,NASDAQ,
+HRZN,nasdaq,,,NASDAQ,
+HSCS,nasdaq,,,NASDAQ,
+HSDT,nasdaq,,,NASDAQ,
+HTCO,nasdaq,,,NASDAQ,
+HTCR,nasdaq,,,NASDAQ,
+HTFL,nasdaq,,,NASDAQ,
+HTLM,nasdaq,,,NASDAQ,
+HTOO,nasdaq,,,NASDAQ,
+HTZ,nasdaq,,,NASDAQ,
+HUBC,nasdaq,,,NASDAQ,
+HUCK,nasdaq,,,NASDAQ,
+HUDI,nasdaq,,,NASDAQ,
+HUHU,nasdaq,,,NASDAQ,
+HUMA,nasdaq,,,NASDAQ,
+HURA,nasdaq,,,NASDAQ,
+HURC,nasdaq,,,NASDAQ,
+HURN,nasdaq,,,NASDAQ,
+HUT,nasdaq,,,NASDAQ,
+HVMC,nasdaq,,,NASDAQ,
+HWBK,nasdaq,,,NASDAQ,
+HXHX,nasdaq,,,NASDAQ,
+HYFM,nasdaq,,,NASDAQ,
+HYFT,nasdaq,,,NASDAQ,
+HYMC,nasdaq,,,NASDAQ,
+HYNE,nasdaq,,,NASDAQ,
+HYPD,nasdaq,,,NASDAQ,
+HYPR,nasdaq,,,NASDAQ,
+IA,nasdaq,,,NASDAQ,
+IACO,nasdaq,,,NASDAQ,
+IACQ,nasdaq,,,NASDAQ,
+IAM,nasdaq,,,NASDAQ,
+IBAC,nasdaq,,,NASDAQ,
+IBCP,nasdaq,,,NASDAQ,
+IBEX,nasdaq,,,NASDAQ,
+IBG,nasdaq,,,NASDAQ,
+IBIO,nasdaq,,,NASDAQ,
+ICCC,nasdaq,,,NASDAQ,
+ICCM,nasdaq,,,NASDAQ,
+ICFI,nasdaq,,,NASDAQ,
+ICLR,nasdaq,,,NASDAQ,
+ICMB,nasdaq,,,NASDAQ,
+ICON,nasdaq,,,NASDAQ,
+ICU,nasdaq,,,NASDAQ,
+IDAC,nasdaq,,,NASDAQ,
+IDAI,nasdaq,,,NASDAQ,
+IDN,nasdaq,,,NASDAQ,
+IDYA,nasdaq,,,NASDAQ,
+IEAG,nasdaq,,,NASDAQ,
+IFBD,nasdaq,,,NASDAQ,
+IFRX,nasdaq,,,NASDAQ,
+IGAC,nasdaq,,,NASDAQ,
+IGIC,nasdaq,,,NASDAQ,
+IHRT,nasdaq,,,NASDAQ,
+III,nasdaq,,,NASDAQ,
+IIIV,nasdaq,,,NASDAQ,
+IKT,nasdaq,,,NASDAQ,
+ILAG,nasdaq,,,NASDAQ,
+ILLU,nasdaq,,,NASDAQ,
+ILPT,nasdaq,,,NASDAQ,
+IMA,nasdaq,,,NASDAQ,
+IMCC,nasdaq,,,NASDAQ,
+IMDX,nasdaq,,,NASDAQ,
+IMKTA,nasdaq,,,NASDAQ,
+IMMR,nasdaq,,,NASDAQ,
+IMMX,nasdaq,,,NASDAQ,
+IMNM,nasdaq,,,NASDAQ,
+IMNN,nasdaq,,,NASDAQ,
+IMPP,nasdaq,,,NASDAQ,
+IMRX,nasdaq,,,NASDAQ,
+IMSR,nasdaq,,,NASDAQ,
+IMTE,nasdaq,,,NASDAQ,
+IMTX,nasdaq,,,NASDAQ,
+IMUX,nasdaq,,,NASDAQ,
+IMVT,nasdaq,,,NASDAQ,
+IMXI,nasdaq,,,NASDAQ,
+INAB,nasdaq,,,NASDAQ,
+INAC,nasdaq,,,NASDAQ,
+INBK,nasdaq,,,NASDAQ,
+INBS,nasdaq,,,NASDAQ,
+INBX,nasdaq,,,NASDAQ,
+INCR,nasdaq,,,NASDAQ,
+INDI,nasdaq,,,NASDAQ,
+INDP,nasdaq,,,NASDAQ,
+INEO,nasdaq,,,NASDAQ,
+INGN,nasdaq,,,NASDAQ,
+INHD,nasdaq,,,NASDAQ,
+INIO,nasdaq,,,NASDAQ,
+INKT,nasdaq,,,NASDAQ,
+INLF,nasdaq,,,NASDAQ,
+INMB,nasdaq,,,NASDAQ,
+INMD,nasdaq,,,NASDAQ,
+INNV,nasdaq,,,NASDAQ,
+INO,nasdaq,,,NASDAQ,
+INOD,nasdaq,,,NASDAQ,
+INSE,nasdaq,,,NASDAQ,
+INSG,nasdaq,,,NASDAQ,
+INSM,nasdaq,,,NASDAQ,
+INTA,nasdaq,,,NASDAQ,
+INTG,nasdaq,,,NASDAQ,
+INTJ,nasdaq,,,NASDAQ,
+INTR,nasdaq,,,NASDAQ,
+INTS,nasdaq,,,NASDAQ,
+INTZ,nasdaq,,,NASDAQ,
+INV,nasdaq,,,NASDAQ,
+INVE,nasdaq,,,NASDAQ,
+INVZ,nasdaq,,,NASDAQ,
+IOND,nasdaq,,,NASDAQ,
+IONS,nasdaq,,,NASDAQ,
+IOTR,nasdaq,,,NASDAQ,
+IOVA,nasdaq,,,NASDAQ,
+IPDN,nasdaq,,,NASDAQ,
+IPHX,nasdaq,,,NASDAQ,
+IPM,nasdaq,,,NASDAQ,
+IPSC,nasdaq,,,NASDAQ,
+IPST,nasdaq,,,NASDAQ,
+IPVV,nasdaq,,,NASDAQ,
+IPW,nasdaq,,,NASDAQ,
+IPWR,nasdaq,,,NASDAQ,
+IQST,nasdaq,,,NASDAQ,
+IRD,nasdaq,,,NASDAQ,
+IREN,nasdaq,,,NASDAQ,
+IRHO,nasdaq,,,NASDAQ,
+IRIX,nasdaq,,,NASDAQ,
+IRLA,nasdaq,,,NASDAQ,
+IRMD,nasdaq,,,NASDAQ,
+IRON,nasdaq,,,NASDAQ,
+IRTC,nasdaq,,,NASDAQ,
+IRWD,nasdaq,,,NASDAQ,
+ISBA,nasdaq,,,NASDAQ,
+ISNR,nasdaq,,,NASDAQ,
+ISPC,nasdaq,,,NASDAQ,
+ISPR,nasdaq,,,NASDAQ,
+ISTR,nasdaq,,,NASDAQ,
+ITG,nasdaq,,,NASDAQ,
+ITHA,nasdaq,,,NASDAQ,
+ITIC,nasdaq,,,NASDAQ,
+ITOC,nasdaq,,,NASDAQ,
+ITRN,nasdaq,,,NASDAQ,
+IVA,nasdaq,,,NASDAQ,
+IVDA,nasdaq,,,NASDAQ,
+IVF,nasdaq,,,NASDAQ,
+IVVD,nasdaq,,,NASDAQ,
+IXHL,nasdaq,,,NASDAQ,
+IZEA,nasdaq,,,NASDAQ,
+IZM,nasdaq,,,NASDAQ,
+JACK,nasdaq,,,NASDAQ,
+JAGX,nasdaq,,,NASDAQ,
+JAKK,nasdaq,,,NASDAQ,
+JANX,nasdaq,,,NASDAQ,
+JATT,nasdaq,,,NASDAQ,
+JBDI,nasdaq,,,NASDAQ,
+JBIO,nasdaq,,,NASDAQ,
+JCAP,nasdaq,,,NASDAQ,
+JCSE,nasdaq,,,NASDAQ,
+JCTC,nasdaq,,,NASDAQ,
+JDZG,nasdaq,,,NASDAQ,
+JEM,nasdaq,,,NASDAQ,
+JL,nasdaq,,,NASDAQ,
+JLHL,nasdaq,,,NASDAQ,
+JMSB,nasdaq,,,NASDAQ,
+JONE,nasdaq,,,NASDAQ,
+JOUT,nasdaq,,,NASDAQ,
+JRSH,nasdaq,,,NASDAQ,
+JRVR,nasdaq,,,NASDAQ,
+JSPR,nasdaq,,,NASDAQ,
+JTAI,nasdaq,,,NASDAQ,
+JTTT,nasdaq,,,NASDAQ,
+JUNS,nasdaq,,,NASDAQ,
+JVA,nasdaq,,,NASDAQ,
+JWEL,nasdaq,,,NASDAQ,
+JXG,nasdaq,,,NASDAQ,
+JYD,nasdaq,,,NASDAQ,
+JYNT,nasdaq,,,NASDAQ,
+JZXN,nasdaq,,,NASDAQ,
+KALA,nasdaq,,,NASDAQ,
+KARD,nasdaq,,,NASDAQ,
+KARO,nasdaq,,,NASDAQ,
+KBON,nasdaq,,,NASDAQ,
+KBSX,nasdaq,,,NASDAQ,
+KCHV,nasdaq,,,NASDAQ,
+KDK,nasdaq,,,NASDAQ,
+KE,nasdaq,,,NASDAQ,
+KEEL,nasdaq,,,NASDAQ,
+KELYA,nasdaq,,,NASDAQ,
+KELYB,nasdaq,,,NASDAQ,
+KEQU,nasdaq,,,NASDAQ,
+KEYY,nasdaq,,,NASDAQ,
+KFFB,nasdaq,,,NASDAQ,
+KFII,nasdaq,,,NASDAQ,
+KG,nasdaq,,,NASDAQ,
+KGEI,nasdaq,,,NASDAQ,
+KIDS,nasdaq,,,NASDAQ,
+KIDZ,nasdaq,,,NASDAQ,
+KINS,nasdaq,,,NASDAQ,
+KITT,nasdaq,,,NASDAQ,
+KLRA,nasdaq,,,NASDAQ,
+KLRS,nasdaq,,,NASDAQ,
+KLTR,nasdaq,,,NASDAQ,
+KLXE,nasdaq,,,NASDAQ,
+KMDA,nasdaq,,,NASDAQ,
+KMRK,nasdaq,,,NASDAQ,
+KMTS,nasdaq,,,NASDAQ,
+KNDI,nasdaq,,,NASDAQ,
+KNSA,nasdaq,,,NASDAQ,
+KOD,nasdaq,,,NASDAQ,
+KOPN,nasdaq,,,NASDAQ,
+KOSS,nasdaq,,,NASDAQ,
+KPLT,nasdaq,,,NASDAQ,
+KPRX,nasdaq,,,NASDAQ,
+KRAQ,nasdaq,,,NASDAQ,
+KRMD,nasdaq,,,NASDAQ,
+KRNT,nasdaq,,,NASDAQ,
+KRNY,nasdaq,,,NASDAQ,
+KROS,nasdaq,,,NASDAQ,
+KRRO,nasdaq,,,NASDAQ,
+KRSA,nasdaq,,,NASDAQ,
+KRT,nasdaq,,,NASDAQ,
+KRUS,nasdaq,,,NASDAQ,
+KSCP,nasdaq,,,NASDAQ,
+KSPI,nasdaq,,,NASDAQ,
+KTCC,nasdaq,,,NASDAQ,
+KTTA,nasdaq,,,NASDAQ,
+KTWO,nasdaq,,,NASDAQ,
+KURA,nasdaq,,,NASDAQ,
+KUST,nasdaq,,,NASDAQ,
+KVHI,nasdaq,,,NASDAQ,
+KXIN,nasdaq,,,NASDAQ,
+KYIV,nasdaq,,,NASDAQ,
+KYMR,nasdaq,,,NASDAQ,
+KYNB,nasdaq,,,NASDAQ,
+KYTX,nasdaq,,,NASDAQ,
+LAB,nasdaq,,,NASDAQ,
+LABT,nasdaq,,,NASDAQ,
+LAES,nasdaq,,,NASDAQ,
+LAFA,nasdaq,,,NASDAQ,
+LAKE,nasdaq,,,NASDAQ,
+LAND,nasdaq,,,NASDAQ,
+LARK,nasdaq,,,NASDAQ,
+LASE,nasdaq,,,NASDAQ,
+LASR,nasdaq,,,NASDAQ,
+LATA,nasdaq,,,NASDAQ,
+LAWR,nasdaq,,,NASDAQ,
+LBGJ,nasdaq,,,NASDAQ,
+LBRX,nasdaq,,,NASDAQ,
+LBTYA,nasdaq,,,NASDAQ,
+LBTYB,nasdaq,,,NASDAQ,
+LBTYK,nasdaq,,,NASDAQ,
+LCCC,nasdaq,,,NASDAQ,
+LCFY,nasdaq,,,NASDAQ,
+LCID,nasdaq,,,NASDAQ,
+LCNB,nasdaq,,,NASDAQ,
+LCU,nasdaq,,,NASDAQ,
+LCUT,nasdaq,,,NASDAQ,
+LE,nasdaq,,,NASDAQ,
+LEDR,nasdaq,,,NASDAQ,
+LEDS,nasdaq,,,NASDAQ,
+LEE,nasdaq,,,NASDAQ,
+LEGH,nasdaq,,,NASDAQ,
+LENZ,nasdaq,,,NASDAQ,
+LEXX,nasdaq,,,NASDAQ,
+LFAC,nasdaq,,,NASDAQ,
+LFCR,nasdaq,,,NASDAQ,
+LFMD,nasdaq,,,NASDAQ,
+LFTO,nasdaq,,,NASDAQ,
+LFVN,nasdaq,,,NASDAQ,
+LFWD,nasdaq,,,NASDAQ,
+LGCL,nasdaq,,,NASDAQ,
+LGN,nasdaq,,,NASDAQ,
+LGO,nasdaq,,,NASDAQ,
+LGVN,nasdaq,,,NASDAQ,
+LHAI,nasdaq,,,NASDAQ,
+LHSW,nasdaq,,,NASDAQ,
+LICN,nasdaq,,,NASDAQ,
+LIDR,nasdaq,,,NASDAQ,
+LIEN,nasdaq,,,NASDAQ,
+LIFE,nasdaq,,,NASDAQ,
+LILA,nasdaq,,,NASDAQ,
+LILAK,nasdaq,,,NASDAQ,
+LIME,nasdaq,,,NASDAQ,
+LIMN,nasdaq,,,NASDAQ,
+LINC,nasdaq,,,NASDAQ,
+LIND,nasdaq,,,NASDAQ,
+LINE,nasdaq,,,NASDAQ,
+LINK,nasdaq,,,NASDAQ,
+LIQT,nasdaq,,,NASDAQ,
+LITS,nasdaq,,,NASDAQ,
+LIVE,nasdaq,,,NASDAQ,
+LKSP,nasdaq,,,NASDAQ,
+LLYVA,nasdaq,,,NASDAQ,
+LLYVK,nasdaq,,,NASDAQ,
+LMB,nasdaq,,,NASDAQ,
+LMNR,nasdaq,,,NASDAQ,
+LMRI,nasdaq,,,NASDAQ,
+LNKS,nasdaq,,,NASDAQ,
+LNSR,nasdaq,,,NASDAQ,
+LNZA,nasdaq,,,NASDAQ,
+LOAN,nasdaq,,,NASDAQ,
+LOBO,nasdaq,,,NASDAQ,
+LOCO,nasdaq,,,NASDAQ,
+LOGI,nasdaq,,,NASDAQ,
+LONA,nasdaq,,,NASDAQ,
+LOOP,nasdaq,,,NASDAQ,
+LOVE,nasdaq,,,NASDAQ,
+LOVI,nasdaq,,,NASDAQ,
+LPAA,nasdaq,,,NASDAQ,
+LPBB,nasdaq,,,NASDAQ,
+LPCN,nasdaq,,,NASDAQ,
+LPCV,nasdaq,,,NASDAQ,
+LPLA,nasdaq,,,NASDAQ,
+LPTH,nasdaq,,,NASDAQ,
+LRMR,nasdaq,,,NASDAQ,
+LSAK,nasdaq,,,NASDAQ,
+LSBK,nasdaq,,,NASDAQ,
+LSE,nasdaq,,,NASDAQ,
+LSTA,nasdaq,,,NASDAQ,
+LTBR,nasdaq,,,NASDAQ,
+LTGO,nasdaq,,,NASDAQ,
+LTGR,nasdaq,,,NASDAQ,
+LTRN,nasdaq,,,NASDAQ,
+LTRX,nasdaq,,,NASDAQ,
+LUCD,nasdaq,,,NASDAQ,
+LUCY,nasdaq,,,NASDAQ,
+LUNG,nasdaq,,,NASDAQ,
+LUNR,nasdaq,,,NASDAQ,
+LVLU,nasdaq,,,NASDAQ,
+LVO,nasdaq,,,NASDAQ,
+LWAC,nasdaq,,,NASDAQ,
+LWAY,nasdaq,,,NASDAQ,
+LWLG,nasdaq,,,NASDAQ,
+LXEO,nasdaq,,,NASDAQ,
+LXRX,nasdaq,,,NASDAQ,
+LYCA,nasdaq,,,NASDAQ,
+LYEL,nasdaq,,,NASDAQ,
+LYTS,nasdaq,,,NASDAQ,
+LZMH,nasdaq,,,NASDAQ,
+MAAS,nasdaq,,,NASDAQ,
+MAGH,nasdaq,,,NASDAQ,
+MAKO,nasdaq,,,NASDAQ,
+MAMA,nasdaq,,,NASDAQ,
+MAMO,nasdaq,,,NASDAQ,
+MASK,nasdaq,,,NASDAQ,
+MASS,nasdaq,,,NASDAQ,
+MATH,nasdaq,,,NASDAQ,
+MAYS,nasdaq,,,NASDAQ,
+MAZE,nasdaq,,,NASDAQ,
+MB,nasdaq,,,NASDAQ,
+MBAI,nasdaq,,,NASDAQ,
+MBBC,nasdaq,,,NASDAQ,
+MBIO,nasdaq,,,NASDAQ,
+MBLY,nasdaq,,,NASDAQ,
+MBOT,nasdaq,,,NASDAQ,
+MBRX,nasdaq,,,NASDAQ,
+MBUU,nasdaq,,,NASDAQ,
+MBVI,nasdaq,,,NASDAQ,
+MBWM,nasdaq,,,NASDAQ,
+MBX,nasdaq,,,NASDAQ,
+MCAH,nasdaq,,,NASDAQ,
+MCBS,nasdaq,,,NASDAQ,
+MCFT,nasdaq,,,NASDAQ,
+MCGA,nasdaq,,,NASDAQ,
+MCHB,nasdaq,,,NASDAQ,
+MCHX,nasdaq,,,NASDAQ,
+MCRB,nasdaq,,,NASDAQ,
+MDAI,nasdaq,,,NASDAQ,
+MDB,nasdaq,,,NASDAQ,
+MDBH,nasdaq,,,NASDAQ,
+MDCX,nasdaq,,,NASDAQ,
+MDGL,nasdaq,,,NASDAQ,
+MDIA,nasdaq,,,NASDAQ,
+MDLN,nasdaq,,,NASDAQ,
+MDRR,nasdaq,,,NASDAQ,
+MDWD,nasdaq,,,NASDAQ,
+MDXG,nasdaq,,,NASDAQ,
+MDXH,nasdaq,,,NASDAQ,
+MEDS,nasdaq,,,NASDAQ,
+MEGL,nasdaq,,,NASDAQ,
+MELI,nasdaq,,,NASDAQ,
+MENS,nasdaq,,,NASDAQ,
+MEOH,nasdaq,,,NASDAQ,
+MESH,nasdaq,,,NASDAQ,
+METC,nasdaq,,,NASDAQ,
+METCB,nasdaq,,,NASDAQ,
+MEVO,nasdaq,,,NASDAQ,
+MF,nasdaq,,,NASDAQ,
+MFI,nasdaq,,,NASDAQ,
+MFIC,nasdaq,,,NASDAQ,
+MFIN,nasdaq,,,NASDAQ,
+MGIH,nasdaq,,,NASDAQ,
+MGN,nasdaq,,,NASDAQ,
+MGNI,nasdaq,,,NASDAQ,
+MGNX,nasdaq,,,NASDAQ,
+MGRC,nasdaq,,,NASDAQ,
+MGRT,nasdaq,,,NASDAQ,
+MGRX,nasdaq,,,NASDAQ,
+MGTX,nasdaq,,,NASDAQ,
+MGX,nasdaq,,,NASDAQ,
+MGYR,nasdaq,,,NASDAQ,
+MIAC,nasdaq,,,NASDAQ,
+MIND,nasdaq,,,NASDAQ,
+MIRA,nasdaq,,,NASDAQ,
+MIRM,nasdaq,,,NASDAQ,
+MIST,nasdaq,,,NASDAQ,
+MITK,nasdaq,,,NASDAQ,
+MKDW,nasdaq,,,NASDAQ,
+MKLY,nasdaq,,,NASDAQ,
+MKTW,nasdaq,,,NASDAQ,
+MKZR,nasdaq,,,NASDAQ,
+MLAA,nasdaq,,,NASDAQ,
+MLAB,nasdaq,,,NASDAQ,
+MLCI,nasdaq,,,NASDAQ,
+MLGO,nasdaq,,,NASDAQ,
+MLTX,nasdaq,,,NASDAQ,
+MLYS,nasdaq,,,NASDAQ,
+MMED,nasdaq,,,NASDAQ,
+MMTX,nasdaq,,,NASDAQ,
+MMYT,nasdaq,,,NASDAQ,
+MNDO,nasdaq,,,NASDAQ,
+MNDR,nasdaq,,,NASDAQ,
+MNDY,nasdaq,,,NASDAQ,
+MNKD,nasdaq,,,NASDAQ,
+MNOV,nasdaq,,,NASDAQ,
+MNPR,nasdaq,,,NASDAQ,
+MNRO,nasdaq,,,NASDAQ,
+MNSB,nasdaq,,,NASDAQ,
+MNTK,nasdaq,,,NASDAQ,
+MNTS,nasdaq,,,NASDAQ,
+MNY,nasdaq,,,NASDAQ,
+MOB,nasdaq,,,NASDAQ,
+MOBI,nasdaq,,,NASDAQ,
+MOBX,nasdaq,,,NASDAQ,
+MODD,nasdaq,,,NASDAQ,
+MOVE,nasdaq,,,NASDAQ,
+MPAA,nasdaq,,,NASDAQ,
+MPB,nasdaq,,,NASDAQ,
+MPLT,nasdaq,,,NASDAQ,
+MQ,nasdaq,,,NASDAQ,
+MRAM,nasdaq,,,NASDAQ,
+MRBK,nasdaq,,,NASDAQ,
+MRCO,nasdaq,,,NASDAQ,
+MRDN,nasdaq,,,NASDAQ,
+MRKR,nasdaq,,,NASDAQ,
+MRLN,nasdaq,,,NASDAQ,
+MRNO,nasdaq,,,NASDAQ,
+MRVI,nasdaq,,,NASDAQ,
+MRX,nasdaq,,,NASDAQ,
+MSAI,nasdaq,,,NASDAQ,
+MSBI,nasdaq,,,NASDAQ,
+MSGM,nasdaq,,,NASDAQ,
+MSLE,nasdaq,,,NASDAQ,
+MSS,nasdaq,,,NASDAQ,
+MSTR,nasdaq,,,NASDAQ,
+MTAK,nasdaq,,,NASDAQ,
+MTC,nasdaq,,,NASDAQ,
+MTEK,nasdaq,,,NASDAQ,
+MTEN,nasdaq,,,NASDAQ,
+MTEX,nasdaq,,,NASDAQ,
+MTRI,nasdaq,,,NASDAQ,
+MTRX,nasdaq,,,NASDAQ,
+MTVA,nasdaq,,,NASDAQ,
+MUZE,nasdaq,,,NASDAQ,
+MVBF,nasdaq,,,NASDAQ,
+MVIS,nasdaq,,,NASDAQ,
+MVST,nasdaq,,,NASDAQ,
+MWH,nasdaq,,,NASDAQ,
+MWYN,nasdaq,,,NASDAQ,
+MXCT,nasdaq,,,NASDAQ,
+MYFW,nasdaq,,,NASDAQ,
+MYGN,nasdaq,,,NASDAQ,
+MYPS,nasdaq,,,NASDAQ,
+MYSE,nasdaq,,,NASDAQ,
+MYSZ,nasdaq,,,NASDAQ,
+MYX,nasdaq,,,NASDAQ,
+NAGE,nasdaq,,,NASDAQ,
+NAII,nasdaq,,,NASDAQ,
+NAKA,nasdaq,,,NASDAQ,
+NAMM,nasdaq,,,NASDAQ,
+NAMS,nasdaq,,,NASDAQ,
+NANO,nasdaq,,,NASDAQ,
+NARA,nasdaq,,,NASDAQ,
+NATR,nasdaq,,,NASDAQ,
+NAUT,nasdaq,,,NASDAQ,
+NAVN,nasdaq,,,NASDAQ,
+NB,nasdaq,,,NASDAQ,
+NBBK,nasdaq,,,NASDAQ,
+NBIS,nasdaq,,,NASDAQ,
+NBN,nasdaq,,,NASDAQ,
+NBRG,nasdaq,,,NASDAQ,
+NBTX,nasdaq,,,NASDAQ,
+NCEL,nasdaq,,,NASDAQ,
+NCEW,nasdaq,,,NASDAQ,
+NCI,nasdaq,,,NASDAQ,
+NCMI,nasdaq,,,NASDAQ,
+NCNO,nasdaq,,,NASDAQ,
+NCO,nasdaq,,,NASDAQ,
+NCPL,nasdaq,,,NASDAQ,
+NCRA,nasdaq,,,NASDAQ,
+NCT,nasdaq,,,NASDAQ,
+NCTY,nasdaq,,,NASDAQ,
+NDLS,nasdaq,,,NASDAQ,
+NDRA,nasdaq,,,NASDAQ,
+NEGG,nasdaq,,,NASDAQ,
+NEON,nasdaq,,,NASDAQ,
+NEOV,nasdaq,,,NASDAQ,
+NEPH,nasdaq,,,NASDAQ,
+NERV,nasdaq,,,NASDAQ,
+NEUP,nasdaq,,,NASDAQ,
+NEWT,nasdaq,,,NASDAQ,
+NEXM,nasdaq,,,NASDAQ,
+NEXN,nasdaq,,,NASDAQ,
+NEXR,nasdaq,,,NASDAQ,
+NEXT,nasdaq,,,NASDAQ,
+NFE,nasdaq,,,NASDAQ,
+NGEN,nasdaq,,,NASDAQ,
+NGNE,nasdaq,,,NASDAQ,
+NHIV,nasdaq,,,NASDAQ,
+NHP,nasdaq,,,NASDAQ,
+NHTC,nasdaq,,,NASDAQ,
+NIKI,nasdaq,,,NASDAQ,
+NIVF,nasdaq,,,NASDAQ,
+NIXX,nasdaq,,,NASDAQ,
+NKLR,nasdaq,,,NASDAQ,
+NKSH,nasdaq,,,NASDAQ,
+NKTR,nasdaq,,,NASDAQ,
+NKTX,nasdaq,,,NASDAQ,
+NLST,nasdaq,,,NASDAQ,
+NMAD,nasdaq,,,NASDAQ,
+NMFC,nasdaq,,,NASDAQ,
+NMP,nasdaq,,,NASDAQ,
+NMRA,nasdaq,,,NASDAQ,
+NMRK,nasdaq,,,NASDAQ,
+NMTC,nasdaq,,,NASDAQ,
+NN,nasdaq,,,NASDAQ,
+NNBR,nasdaq,,,NASDAQ,
+NNE,nasdaq,,,NASDAQ,
+NNNN,nasdaq,,,NASDAQ,
+NNOX,nasdaq,,,NASDAQ,
+NODK,nasdaq,,,NASDAQ,
+NOEM,nasdaq,,,NASDAQ,
+NOMA,nasdaq,,,NASDAQ,
+NORD,nasdaq,,,NASDAQ,
+NPAC,nasdaq,,,NASDAQ,
+NPCE,nasdaq,,,NASDAQ,
+NPT,nasdaq,,,NASDAQ,
+NRC,nasdaq,,,NASDAQ,
+NRDS,nasdaq,,,NASDAQ,
+NRIM,nasdaq,,,NASDAQ,
+NRIX,nasdaq,,,NASDAQ,
+NRSN,nasdaq,,,NASDAQ,
+NRXP,nasdaq,,,NASDAQ,
+NSAI,nasdaq,,,NASDAQ,
+NSLR,nasdaq,,,NASDAQ,
+NSPR,nasdaq,,,NASDAQ,
+NSYS,nasdaq,,,NASDAQ,
+NTCL,nasdaq,,,NASDAQ,
+NTGR,nasdaq,,,NASDAQ,
+NTHI,nasdaq,,,NASDAQ,
+NTIC,nasdaq,,,NASDAQ,
+NTLA,nasdaq,,,NASDAQ,
+NTRA,nasdaq,,,NASDAQ,
+NTRB,nasdaq,,,NASDAQ,
+NTRP,nasdaq,,,NASDAQ,
+NTSK,nasdaq,,,NASDAQ,
+NTWK,nasdaq,,,NASDAQ,
+NTWO,nasdaq,,,NASDAQ,
+NUAI,nasdaq,,,NASDAQ,
+NUCL,nasdaq,,,NASDAQ,
+NUR,nasdaq,,,NASDAQ,
+NUTX,nasdaq,,,NASDAQ,
+NUWE,nasdaq,,,NASDAQ,
+NVAX,nasdaq,,,NASDAQ,
+NVCR,nasdaq,,,NASDAQ,
+NVCT,nasdaq,,,NASDAQ,
+NVEC,nasdaq,,,NASDAQ,
+NVMI,nasdaq,,,NASDAQ,
+NVNO,nasdaq,,,NASDAQ,
+NVTS,nasdaq,,,NASDAQ,
+NVX,nasdaq,,,NASDAQ,
+NWCL,nasdaq,,,NASDAQ,
+NWFL,nasdaq,,,NASDAQ,
+NWPX,nasdaq,,,NASDAQ,
+NWTG,nasdaq,,,NASDAQ,
+NXAT,nasdaq,,,NASDAQ,
+NXDR,nasdaq,,,NASDAQ,
+NXGL,nasdaq,,,NASDAQ,
+NXH,nasdaq,,,NASDAQ,
+NXL,nasdaq,,,NASDAQ,
+NXPL,nasdaq,,,NASDAQ,
+NXTC,nasdaq,,,NASDAQ,
+NXTS,nasdaq,,,NASDAQ,
+NXTT,nasdaq,,,NASDAQ,
+NYAX,nasdaq,,,NASDAQ,
+NYXH,nasdaq,,,NASDAQ,
+OABI,nasdaq,,,NASDAQ,
+OACC,nasdaq,,,NASDAQ,
+OBA,nasdaq,,,NASDAQ,
+OBAI,nasdaq,,,NASDAQ,
+OBIO,nasdaq,,,NASDAQ,
+OBT,nasdaq,,,NASDAQ,
+OBX,nasdaq,,,NASDAQ,
+OCC,nasdaq,,,NASDAQ,
+OCCI,nasdaq,,,NASDAQ,
+OCFC,nasdaq,,,NASDAQ,
+OCG,nasdaq,,,NASDAQ,
+OCGN,nasdaq,,,NASDAQ,
+OCLT,nasdaq,,,NASDAQ,
+OCS,nasdaq,,,NASDAQ,
+OCSL,nasdaq,,,NASDAQ,
+OCTV,nasdaq,,,NASDAQ,
+OCUL,nasdaq,,,NASDAQ,
+ODD,nasdaq,,,NASDAQ,
+ODTX,nasdaq,,,NASDAQ,
+ODYS,nasdaq,,,NASDAQ,
+OESX,nasdaq,,,NASDAQ,
+OFAL,nasdaq,,,NASDAQ,
+OFIX,nasdaq,,,NASDAQ,
+OFLX,nasdaq,,,NASDAQ,
+OFS,nasdaq,,,NASDAQ,
+OGI,nasdaq,,,NASDAQ,
+OHAC,nasdaq,,,NASDAQ,
+OIG,nasdaq,,,NASDAQ,
+OIM,nasdaq,,,NASDAQ,
+OIO,nasdaq,,,NASDAQ,
+OKUR,nasdaq,,,NASDAQ,
+OKYO,nasdaq,,,NASDAQ,
+OLB,nasdaq,,,NASDAQ,
+OLMA,nasdaq,,,NASDAQ,
+OLOX,nasdaq,,,NASDAQ,
+OM,nasdaq,,,NASDAQ,
+OMDA,nasdaq,,,NASDAQ,
+OMER,nasdaq,,,NASDAQ,
+OMEX,nasdaq,,,NASDAQ,
+OMH,nasdaq,,,NASDAQ,
+OMSE,nasdaq,,,NASDAQ,
+ONCH,nasdaq,,,NASDAQ,
+ONCO,nasdaq,,,NASDAQ,
+ONCY,nasdaq,,,NASDAQ,
+ONDS,nasdaq,,,NASDAQ,
+ONEG,nasdaq,,,NASDAQ,
+ONEN,nasdaq,,,NASDAQ,
+ONEW,nasdaq,,,NASDAQ,
+ONFO,nasdaq,,,NASDAQ,
+ONMD,nasdaq,,,NASDAQ,
+OPAD,nasdaq,,,NASDAQ,
+OPAL,nasdaq,,,NASDAQ,
+OPBK,nasdaq,,,NASDAQ,
+OPEN,nasdaq,,,NASDAQ,
+OPHI,nasdaq,,,NASDAQ,
+OPI,nasdaq,,,NASDAQ,
+OPK,nasdaq,,,NASDAQ,
+OPNW,nasdaq,,,NASDAQ,
+OPRA,nasdaq,,,NASDAQ,
+OPRT,nasdaq,,,NASDAQ,
+OPRX,nasdaq,,,NASDAQ,
+OPTH,nasdaq,,,NASDAQ,
+OPTX,nasdaq,,,NASDAQ,
+OPXS,nasdaq,,,NASDAQ,
+ORBS,nasdaq,,,NASDAQ,
+ORGO,nasdaq,,,NASDAQ,
+ORIC,nasdaq,,,NASDAQ,
+ORIO,nasdaq,,,NASDAQ,
+ORIQ,nasdaq,,,NASDAQ,
+ORKA,nasdaq,,,NASDAQ,
+ORKT,nasdaq,,,NASDAQ,
+ORMP,nasdaq,,,NASDAQ,
+ORRF,nasdaq,,,NASDAQ,
+OSBC,nasdaq,,,NASDAQ,
+OSPN,nasdaq,,,NASDAQ,
+OSPR,nasdaq,,,NASDAQ,
+OSS,nasdaq,,,NASDAQ,
+OST,nasdaq,,,NASDAQ,
+OSUR,nasdaq,,,NASDAQ,
+OTEX,nasdaq,,,NASDAQ,
+OTGA,nasdaq,,,NASDAQ,
+OTLK,nasdaq,,,NASDAQ,
+OUST,nasdaq,,,NASDAQ,
+OVBC,nasdaq,,,NASDAQ,
+OVID,nasdaq,,,NASDAQ,
+OVLY,nasdaq,,,NASDAQ,
+OWLS,nasdaq,,,NASDAQ,
+OXBR,nasdaq,,,NASDAQ,
+OXLC,nasdaq,,,NASDAQ,
+OXSQ,nasdaq,,,NASDAQ,
+OYSE,nasdaq,,,NASDAQ,
+PAAC,nasdaq,,,NASDAQ,
+PACB,nasdaq,,,NASDAQ,
+PACH,nasdaq,,,NASDAQ,
+PAGP,nasdaq,,,NASDAQ,
+PAL,nasdaq,,,NASDAQ,
+PALI,nasdaq,,,NASDAQ,
+PALO,nasdaq,,,NASDAQ,
+PAMT,nasdaq,,,NASDAQ,
+PANL,nasdaq,,,NASDAQ,
+PARA,nasdaq,,,NASDAQ,
+PARK,nasdaq,,,NASDAQ,
+PASW,nasdaq,,,NASDAQ,
+PAVM,nasdaq,,,NASDAQ,
+PAVS,nasdaq,,,NASDAQ,
+PAX,nasdaq,,,NASDAQ,
+PAXG,nasdaq,,,NASDAQ,
+PAYP,nasdaq,,,NASDAQ,
+PAYS,nasdaq,,,NASDAQ,
+PBAM,nasdaq,,,NASDAQ,
+PBFS,nasdaq,,,NASDAQ,
+PBHC,nasdaq,,,NASDAQ,
+PBLS,nasdaq,,,NASDAQ,
+PBM,nasdaq,,,NASDAQ,
+PBYI,nasdaq,,,NASDAQ,
+PC,nasdaq,,,NASDAQ,
+PCAP,nasdaq,,,NASDAQ,
+PCB,nasdaq,,,NASDAQ,
+PCSA,nasdaq,,,NASDAQ,
+PCT,nasdaq,,,NASDAQ,
+PCVX,nasdaq,,,NASDAQ,
+PCYO,nasdaq,,,NASDAQ,
+PDEX,nasdaq,,,NASDAQ,
+PDLB,nasdaq,,,NASDAQ,
+PDSB,nasdaq,,,NASDAQ,
+PDYN,nasdaq,,,NASDAQ,
+PEBK,nasdaq,,,NASDAQ,
+PEBO,nasdaq,,,NASDAQ,
+PECE,nasdaq,,,NASDAQ,
+PEPG,nasdaq,,,NASDAQ,
+PERI,nasdaq,,,NASDAQ,
+PESI,nasdaq,,,NASDAQ,
+PETS,nasdaq,,,NASDAQ,
+PETZ,nasdaq,,,NASDAQ,
+PFAI,nasdaq,,,NASDAQ,
+PFIS,nasdaq,,,NASDAQ,
+PFSA,nasdaq,,,NASDAQ,
+PFX,nasdaq,,,NASDAQ,
+PGAC,nasdaq,,,NASDAQ,
+PGC,nasdaq,,,NASDAQ,
+PGEN,nasdaq,,,NASDAQ,
+PGY,nasdaq,,,NASDAQ,
+PHAR,nasdaq,,,NASDAQ,
+PHAT,nasdaq,,,NASDAQ,
+PHIO,nasdaq,,,NASDAQ,
+PHOE,nasdaq,,,NASDAQ,
+PHUN,nasdaq,,,NASDAQ,
+PHVS,nasdaq,,,NASDAQ,
+PICS,nasdaq,,,NASDAQ,
+PIII,nasdaq,,,NASDAQ,
+PKBK,nasdaq,,,NASDAQ,
+PKOH,nasdaq,,,NASDAQ,
+PLAY,nasdaq,,,NASDAQ,
+PLBC,nasdaq,,,NASDAQ,
+PLBL,nasdaq,,,NASDAQ,
+PLBY,nasdaq,,,NASDAQ,
+PLCI,nasdaq,,,NASDAQ,
+PLMK,nasdaq,,,NASDAQ,
+PLPC,nasdaq,,,NASDAQ,
+PLRX,nasdaq,,,NASDAQ,
+PLRZ,nasdaq,,,NASDAQ,
+PLSE,nasdaq,,,NASDAQ,
+PLSM,nasdaq,,,NASDAQ,
+PLTK,nasdaq,,,NASDAQ,
+PLUG,nasdaq,,,NASDAQ,
+PLUR,nasdaq,,,NASDAQ,
+PLUT,nasdaq,,,NASDAQ,
+PLYX,nasdaq,,,NASDAQ,
+PMA,nasdaq,,,NASDAQ,
+PMAX,nasdaq,,,NASDAQ,
+PMCB,nasdaq,,,NASDAQ,
+PMEC,nasdaq,,,NASDAQ,
+PMN,nasdaq,,,NASDAQ,
+PMTR,nasdaq,,,NASDAQ,
+PMTS,nasdaq,,,NASDAQ,
+PMVP,nasdaq,,,NASDAQ,
+PN,nasdaq,,,NASDAQ,
+PNBK,nasdaq,,,NASDAQ,
+PNRG,nasdaq,,,NASDAQ,
+PNTG,nasdaq,,,NASDAQ,
+POCI,nasdaq,,,NASDAQ,
+PODC,nasdaq,,,NASDAQ,
+POET,nasdaq,,,NASDAQ,
+POLA,nasdaq,,,NASDAQ,
+POLE,nasdaq,,,NASDAQ,
+POM,nasdaq,,,NASDAQ,
+PONO,nasdaq,,,NASDAQ,
+POWB,nasdaq,,,NASDAQ,
+POWW,nasdaq,,,NASDAQ,
+PPCB,nasdaq,,,NASDAQ,
+PPHC,nasdaq,,,NASDAQ,
+PPIH,nasdaq,,,NASDAQ,
+PPSI,nasdaq,,,NASDAQ,
+PPTA,nasdaq,,,NASDAQ,
+PRAA,nasdaq,,,NASDAQ,
+PRAX,nasdaq,,,NASDAQ,
+PRCH,nasdaq,,,NASDAQ,
+PRCT,nasdaq,,,NASDAQ,
+PRE,nasdaq,,,NASDAQ,
+PRFX,nasdaq,,,NASDAQ,
+PRHI,nasdaq,,,NASDAQ,
+PRLD,nasdaq,,,NASDAQ,
+PRME,nasdaq,,,NASDAQ,
+PROF,nasdaq,,,NASDAQ,
+PROK,nasdaq,,,NASDAQ,
+PROP,nasdaq,,,NASDAQ,
+PROV,nasdaq,,,NASDAQ,
+PRPL,nasdaq,,,NASDAQ,
+PRPO,nasdaq,,,NASDAQ,
+PRQR,nasdaq,,,NASDAQ,
+PRSO,nasdaq,,,NASDAQ,
+PRTA,nasdaq,,,NASDAQ,
+PRTH,nasdaq,,,NASDAQ,
+PRTS,nasdaq,,,NASDAQ,
+PRZO,nasdaq,,,NASDAQ,
+PSEC,nasdaq,,,NASDAQ,
+PSHG,nasdaq,,,NASDAQ,
+PSIG,nasdaq,,,NASDAQ,
+PSIX,nasdaq,,,NASDAQ,
+PSNY,nasdaq,,,NASDAQ,
+PSNYW,nasdaq,,,NASDAQ,
+PSQL,nasdaq,,,NASDAQ,
+PTAC,nasdaq,,,NASDAQ,
+PTLO,nasdaq,,,NASDAQ,
+PTN,nasdaq,,,NASDAQ,
+PTOR,nasdaq,,,NASDAQ,
+PTRN,nasdaq,,,NASDAQ,
+PUBM,nasdaq,,,NASDAQ,
+PULM,nasdaq,,,NASDAQ,
+PURR,nasdaq,,,NASDAQ,
+PUSA,nasdaq,,,NASDAQ,
+PVLA,nasdaq,,,NASDAQ,
+PWCM,nasdaq,,,NASDAQ,
+PWP,nasdaq,,,NASDAQ,
+PWRL,nasdaq,,,NASDAQ,
+PXLW,nasdaq,,,NASDAQ,
+PXS,nasdaq,,,NASDAQ,
+PYPD,nasdaq,,,NASDAQ,
+PYXS,nasdaq,,,NASDAQ,
+QADR,nasdaq,,,NASDAQ,
+QBTS,nasdaq,,,NASDAQ,
+QCLS,nasdaq,,,NASDAQ,
+QCRH,nasdaq,,,NASDAQ,
+QH,nasdaq,,,NASDAQ,
+QMCO,nasdaq,,,NASDAQ,
+QMLS,nasdaq,,,NASDAQ,
+QNBC,nasdaq,,,NASDAQ,
+QNME,nasdaq,,,NASDAQ,
+QNT,nasdaq,,,NASDAQ,
+QNTM,nasdaq,,,NASDAQ,
+QQQX,nasdaq,,,NASDAQ,
+QRHC,nasdaq,,,NASDAQ,
+QS,nasdaq,,,NASDAQ,
+QSEA,nasdaq,,,NASDAQ,
+QSI,nasdaq,,,NASDAQ,
+QTEX,nasdaq,,,NASDAQ,
+QTI,nasdaq,,,NASDAQ,
+QTRX,nasdaq,,,NASDAQ,
+QTTB,nasdaq,,,NASDAQ,
+QUBT,nasdaq,,,NASDAQ,
+QUCY,nasdaq,,,NASDAQ,
+QUIK,nasdaq,,,NASDAQ,
+QUIT,nasdaq,,,NASDAQ,
+QUMS,nasdaq,,,NASDAQ,
+QURE,nasdaq,,,NASDAQ,
+QVCG,nasdaq,,,NASDAQ,
+QXL,nasdaq,,,NASDAQ,
+RACC,nasdaq,,,NASDAQ,
+RACD,nasdaq,,,NASDAQ,
+RACV,nasdaq,,,NASDAQ,
+RAIL,nasdaq,,,NASDAQ,
+RAIN,nasdaq,,,NASDAQ,
+RAND,nasdaq,,,NASDAQ,
+RANG,nasdaq,,,NASDAQ,
+RANI,nasdaq,,,NASDAQ,
+RAPP,nasdaq,,,NASDAQ,
+RARE,nasdaq,,,NASDAQ,
+RAVE,nasdaq,,,NASDAQ,
+RAYA,nasdaq,,,NASDAQ,
+RBB,nasdaq,,,NASDAQ,
+RBBN,nasdaq,,,NASDAQ,
+RBCAA,nasdaq,,,NASDAQ,
+RBKB,nasdaq,,,NASDAQ,
+RBNE,nasdaq,,,NASDAQ,
+RCAT,nasdaq,,,NASDAQ,
+RCBC,nasdaq,,,NASDAQ,
+RCEL,nasdaq,,,NASDAQ,
+RCKT,nasdaq,,,NASDAQ,
+RCKY,nasdaq,,,NASDAQ,
+RCMT,nasdaq,,,NASDAQ,
+RCON,nasdaq,,,NASDAQ,
+RCT,nasdaq,,,NASDAQ,
+RDAC,nasdaq,,,NASDAQ,
+RDAG,nasdaq,,,NASDAQ,
+RDCM,nasdaq,,,NASDAQ,
+RDGT,nasdaq,,,NASDAQ,
+RDI,nasdaq,,,NASDAQ,
+RDIB,nasdaq,,,NASDAQ,
+RDNW,nasdaq,,,NASDAQ,
+RDVT,nasdaq,,,NASDAQ,
+RDWR,nasdaq,,,NASDAQ,
+RDZN,nasdaq,,,NASDAQ,
+REAL,nasdaq,,,NASDAQ,
+REAX,nasdaq,,,NASDAQ,
+REBN,nasdaq,,,NASDAQ,
+RECT,nasdaq,,,NASDAQ,
+REFI,nasdaq,,,NASDAQ,
+REFR,nasdaq,,,NASDAQ,
+REKR,nasdaq,,,NASDAQ,
+RELL,nasdaq,,,NASDAQ,
+RENT,nasdaq,,,NASDAQ,
+RENX,nasdaq,,,NASDAQ,
+REPL,nasdaq,,,NASDAQ,
+RETO,nasdaq,,,NASDAQ,
+REVB,nasdaq,,,NASDAQ,
+RFAI,nasdaq,,,NASDAQ,
+RFAM,nasdaq,,,NASDAQ,
+RFIL,nasdaq,,,NASDAQ,
+RGC,nasdaq,,,NASDAQ,
+RGCO,nasdaq,,,NASDAQ,
+RGNX,nasdaq,,,NASDAQ,
+RGP,nasdaq,,,NASDAQ,
+RGS,nasdaq,,,NASDAQ,
+RGTI,nasdaq,,,NASDAQ,
+RIBB,nasdaq,,,NASDAQ,
+RICK,nasdaq,,,NASDAQ,
+RIGL,nasdaq,,,NASDAQ,
+RILY,nasdaq,,,NASDAQ,
+RIME,nasdaq,,,NASDAQ,
+RIOT,nasdaq,,,NASDAQ,
+RIVN,nasdaq,,,NASDAQ,
+RJET,nasdaq,,,NASDAQ,
+RKDA,nasdaq,,,NASDAQ,
+RKLB,nasdaq,,,NASDAQ,
+RKTO,nasdaq,,,NASDAQ,
+RLAY,nasdaq,,,NASDAQ,
+RLMD,nasdaq,,,NASDAQ,
+RMBI,nasdaq,,,NASDAQ,
+RMCF,nasdaq,,,NASDAQ,
+RMCO,nasdaq,,,NASDAQ,
+RMIX,nasdaq,,,NASDAQ,
+RMNI,nasdaq,,,NASDAQ,
+RMR,nasdaq,,,NASDAQ,
+RMSG,nasdaq,,,NASDAQ,
+RMTI,nasdaq,,,NASDAQ,
+RMTX,nasdaq,,,NASDAQ,
+RNA,nasdaq,,,NASDAQ,
+RNAC,nasdaq,,,NASDAQ,
+RNAQ,nasdaq,,,NASDAQ,
+RNAZ,nasdaq,,,NASDAQ,
+RNGT,nasdaq,,,NASDAQ,
+RNTX,nasdaq,,,NASDAQ,
+RNTZ,nasdaq,,,NASDAQ,
+RNW,nasdaq,,,NASDAQ,
+RNXT,nasdaq,,,NASDAQ,
+ROC,nasdaq,,,NASDAQ,
+ROMA,nasdaq,,,NASDAQ,
+ROOT,nasdaq,,,NASDAQ,
+RPAY,nasdaq,,,NASDAQ,
+RPD,nasdaq,,,NASDAQ,
+RPGL,nasdaq,,,NASDAQ,
+RPID,nasdaq,,,NASDAQ,
+RPRX,nasdaq,,,NASDAQ,
+RR,nasdaq,,,NASDAQ,
+RRBI,nasdaq,,,NASDAQ,
+RREV,nasdaq,,,NASDAQ,
+RRGB,nasdaq,,,NASDAQ,
+RSSS,nasdaq,,,NASDAQ,
+RSVR,nasdaq,,,NASDAQ,
+RTAC,nasdaq,,,NASDAQ,
+RTB,nasdaq,,,NASDAQ,
+RTSN,nasdaq,,,NASDAQ,
+RUBI,nasdaq,,,NASDAQ,
+RUM,nasdaq,,,NASDAQ,
+RUSHB,nasdaq,,,NASDAQ,
+RVMD,nasdaq,,,NASDAQ,
+RVSB,nasdaq,,,NASDAQ,
+RVSN,nasdaq,,,NASDAQ,
+RWAY,nasdaq,,,NASDAQ,
+RXRX,nasdaq,,,NASDAQ,
+RXST,nasdaq,,,NASDAQ,
+RXT,nasdaq,,,NASDAQ,
+RYET,nasdaq,,,NASDAQ,
+RYM,nasdaq,,,NASDAQ,
+RYOJ,nasdaq,,,NASDAQ,
+RYTM,nasdaq,,,NASDAQ,
+RZAI,nasdaq,,,NASDAQ,
+RZLT,nasdaq,,,NASDAQ,
+RZLV,nasdaq,,,NASDAQ,
+SAAQ,nasdaq,,,NASDAQ,
+SABS,nasdaq,,,NASDAQ,
+SAGT,nasdaq,,,NASDAQ,
+SAIH,nasdaq,,,NASDAQ,
+SAIL,nasdaq,,,NASDAQ,
+SAIQ,nasdaq,,,NASDAQ,
+SAMG,nasdaq,,,NASDAQ,
+SANA,nasdaq,,,NASDAQ,
+SANG,nasdaq,,,NASDAQ,
+SATL,nasdaq,,,NASDAQ,
+SBC,nasdaq,,,NASDAQ,
+SBET,nasdaq,,,NASDAQ,
+SBFG,nasdaq,,,NASDAQ,
+SBFM,nasdaq,,,NASDAQ,
+SBGI,nasdaq,,,NASDAQ,
+SBLK,nasdaq,,,NASDAQ,
+SCAT,nasdaq,,,NASDAQ,
+SCII,nasdaq,,,NASDAQ,
+SCLX,nasdaq,,,NASDAQ,
+SCNX,nasdaq,,,NASDAQ,
+SCOR,nasdaq,,,NASDAQ,
+SCPQ,nasdaq,,,NASDAQ,
+SCQC,nasdaq,,,NASDAQ,
+SCTX,nasdaq,,,NASDAQ,
+SCWO,nasdaq,,,NASDAQ,
+SCYX,nasdaq,,,NASDAQ,
+SCZM,nasdaq,,,NASDAQ,
+SDA,nasdaq,,,NASDAQ,
+SDHI,nasdaq,,,NASDAQ,
+SDOT,nasdaq,,,NASDAQ,
+SEAT,nasdaq,,,NASDAQ,
+SEED,nasdaq,,,NASDAQ,
+SEER,nasdaq,,,NASDAQ,
+SEGG,nasdaq,,,NASDAQ,
+SELF,nasdaq,,,NASDAQ,
+SENEA,nasdaq,,,NASDAQ,
+SENEB,nasdaq,,,NASDAQ,
+SENS,nasdaq,,,NASDAQ,
+SEPN,nasdaq,,,NASDAQ,
+SERA,nasdaq,,,NASDAQ,
+SERV,nasdaq,,,NASDAQ,
+SEV,nasdaq,,,NASDAQ,
+SEVN,nasdaq,,,NASDAQ,
+SFBC,nasdaq,,,NASDAQ,
+SFD,nasdaq,,,NASDAQ,
+SFHG,nasdaq,,,NASDAQ,
+SFIX,nasdaq,,,NASDAQ,
+SFST,nasdaq,,,NASDAQ,
+SFWL,nasdaq,,,NASDAQ,
+SGA,nasdaq,,,NASDAQ,
+SGC,nasdaq,,,NASDAQ,
+SGHT,nasdaq,,,NASDAQ,
+SGLD,nasdaq,,,NASDAQ,
+SGLY,nasdaq,,,NASDAQ,
+SGML,nasdaq,,,NASDAQ,
+SGMT,nasdaq,,,NASDAQ,
+SGP,nasdaq,,,NASDAQ,
+SGRX,nasdaq,,,NASDAQ,
+SGRY,nasdaq,,,NASDAQ,
+SHAZ,nasdaq,,,NASDAQ,
+SHBI,nasdaq,,,NASDAQ,
+SHIM,nasdaq,,,NASDAQ,
+SHIP,nasdaq,,,NASDAQ,
+SHLS,nasdaq,,,NASDAQ,
+SHMD,nasdaq,,,NASDAQ,
+SHOE,nasdaq,,,NASDAQ,
+SHOP,nasdaq,,,NASDAQ,
+SHOT,nasdaq,,,NASDAQ,
+SHPH,nasdaq,,,NASDAQ,
+SIBN,nasdaq,,,NASDAQ,
+SIDU,nasdaq,,,NASDAQ,
+SIEB,nasdaq,,,NASDAQ,
+SIFY,nasdaq,,,NASDAQ,
+SIGA,nasdaq,,,NASDAQ,
+SILC,nasdaq,,,NASDAQ,
+SILO,nasdaq,,,NASDAQ,
+SIMA,nasdaq,,,NASDAQ,
+SINT,nasdaq,,,NASDAQ,
+SION,nasdaq,,,NASDAQ,
+SJ,nasdaq,,,NASDAQ,
+SKIN,nasdaq,,,NASDAQ,
+SKWD,nasdaq,,,NASDAQ,
+SKYA,nasdaq,,,NASDAQ,
+SKYE,nasdaq,,,NASDAQ,
+SKYQ,nasdaq,,,NASDAQ,
+SKYX,nasdaq,,,NASDAQ,
+SLBT,nasdaq,,,NASDAQ,
+SLDB,nasdaq,,,NASDAQ,
+SLDE,nasdaq,,,NASDAQ,
+SLDP,nasdaq,,,NASDAQ,
+SLGB,nasdaq,,,NASDAQ,
+SLGL,nasdaq,,,NASDAQ,
+SLMT,nasdaq,,,NASDAQ,
+SLN,nasdaq,,,NASDAQ,
+SLNG,nasdaq,,,NASDAQ,
+SLNH,nasdaq,,,NASDAQ,
+SLRC,nasdaq,,,NASDAQ,
+SLS,nasdaq,,,NASDAQ,
+SLSN,nasdaq,,,NASDAQ,
+SLXN,nasdaq,,,NASDAQ,
+SMBC,nasdaq,,,NASDAQ,
+SMID,nasdaq,,,NASDAQ,
+SMMT,nasdaq,,,NASDAQ,
+SMSI,nasdaq,,,NASDAQ,
+SMTI,nasdaq,,,NASDAQ,
+SMTK,nasdaq,,,NASDAQ,
+SMX,nasdaq,,,NASDAQ,
+SMXT,nasdaq,,,NASDAQ,
+SNAL,nasdaq,,,NASDAQ,
+SND,nasdaq,,,NASDAQ,
+SNDL,nasdaq,,,NASDAQ,
+SNDX,nasdaq,,,NASDAQ,
+SNES,nasdaq,,,NASDAQ,
+SNFCA,nasdaq,,,NASDAQ,
+SNGX,nasdaq,,,NASDAQ,
+SNOA,nasdaq,,,NASDAQ,
+SNT,nasdaq,,,NASDAQ,
+SNTG,nasdaq,,,NASDAQ,
+SNTI,nasdaq,,,NASDAQ,
+SNWV,nasdaq,,,NASDAQ,
+SOCA,nasdaq,,,NASDAQ,
+SOFI,nasdaq,,,NASDAQ,
+SONM,nasdaq,,,NASDAQ,
+SOPH,nasdaq,,,NASDAQ,
+SORA,nasdaq,,,NASDAQ,
+SORN,nasdaq,,,NASDAQ,
+SOTK,nasdaq,,,NASDAQ,
+SOUN,nasdaq,,,NASDAQ,
+SOWG,nasdaq,,,NASDAQ,
+SPAI,nasdaq,,,NASDAQ,
+SPCB,nasdaq,,,NASDAQ,
+SPCX,nasdaq,,,NASDAQ,
+SPEG,nasdaq,,,NASDAQ,
+SPFI,nasdaq,,,NASDAQ,
+SPHL,nasdaq,,,NASDAQ,
+SPOK,nasdaq,,,NASDAQ,
+SPPL,nasdaq,,,NASDAQ,
+SPRB,nasdaq,,,NASDAQ,
+SPRC,nasdaq,,,NASDAQ,
+SPRO,nasdaq,,,NASDAQ,
+SPRY,nasdaq,,,NASDAQ,
+SPT,nasdaq,,,NASDAQ,
+SPTX,nasdaq,,,NASDAQ,
+SPWH,nasdaq,,,NASDAQ,
+SPWR,nasdaq,,,NASDAQ,
+SQFT,nasdaq,,,NASDAQ,
+SRAD,nasdaq,,,NASDAQ,
+SRBK,nasdaq,,,NASDAQ,
+SRCE,nasdaq,,,NASDAQ,
+SRRK,nasdaq,,,NASDAQ,
+SRTA,nasdaq,,,NASDAQ,
+SRTM,nasdaq,,,NASDAQ,
+SRTS,nasdaq,,,NASDAQ,
+SRZN,nasdaq,,,NASDAQ,
+SSAC,nasdaq,,,NASDAQ,
+SSBI,nasdaq,,,NASDAQ,
+SSEA,nasdaq,,,NASDAQ,
+SSII,nasdaq,,,NASDAQ,
+SSM,nasdaq,,,NASDAQ,
+SSNC,nasdaq,,,NASDAQ,
+SSP,nasdaq,,,NASDAQ,
+SSRM,nasdaq,,,NASDAQ,
+SSYS,nasdaq,,,NASDAQ,
+STAK,nasdaq,,,NASDAQ,
+STEX,nasdaq,,,NASDAQ,
+STFS,nasdaq,,,NASDAQ,
+STGW,nasdaq,,,NASDAQ,
+STHO,nasdaq,,,NASDAQ,
+STI,nasdaq,,,NASDAQ,
+STIM,nasdaq,,,NASDAQ,
+STKE,nasdaq,,,NASDAQ,
+STKS,nasdaq,,,NASDAQ,
+STLN,nasdaq,,,NASDAQ,
+STNE,nasdaq,,,NASDAQ,
+STOK,nasdaq,,,NASDAQ,
+STRO,nasdaq,,,NASDAQ,
+STRR,nasdaq,,,NASDAQ,
+STRT,nasdaq,,,NASDAQ,
+STRZ,nasdaq,,,NASDAQ,
+STTK,nasdaq,,,NASDAQ,
+SUGP,nasdaq,,,NASDAQ,
+SUIG,nasdaq,,,NASDAQ,
+SUJA,nasdaq,,,NASDAQ,
+SUMA,nasdaq,,,NASDAQ,
+SUNE,nasdaq,,,NASDAQ,
+SUNS,nasdaq,,,NASDAQ,
+SUPA,nasdaq,,,NASDAQ,
+SUPX,nasdaq,,,NASDAQ,
+SURG,nasdaq,,,NASDAQ,
+SVA,nasdaq,,,NASDAQ,
+SVAQ,nasdaq,,,NASDAQ,
+SVC,nasdaq,,,NASDAQ,
+SVCC,nasdaq,,,NASDAQ,
+SVCO,nasdaq,,,NASDAQ,
+SVIA,nasdaq,,,NASDAQ,
+SVIV,nasdaq,,,NASDAQ,
+SVRA,nasdaq,,,NASDAQ,
+SVRN,nasdaq,,,NASDAQ,
+SWAG,nasdaq,,,NASDAQ,
+SWBI,nasdaq,,,NASDAQ,
+SWIM,nasdaq,,,NASDAQ,
+SWMR,nasdaq,,,NASDAQ,
+SWRD,nasdaq,,,NASDAQ,
+SWVL,nasdaq,,,NASDAQ,
+SXTC,nasdaq,,,NASDAQ,
+SXTP,nasdaq,,,NASDAQ,
+SY,nasdaq,,,NASDAQ,
+SYBT,nasdaq,,,NASDAQ,
+SYM,nasdaq,,,NASDAQ,
+SYPR,nasdaq,,,NASDAQ,
+SYRE,nasdaq,,,NASDAQ,
+SZZL,nasdaq,,,NASDAQ,
+TACH,nasdaq,,,NASDAQ,
+TACO,nasdaq,,,NASDAQ,
+TACT,nasdaq,,,NASDAQ,
+TANH,nasdaq,,,NASDAQ,
+TAOP,nasdaq,,,NASDAQ,
+TAOX,nasdaq,,,NASDAQ,
+TARA,nasdaq,,,NASDAQ,
+TARS,nasdaq,,,NASDAQ,
+TASK,nasdaq,,,NASDAQ,
+TATT,nasdaq,,,NASDAQ,
+TAVI,nasdaq,,,NASDAQ,
+TAYD,nasdaq,,,NASDAQ,
+TBCH,nasdaq,,,NASDAQ,
+TBCV,nasdaq,,,NASDAQ,
+TBLA,nasdaq,,,NASDAQ,
+TCBK,nasdaq,,,NASDAQ,
+TCGX,nasdaq,,,NASDAQ,
+TCMD,nasdaq,,,NASDAQ,
+TCPC,nasdaq,,,NASDAQ,
+TCRT,nasdaq,,,NASDAQ,
+TCRX,nasdaq,,,NASDAQ,
+TCX,nasdaq,,,NASDAQ,
+TCXB,nasdaq,,,NASDAQ,
+TDAC,nasdaq,,,NASDAQ,
+TDIC,nasdaq,,,NASDAQ,
+TDTH,nasdaq,,,NASDAQ,
+TDUP,nasdaq,,,NASDAQ,
+TDWD,nasdaq,,,NASDAQ,
+TEAD,nasdaq,,,NASDAQ,
+TEAM,nasdaq,,,NASDAQ,
+TECX,nasdaq,,,NASDAQ,
+TELA,nasdaq,,,NASDAQ,
+TELO,nasdaq,,,NASDAQ,
+TEM,nasdaq,,,NASDAQ,
+TENB,nasdaq,,,NASDAQ,
+TENX,nasdaq,,,NASDAQ,
+TFSL,nasdaq,,,NASDAQ,
+TGHL,nasdaq,,,NASDAQ,
+TGL,nasdaq,,,NASDAQ,
+TH,nasdaq,,,NASDAQ,
+THCH,nasdaq,,,NASDAQ,
+THEO,nasdaq,,,NASDAQ,
+THFF,nasdaq,,,NASDAQ,
+THH,nasdaq,,,NASDAQ,
+THRY,nasdaq,,,NASDAQ,
+TIGO,nasdaq,,,NASDAQ,
+TIL,nasdaq,,,NASDAQ,
+TIPT,nasdaq,,,NASDAQ,
+TITN,nasdaq,,,NASDAQ,
+TJGC,nasdaq,,,NASDAQ,
+TKNO,nasdaq,,,NASDAQ,
+TLAC,nasdaq,,,NASDAQ,
+TLF,nasdaq,,,NASDAQ,
+TLIH,nasdaq,,,NASDAQ,
+TLNC,nasdaq,,,NASDAQ,
+TLPH,nasdaq,,,NASDAQ,
+TLRY,nasdaq,,,NASDAQ,
+TLS,nasdaq,,,NASDAQ,
+TLSA,nasdaq,,,NASDAQ,
+TLSI,nasdaq,,,NASDAQ,
+TMC,nasdaq,,,NASDAQ,
+TMCI,nasdaq,,,NASDAQ,
+TMCR,nasdaq,,,NASDAQ,
+TMS,nasdaq,,,NASDAQ,
+TMTS,nasdaq,,,NASDAQ,
+TNGX,nasdaq,,,NASDAQ,
+TNMG,nasdaq,,,NASDAQ,
+TNON,nasdaq,,,NASDAQ,
+TNXP,nasdaq,,,NASDAQ,
+TNYA,nasdaq,,,NASDAQ,
+TOMZ,nasdaq,,,NASDAQ,
+TONX,nasdaq,,,NASDAQ,
+TOP,nasdaq,,,NASDAQ,
+TORO,nasdaq,,,NASDAQ,
+TOWN,nasdaq,,,NASDAQ,
+TOYO,nasdaq,,,NASDAQ,
+TPCS,nasdaq,,,NASDAQ,
+TPG,nasdaq,,,NASDAQ,
+TPST,nasdaq,,,NASDAQ,
+TRAW,nasdaq,,,NASDAQ,
+TRAX,nasdaq,,,NASDAQ,
+TRBG,nasdaq,,,NASDAQ,
+TRDA,nasdaq,,,NASDAQ,
+TREE,nasdaq,,,NASDAQ,
+TREO,nasdaq,,,NASDAQ,
+TRGS,nasdaq,,,NASDAQ,
+TRI,nasdaq,,,NASDAQ,
+TRMD,nasdaq,,,NASDAQ,
+TRNR,nasdaq,,,NASDAQ,
+TRNS,nasdaq,,,NASDAQ,
+TRON,nasdaq,,,NASDAQ,
+TROO,nasdaq,,,NASDAQ,
+TRS,nasdaq,,,NASDAQ,
+TRSG,nasdaq,,,NASDAQ,
+TRT,nasdaq,,,NASDAQ,
+TRUG,nasdaq,,,NASDAQ,
+TRVI,nasdaq,,,NASDAQ,
+TRXB,nasdaq,,,NASDAQ,
+TSAT,nasdaq,,,NASDAQ,
+TSBK,nasdaq,,,NASDAQ,
+TSEM,nasdaq,,,NASDAQ,
+TSHA,nasdaq,,,NASDAQ,
+TSSI,nasdaq,,,NASDAQ,
+TTAN,nasdaq,,,NASDAQ,
+TTD,nasdaq,,,NASDAQ,
+TTEC,nasdaq,,,NASDAQ,
+TTGT,nasdaq,,,NASDAQ,
+TTRX,nasdaq,,,NASDAQ,
+TULP,nasdaq,,,NASDAQ,
+TUSK,nasdaq,,,NASDAQ,
+TVA,nasdaq,,,NASDAQ,
+TVAI,nasdaq,,,NASDAQ,
+TVGN,nasdaq,,,NASDAQ,
+TVIV,nasdaq,,,NASDAQ,
+TVRD,nasdaq,,,NASDAQ,
+TVTX,nasdaq,,,NASDAQ,
+TW,nasdaq,,,NASDAQ,
+TWAV,nasdaq,,,NASDAQ,
+TWFG,nasdaq,,,NASDAQ,
+TWG,nasdaq,,,NASDAQ,
+TWIN,nasdaq,,,NASDAQ,
+TWLV,nasdaq,,,NASDAQ,
+TWST,nasdaq,,,NASDAQ,
+TXG,nasdaq,,,NASDAQ,
+TXMD,nasdaq,,,NASDAQ,
+TYGO,nasdaq,,,NASDAQ,
+TYRA,nasdaq,,,NASDAQ,
+TZOO,nasdaq,,,NASDAQ,
+UCAR,nasdaq,,,NASDAQ,
+UCFI,nasdaq,,,NASDAQ,
+UEIC,nasdaq,,,NASDAQ,
+UFG,nasdaq,,,NASDAQ,
+UK,nasdaq,,,NASDAQ,
+ULBI,nasdaq,,,NASDAQ,
+ULCC,nasdaq,,,NASDAQ,
+ULH,nasdaq,,,NASDAQ,
+UNB,nasdaq,,,NASDAQ,
+UNCY,nasdaq,,,NASDAQ,
+UONE,nasdaq,,,NASDAQ,
+UONEK,nasdaq,,,NASDAQ,
+UPB,nasdaq,,,NASDAQ,
+UPC,nasdaq,,,NASDAQ,
+UPLD,nasdaq,,,NASDAQ,
+UPST,nasdaq,,,NASDAQ,
+UPXI,nasdaq,,,NASDAQ,
+URGN,nasdaq,,,NASDAQ,
+UROY,nasdaq,,,NASDAQ,
+USAR,nasdaq,,,NASDAQ,
+USAU,nasdaq,,,NASDAQ,
+USCB,nasdaq,,,NASDAQ,
+USDE,nasdaq,,,NASDAQ,
+USGO,nasdaq,,,NASDAQ,
+USIO,nasdaq,,,NASDAQ,
+UTMD,nasdaq,,,NASDAQ,
+UTSI,nasdaq,,,NASDAQ,
+UVSP,nasdaq,,,NASDAQ,
+UYSC,nasdaq,,,NASDAQ,
+UZX,nasdaq,,,NASDAQ,
+VABK,nasdaq,,,NASDAQ,
+VAI,nasdaq,,,NASDAQ,
+VALU,nasdaq,,,NASDAQ,
+VANI,nasdaq,,,NASDAQ,
+VBIO,nasdaq,,,NASDAQ,
+VCIG,nasdaq,,,NASDAQ,
+VEEA,nasdaq,,,NASDAQ,
+VEEE,nasdaq,,,NASDAQ,
+VELO,nasdaq,,,NASDAQ,
+VERA,nasdaq,,,NASDAQ,
+VERI,nasdaq,,,NASDAQ,
+VERU,nasdaq,,,NASDAQ,
+VERX,nasdaq,,,NASDAQ,
+VESI,nasdaq,,,NASDAQ,
+VFF,nasdaq,,,NASDAQ,
+VFS,nasdaq,,,NASDAQ,
+VGAS,nasdaq,,,NASDAQ,
+VHC,nasdaq,,,NASDAQ,
+VHCP,nasdaq,,,NASDAQ,
+VHUB,nasdaq,,,NASDAQ,
+VINP,nasdaq,,,NASDAQ,
+VIP,nasdaq,,,NASDAQ,
+VIRC,nasdaq,,,NASDAQ,
+VISN,nasdaq,,,NASDAQ,
+VITL,nasdaq,,,NASDAQ,
+VIVK,nasdaq,,,NASDAQ,
+VIVO,nasdaq,,,NASDAQ,
+VIVS,nasdaq,,,NASDAQ,
+VKTX,nasdaq,,,NASDAQ,
+VLGEA,nasdaq,,,NASDAQ,
+VLOS,nasdaq,,,NASDAQ,
+VMAR,nasdaq,,,NASDAQ,
+VMD,nasdaq,,,NASDAQ,
+VMET,nasdaq,,,NASDAQ,
+VNCE,nasdaq,,,NASDAQ,
+VNDA,nasdaq,,,NASDAQ,
+VNME,nasdaq,,,NASDAQ,
+VOGX,nasdaq,,,NASDAQ,
+VOR,nasdaq,,,NASDAQ,
+VOXR,nasdaq,,,NASDAQ,
+VRA,nasdaq,,,NASDAQ,
+VRAX,nasdaq,,,NASDAQ,
+VRCA,nasdaq,,,NASDAQ,
+VRDN,nasdaq,,,NASDAQ,
+VREX,nasdaq,,,NASDAQ,
+VRM,nasdaq,,,NASDAQ,
+VRNS,nasdaq,,,NASDAQ,
+VRSA,nasdaq,,,NASDAQ,
+VRXA,nasdaq,,,NASDAQ,
+VS,nasdaq,,,NASDAQ,
+VSTM,nasdaq,,,NASDAQ,
+VTGN,nasdaq,,,NASDAQ,
+VTIX,nasdaq,,,NASDAQ,
+VTSI,nasdaq,,,NASDAQ,
+VTVT,nasdaq,,,NASDAQ,
+VUZI,nasdaq,,,NASDAQ,
+VWAV,nasdaq,,,NASDAQ,
+VYGR,nasdaq,,,NASDAQ,
+WAFU,nasdaq,,,NASDAQ,
+WASH,nasdaq,,,NASDAQ,
+WATR,nasdaq,,,NASDAQ,
+WATT,nasdaq,,,NASDAQ,
+WBTN,nasdaq,,,NASDAQ,
+WBUY,nasdaq,,,NASDAQ,
+WCT,nasdaq,,,NASDAQ,
+WENN,nasdaq,,,NASDAQ,
+WEST,nasdaq,,,NASDAQ,
+WETH,nasdaq,,,NASDAQ,
+WETO,nasdaq,,,NASDAQ,
+WEYS,nasdaq,,,NASDAQ,
+WFCF,nasdaq,,,NASDAQ,
+WFF,nasdaq,,,NASDAQ,
+WGS,nasdaq,,,NASDAQ,
+WHF,nasdaq,,,NASDAQ,
+WHLR,nasdaq,,,NASDAQ,
+WHWK,nasdaq,,,NASDAQ,
+WIMI,nasdaq,,,NASDAQ,
+WIX,nasdaq,,,NASDAQ,
+WKHS,nasdaq,,,NASDAQ,
+WKSP,nasdaq,,,NASDAQ,
+WLCO,nasdaq,,,NASDAQ,
+WLDN,nasdaq,,,NASDAQ,
+WLDS,nasdaq,,,NASDAQ,
+WLFC,nasdaq,,,NASDAQ,
+WLII,nasdaq,,,NASDAQ,
+WLTH,nasdaq,,,NASDAQ,
+WNEB,nasdaq,,,NASDAQ,
+WNW,nasdaq,,,NASDAQ,
+WOK,nasdaq,,,NASDAQ,
+WOOF,nasdaq,,,NASDAQ,
+WORX,nasdaq,,,NASDAQ,
+WQEY,nasdaq,,,NASDAQ,
+WRAP,nasdaq,,,NASDAQ,
+WSBF,nasdaq,,,NASDAQ,
+WSBK,nasdaq,,,NASDAQ,
+WSE,nasdaq,,,NASDAQ,
+WSHP,nasdaq,,,NASDAQ,
+WSTN,nasdaq,,,NASDAQ,
+WTBA,nasdaq,,,NASDAQ,
+WTF,nasdaq,,,NASDAQ,
+WTG,nasdaq,,,NASDAQ,
+WULF,nasdaq,,,NASDAQ,
+WVE,nasdaq,,,NASDAQ,
+WVVI,nasdaq,,,NASDAQ,
+WW,nasdaq,,,NASDAQ,
+WWB,nasdaq,,,NASDAQ,
+WXM,nasdaq,,,NASDAQ,
+WYFI,nasdaq,,,NASDAQ,
+XAIR,nasdaq,,,NASDAQ,
+XBIO,nasdaq,,,NASDAQ,
+XBIT,nasdaq,,,NASDAQ,
+XBP,nasdaq,,,NASDAQ,
+XCBE,nasdaq,,,NASDAQ,
+XCH,nasdaq,,,NASDAQ,
+XCUR,nasdaq,,,NASDAQ,
+XE,nasdaq,,,NASDAQ,
+XELB,nasdaq,,,NASDAQ,
+XENE,nasdaq,,,NASDAQ,
+XERS,nasdaq,,,NASDAQ,
+XFOR,nasdaq,,,NASDAQ,
+XGN,nasdaq,,,NASDAQ,
+XGPU,nasdaq,,,NASDAQ,
+XHLD,nasdaq,,,NASDAQ,
+XIII,nasdaq,,,NASDAQ,
+XLAB,nasdaq,,,NASDAQ,
+XLO,nasdaq,,,NASDAQ,
+XMAX,nasdaq,,,NASDAQ,
+XMTR,nasdaq,,,NASDAQ,
+XNDU,nasdaq,,,NASDAQ,
+XOS,nasdaq,,,NASDAQ,
+XP,nasdaq,,,NASDAQ,
+XPON,nasdaq,,,NASDAQ,
+XRPN,nasdaq,,,NASDAQ,
+XRTX,nasdaq,,,NASDAQ,
+XRX,nasdaq,,,NASDAQ,
+XSLL,nasdaq,,,NASDAQ,
+XTER,nasdaq,,,NASDAQ,
+XTIA,nasdaq,,,NASDAQ,
+XWEL,nasdaq,,,NASDAQ,
+XXII,nasdaq,,,NASDAQ,
+YAAS,nasdaq,,,NASDAQ,
+YARW,nasdaq,,,NASDAQ,
+YDDL,nasdaq,,,NASDAQ,
+YDES,nasdaq,,,NASDAQ,
+YDKG,nasdaq,,,NASDAQ,
+YFOR,nasdaq,,,NASDAQ,
+YHC,nasdaq,,,NASDAQ,
+YHGJ,nasdaq,,,NASDAQ,
+YIBO,nasdaq,,,NASDAQ,
+YICC,nasdaq,,,NASDAQ,
+YJ,nasdaq,,,NASDAQ,
+YMAT,nasdaq,,,NASDAQ,
+YORW,nasdaq,,,NASDAQ,
+YSWY,nasdaq,,,NASDAQ,
+YSXT,nasdaq,,,NASDAQ,
+YTRA,nasdaq,,,NASDAQ,
+YXT,nasdaq,,,NASDAQ,
+YYAI,nasdaq,,,NASDAQ,
+Z,nasdaq,,,NASDAQ,
+ZBAO,nasdaq,,,NASDAQ,
+ZBIO,nasdaq,,,NASDAQ,
+ZCMD,nasdaq,,,NASDAQ,
+ZDAI,nasdaq,,,NASDAQ,
+ZENA,nasdaq,,,NASDAQ,
+ZEO,nasdaq,,,NASDAQ,
+ZG,nasdaq,,,NASDAQ,
+ZJK,nasdaq,,,NASDAQ,
+ZJYL,nasdaq,,,NASDAQ,
+ZKIN,nasdaq,,,NASDAQ,
+ZKP,nasdaq,,,NASDAQ,
+ZM,nasdaq,,,NASDAQ,
+ZNB,nasdaq,,,NASDAQ,
+ZNTL,nasdaq,,,NASDAQ,
+ZOOZ,nasdaq,,,NASDAQ,
+ZS,nasdaq,,,NASDAQ,
+ZSQR,nasdaq,,,NASDAQ,
+ZSTK,nasdaq,,,NASDAQ,
+ZTG,nasdaq,,,NASDAQ,
+ZUMZ,nasdaq,,,NASDAQ,
+ZURA,nasdaq,,,NASDAQ,
+ZVRA,nasdaq,,,NASDAQ,
+ZYBT,nasdaq,,,NASDAQ,
+ZYME,nasdaq,,,NASDAQ,
+ZYN,nasdaq,,,NASDAQ,

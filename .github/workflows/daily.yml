@@ -1,0 +1,53 @@
+name: daily-screener
+
+on:
+  schedule:
+    - cron: "15 22 * * 1-5"   # 美東收市後（香港時間朝早約 6:15），星期一至五
+  workflow_dispatch:           # 可以喺 Actions 頁面手動撳 Run workflow
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: screener
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安裝套件
+        run: pip install -r requirements.txt
+
+      - name: 計算 screener
+        run: python run.py
+
+      - name: 儲存快取同數據
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add cache site/data
+          git diff --cached --quiet || git commit -m "data $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

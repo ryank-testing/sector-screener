@@ -45,6 +45,12 @@ def main():
         uni = data.fill_missing_industries(uni, need, cache)
 
     result = compute.run_all(px, uni, cfg, bench)
+    from src import macro
+    try:
+        result["macro"] = macro.demo() if args.demo else macro.fetch()
+    except Exception as e:  # noqa: BLE001  宏觀失敗唔影響主畫面
+        print("宏觀欄計唔到：", e)
+        result["macro"] = None
     result.update({
         "generated_at": data.now_utc(),
         "demo": bool(args.demo),

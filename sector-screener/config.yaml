@@ -1,0 +1,50 @@
+# 板塊輪動 Screener 設定檔
+# 改完之後，下一次計就會用新數字。
+
+benchmark: SPY
+reference_indices: [SPY, QQQ, IWM]
+
+universe:
+  min_price: 10              # 股價下限（美元）
+  min_dollar_volume: 20000000  # 20 日平均成交額下限（美元）
+  min_members_per_industry: 4  # 細分行業最少要有幾多隻股票先顯示
+
+history_days: 400            # 下載幾多個交易日嘅歷史（要夠計 60 日指標 + 排名變化）
+
+lookbacks: [5, 10, 20]       # dashboard 可以揀嘅回看日數
+default_lookback: 5
+long_lookback: 60            # 評分入面嘅長線參考
+
+regime:
+  drawdown_pct: 5            # SPY 由 60 日高位回落幾多 % 就算跌市
+  ma_long: 50                # 跌穿呢條均線都算跌市
+  ma_short: 20               # 回穩：重上呢條均線
+  swing_window: 60           # 波段高位 / 前低嘅回看窗口
+
+prior_low:
+  window: 60                 # 前低：過去 60 個交易日
+  exclude_recent: 10         # 唔計最近 10 日
+  retest_pct: 2              # 指數距離前低 ≤ 2% 就算再試前低
+
+rs:
+  new_high_window: 60        # RS 新高窗口
+
+volume:
+  window: 20                 # 跌時縮量窗口
+
+beta:
+  window: 60
+  defensive_like: 0.7        # beta 低過呢個數就標「似防守」
+
+rank_change: [10, 20]        # 排名對比幾多日前
+
+score_weights:               # 板塊分數權重（加埋 = 100）
+  rel_selected: 30           # 你揀嘅 N 日相對表現排名
+  breadth: 25                # 廣度
+  holds_low: 20              # 守前低比例
+  rs_high: 15                # RS 新高成員比例
+  rel_long: 10               # 60 日相對表現排名
+
+top_stocks_per_sector: 3
+inflow_count: 5
+chart_days: 120              # 板塊 RS 圖顯示幾多日

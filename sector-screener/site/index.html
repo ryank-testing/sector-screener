@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>板塊輪動 Screener</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+/* 風格：終端機 — 純黑底、綠色重點、窄身單欄卡片 */
+:root{
+  color-scheme:dark;
+  --bg:#000000;--surface:#0b0d0c;--line:#1d2320;--line-strong:#2e3833;
+  --text:#f1f5f2;--text-2:#b0bab4;--text-3:#76807a;
+  --accent:#22d36b;--accent-soft:rgba(34,211,107,.09);
+  --pos:#22d36b;--neg:#ff5a52;--mid:#1f2622;
+  --good:#22d36b;--warn:#ffc24a;--radius:12px;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font:15px/1.5 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang HK","Noto Sans HK","Microsoft JhengHei",sans-serif;
+  font-variant-numeric:tabular-nums}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 56px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+h1{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
+.meta{color:var(--text-3);font-size:13px}
+.demo{background:var(--accent-soft);color:var(--text-2);border:1px solid var(--line-strong);border-radius:10px;padding:8px 12px;margin-bottom:14px;font-size:13px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px}
+.card h2{font-size:17px;margin:0 0 12px;font-weight:700;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.card h2 .sub{font-weight:400;color:var(--text-3);font-size:13px}
+/* 市況 */
+.regime{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 12px;font-weight:650;font-size:14px;border:1px solid var(--line-strong)}
+.chip.down{color:var(--neg);border-color:var(--neg)}
+.chip.recover{color:var(--warn);border-color:var(--warn)}
+.chip.up{color:var(--good);border-color:var(--good)}
+.facts{display:flex;gap:14px;flex-wrap:wrap;color:var(--text-2);font-size:13px}
+.facts b{color:var(--text);font-weight:600}
+.idx{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.idx .i{border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-width:110px}
+.idx .i .s{font-weight:650}
+.idx .i .v{font-size:13px;color:var(--text-2)}
+
+/* 控制列 */
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px;position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}
+.seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--surface);color:var(--text);padding:7px 14px;font:inherit;cursor:pointer;min-width:52px}
+.seg button+button{border-left:1px solid var(--line-strong)}
+.seg button[aria-pressed=true]{background:var(--accent);color:#000;font-weight:700}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--text);border-radius:8px;padding:7px 12px;font:inherit;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.lbl{color:var(--text-2);font-size:13px}
+
+/* 資金流入 */
+.inflow{display:flex;gap:8px;flex-wrap:wrap}
+.inflow button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 10px;font:inherit;color:var(--text);cursor:pointer;text-align:left}
+.inflow button:hover{border-color:var(--accent)}
+.inflow .up{color:var(--accent);font-weight:650;margin-left:6px}
+
+/* 板塊卡片列 */
+.grid-head{display:none}
+.group-h{font-size:13px;color:var(--text-3);font-weight:600;padding:14px 4px 6px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n s" "m m" "t t";gap:8px 12px;
+  padding:12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer;background:var(--surface)}
+.row:hover{border-color:var(--line-strong)}
+.row.open{border-color:var(--accent);background:var(--accent-soft)}
+.c-name{grid-area:n}.c-score{grid-area:s}.c-metrics{grid-area:m}.c-tops{grid-area:t}
+.name{font-weight:650;font-size:16px;display:flex;flex-direction:column}
+.name small{font-weight:400;color:var(--text-3);font-size:12.5px}
+.score{display:flex;align-items:center;gap:10px;justify-self:end}
+.score .big{font-size:26px;font-weight:700;line-height:1}
+.score .rc{display:flex;flex-direction:column;align-items:flex-end;font-size:12.5px;line-height:1.3}
+.rc .u{color:var(--accent);font-weight:700}
+.rc .d{color:var(--text-3)}
+.c-metrics{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:13px;color:var(--text-2)}
+.c-metrics b{color:var(--text);font-weight:600}
+.div{display:inline-flex;align-items:center;gap:6px}
+.div .track{position:relative;width:64px;height:8px;background:var(--mid);border-radius:4px}
+.div .track i{position:absolute;top:0;height:100%;border-radius:4px}
+.div .track:after{content:"";position:absolute;left:50%;top:-2px;width:1px;height:12px;background:var(--text-3)}
+.num{font-weight:600;color:var(--text)}
+.tops{display:flex;gap:6px;flex-wrap:wrap}
+.tk{display:inline-block;font-size:13px;font-weight:600;padding:3px 9px;border-radius:7px;border:1px solid var(--line-strong);text-decoration:none;white-space:nowrap}
+.tk:hover{border-color:var(--accent);color:var(--accent)}
+.etf{color:var(--text-3);text-decoration:none;border-bottom:1px dotted var(--text-3)}
+
+/* 展開詳情 */
+.detail{padding:4px 4px 18px;margin-bottom:8px}
+.detail-top{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-bottom:10px}
+.chart{flex:1 1 420px;min-width:280px}
+.chart svg{width:100%;height:auto;display:block}
+.chart .cap{font-size:12px;color:var(--text-2);margin-bottom:4px}
+.dfacts{flex:0 1 260px;font-size:13px;color:var(--text-2);display:grid;grid-template-columns:auto auto;gap:4px 12px}
+.dfacts b{color:var(--text);font-weight:600;text-align:right}
+table.m{width:100%;border-collapse:collapse;font-size:13px}
+table.m th{color:var(--text-3);font-weight:500;font-size:12px;text-align:right;padding:6px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.m th:first-child,table.m td:first-child{text-align:left}
+table.m td{padding:6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.flag{font-size:12px;font-weight:600}
+.flag.ok{color:var(--good)}
+.flag.no{color:var(--text-3);font-weight:400}
+.tag{font-size:11px;padding:1px 6px;border-radius:5px;border:1px solid var(--warn);color:var(--warn);margin-left:4px}
+.tblwrap{overflow-x:auto}
+.empty{color:var(--text-3);font-size:13px;padding:8px}
+.tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--line-strong);border-radius:6px;padding:4px 8px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.15);display:none;z-index:20}
+details.help{font-size:13px;color:var(--text-2)}
+details.help summary{cursor:pointer;color:var(--text)}
+details.help li{margin:3px 0}
+
+/* 手機 */
+@media (max-width:600px){
+  .wrap{padding:12px 10px 40px}
+  h1{font-size:20px}
+  .idx .i{min-width:0;flex:1}
+  .controls .lbl{display:none}
+  #export-all{padding:7px 10px;font-size:13px}
+  .seg button{min-width:44px;padding:7px 10px}
+  .score .big{font-size:22px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>板塊輪動 Screener</h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div id="demo" class="demo" hidden>示範數據：全部數字係虛構，只用嚟睇版面。放上雲端之後會換成真數據。</div>
+
+  <section class="card" id="regime-card"></section>
+
+  <div class="controls">
+    <span class="lbl">回看日數</span>
+    <div class="seg" id="lb" role="group" aria-label="回看日數"></div>
+    <button class="btn" id="export-all" title="匯出全部強勢板塊頭幾隻股票，喺 TradingView watchlist 匯入">匯出強勢股 → TradingView</button>
+  </div>
+
+  <section class="card">
+    <h2>資金流入 <span class="sub">10 日內排名升得最多嘅板塊</span></h2>
+    <div class="inflow" id="inflow"></div>
+  </section>
+
+  <section class="card">
+    <h2>進攻型板塊 <span class="sub">撳一張卡睇 RS 圖同全部成員</span></h2>
+    <div id="off"></div>
+  </section>
+
+  <section class="card">
+    <h2>防守型板塊 <span class="sub">公用事業、必需消費、藥廠、醫療服務、房地產信託、電訊</span></h2>
+    <div id="def"></div>
+  </section>
+
+  <section class="card">
+    <h2>弱板塊中嘅抗跌股 <span class="sub">板塊分數排下半，但隻股守住前低兼 RS 創新高</span></h2>
+    <div id="weak"></div>
+  </section>
+
+  <section class="card">
+    <details class="help">
+      <summary>欄位點計</summary>
+      <ul>
+        <li><b>分數</b>：0–100。你揀嘅 N 日相對表現 30%、廣度 25%、守前低比例 20%、RS 新高成員比例 15%、60 日相對表現 10%（全部轉做百分位再加）。</li>
+        <li><b>排名變化</b>：對比 10 日前 / 20 日前嘅排名，升幾多位。由尾升上嚟通常係資金開始流入。</li>
+        <li><b>N 日相對</b>：板塊（成員等權重）N 日回報減 SPY 同期回報。</li>
+        <li><b>廣度</b>：成員入面 20 日跑贏 SPY 嘅比例。</li>
+        <li><b>守前低</b>：最近 10 日最低收市，冇跌穿之前 60 日（唔計最近 10 日）嘅最低收市。</li>
+        <li><b>RS 新高</b>：收市價 ÷ SPY 呢條線創 60 日新高。<b>領先</b> = RS 新高但 SPY 未創新高，係最早嘅強勢訊號。</li>
+        <li><b>跌時縮量</b>：過去 20 日，下跌日平均成交量少過上升日。</li>
+        <li><b>似防守</b>：唔屬防守板塊，但 60 日 beta 低過 0.7，抗跌可能只係因為波動細。</li>
+        <li>股票池：S&amp;P 1500 加 Nasdaq 上市股票，股價 &gt; $10、20 日平均成交額 &gt; $2,000 萬。數據：Yahoo Finance 日線，收市後更新。</li>
+      </ul>
+    </details>
+  </section>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+(async function(){
+  const D = window.__DATA__ || await fetch('data/latest.json',{cache:'no-store'}).then(r=>r.json());
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  let N = String(D.default_lookback);
+  try{ const saved = localStorage.getItem('lb'); if (saved && D.lookbacks.map(String).includes(saved)) N = saved; }catch(e){}
+  let openId = null;
+
+  const stocksByInd = {};
+  D.stocks.forEach(s => (stocksByInd[s.ind] = stocksByInd[s.ind] || []).push(s));
+  const pct = (x,d=1) => x==null ? '–' : (x>0?'+':'') + (x*100).toFixed(d) + '%';
+  const tvSym = s => (s.ex ? s.ex+':' : '') + s.s;
+  const tvUrl = sym => 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(sym);
+  const tk = s => `<a class="tk" href="${tvUrl(tvSym(s))}" target="_blank" rel="noopener" title="喺 TradingView 開 ${esc(s.s)}">${esc(s.s)}</a>`;
+  const rankStocks = list => list.slice().sort((a,b) =>
+      (b.hl - a.hl) || (b.lead - a.lead) || ((b.rel[N]??-9) - (a.rel[N]??-9)));
+
+  const divBar = (x, scale=0.05) => {
+    if (x==null) return '<div class="div"><span class="num">–</span></div>';
+    const w = Math.min(Math.abs(x)/scale,1)*50;
+    const style = x>=0 ? `left:50%;width:${w}%;background:var(--pos)` : `right:50%;width:${w}%;background:var(--neg)`;
+    return `<div class="div"><span class="track"><i style="${style}"></i></span><span class="num">${pct(x)}</span></div>`;
+  };
+  const rcCell = v => v>0 ? `<span class="u">↑${v} 位</span>` : v<0 ? `<span class="d">↓${-v} 位</span>` : `<span class="d">持平</span>`;
+
+  function renderMeta(){
+    $('#meta').textContent = `數據日期 ${D.data_date} · 股票池 ${D.universe_size} 隻 · ${D.sectors.length} 個板塊`;
+    $('#demo').hidden = !D.demo;
+  }
+
+  function renderRegime(){
+    const r = D.regime;
+    const idx = D.indices.map(i => `<div class="i"><div class="s">${esc(i.s)}</div><div class="v">${N} 日 <b>${pct(i.ret[N])}</b></div><div class="v">距 50 日線 ${pct(i.d50)}</div></div>`).join('');
+    $('#regime-card').innerHTML = `
+      <div class="regime">
+        <span class="chip ${r.state}">${r.state==='down'?'▼':r.state==='up'?'▲':'◆'} ${esc(r.label)}</span>
+        <div class="facts">
+          <span>SPY 距 60 日高位 <b>${pct(r.drawdown)}</b></span>
+          <span>50 日線 <b>${r.below_ma_long?'之下':'之上'}</b></span>
+          <span>20 日線 <b>${r.above_ma_short?'之上':'之下'}</b></span>
+          ${r.retest_low?'<span><b style="color:var(--neg)">指數正在再試前低</b>：留意邊啲板塊守得住</span>':''}
+        </div>
+      </div>
+      <div class="idx">${idx}</div>`;
+  }
+
+  function renderLb(){
+    $('#lb').innerHTML = D.lookbacks.map(n => `<button aria-pressed="${String(n)===N}" data-n="${n}">${n} 日</button>`).join('');
+    $('#lb').querySelectorAll('button').forEach(b => b.onclick = () => {
+      N = b.dataset.n; try{localStorage.setItem('lb',N);}catch(e){} renderAll();
+    });
+  }
+
+  function renderInflow(){
+    const key = String(D.rank_change[0]);
+    const list = D.sectors.filter(s => s.rank_chg[key][N] > 0)
+      .sort((a,b) => b.rank_chg[key][N] - a.rank_chg[key][N]).slice(0, D.inflow_count);
+    $('#inflow').innerHTML = list.length ? list.map(s =>
+      `<button data-id="${s.id}">${esc(s.name)} <small style="color:var(--text-3)">第 ${s.rank[N]} 名</small><span class="up">↑${s.rank_chg[key][N]}</span></button>`).join('')
+      : '<span class="empty">暫時冇板塊排名明顯上升</span>';
+    $('#inflow').querySelectorAll('button').forEach(b => b.onclick = () => {
+      openId = b.dataset.id; renderTables();
+      const el = document.querySelector(`.row[data-id="${openId}"]`); if (el) el.scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  }
+
+  const HEAD = `<div class="grid-head">
+    <span title="板塊名同成員數">板塊</span><span title="0–100">分數</span>
+    <span title="對比 10 日前 / 20 日前">排名變化 10/20日</span><span title="板塊 N 日回報減 SPY">N 日相對</span>
+    <span title="20 日跑贏 SPY 嘅成員比例">廣度</span><span title="守住前低嘅成員比例">守前低</span>
+    <span title="RS 創 60 日新高嘅成員比例">RS 新高</span><span title="撳代號喺 TradingView 開圖">最強成員</span></div>`;
+
+  function sectorRow(s){
+    const tops = rankStocks(stocksByInd[s.id]||[]).slice(0, D.top_n);
+    const [k1,k2] = D.rank_change.map(String);
+    return `<div class="row ${openId===s.id?'open':''}" data-id="${s.id}">
+      <div class="c-name name">${esc(s.name)}<small>第 ${s.rank[N]} 名 · ${s.n} 隻 · <a class="etf" href="${tvUrl(s.etf)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.etf)}</a></small></div>
+      <div class="c-score score"><span class="rc" title="排名變化：對比 ${k1} 日前 / ${k2} 日前">${rcCell(s.rank_chg[k1][N])}<span>${rcCell(s.rank_chg[k2][N])}</span></span><span class="big" title="分數 0–100">${Math.round(s.score[N])}</span></div>
+      <div class="c-metrics"><span>${N} 日相對 ${divBar(s.rel[N])}</span><span>廣度 <b>${Math.round(s.breadth*100)}%</b></span><span>守前低 <b>${Math.round(s.holds*100)}%</b></span><span>RS 新高 <b>${s.rs_high_n}/${s.n}</b></span></div>
+      <div class="c-tops tops" onclick="event.stopPropagation()">${tops.map(tk).join('')}</div>
+    </div>${openId===s.id ? detail(s) : ''}`;
+  }
+
+  function rsChart(s){
+    const narrow = window.innerWidth < 760;
+    const ys = s.rs_series, dates = D.chart_dates, W = narrow ? 360 : 640, H = narrow ? 200 : 170, L = 40, R = 10, T = 10, B = 22;
+    const vals = ys.filter(v => v!=null);
+    let lo = Math.min(100, ...vals), hi = Math.max(100, ...vals);
+    const pad = (hi-lo)*0.08 || 1; lo -= pad; hi += pad;
+    const X = i => L + i*(W-L-R)/(ys.length-1), Y = v => T + (hi-v)*(H-T-B)/(hi-lo);
+    const path = ys.map((v,i) => v==null ? '' : `${i&&ys[i-1]!=null?'L':'M'}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join('');
+    const raw = (hi-lo)/4, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const step = [1,2,5,10].map(m => m*mag).find(v => v >= raw);
+    const ticks = []; for (let t = Math.ceil(lo/step)*step; t <= hi; t += step) ticks.push(t);
+    const months = []; dates.forEach((d,i) => { if (i>0 && d.slice(5,7)!==dates[i-1].slice(5,7)) months.push([i, d.slice(5,7)]); });
+    const last = vals[vals.length-1];
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.name)} 相對 SPY 強弱線" data-id="${s.id}">
+      ${ticks.map(t => `<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="var(--text-3)">${+t.toFixed(2)}</text>`).join('')}
+      <line x1="${L}" x2="${W-R}" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--text-3)" stroke-dasharray="3 3"/>
+      ${months.filter(([i]) => X(i) < W-R-22).map(([i,m]) => `<text x="${X(i)}" y="${H-6}" font-size="11" fill="var(--text-3)">${+m}月</text>`).join('')}
+      <path d="${path}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="${X(ys.length-1)}" cy="${Y(last)}" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+      <line class="xh" x1="0" x2="0" y1="${T}" y2="${H-B}" stroke="var(--text-3)" visibility="hidden"/>
+      <rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" class="hit"/>
+    </svg>`;
+  }
+
+  function detail(s){
+    const list = rankStocks(stocksByInd[s.id]||[]);
+    const rows = list.map(x => `<tr>
+      <td>${tk(x)}${x.dlike?'<span class="tag" title="60 日 beta 低過 0.7">似防守</span>':''}</td>
+      <td>${x.hl?'<span class="flag ok">✓ 守住</span>':'<span class="flag no">✗ 穿咗</span>'}</td>
+      <td>${x.lead?'<span class="flag ok">★ 領先</span>':x.rh?'<span class="flag ok">✓ 新高</span>':'<span class="flag no">–</span>'}</td>
+      <td>${x.vd?'<span class="flag ok">✓</span>':'<span class="flag no">–</span>'}</td>
+      <td>${pct(x.rel[N])}</td><td>${pct(x.rel[String(D.long_lookback)])}</td><td>${pct(x.dl)}</td>
+      <td>${pct(x.d50)}</td><td>${x.beta ?? '–'}</td><td>$${x.p}</td></tr>`).join('');
+    return `<div class="detail">
+      <div class="detail-top">
+        <div class="chart"><div class="cap">RS 線：板塊（等權重）÷ SPY，${D.chart_dates.length} 日，起點 = 100。線向上 = 跑贏大市。</div>${rsChart(s)}</div>
+        <div class="dfacts">
+          <span>60 日相對</span><b>${pct(s.rel[String(D.long_lookback)])}</b>
+          <span>RS 新高成員</span><b>${s.rs_high_n} / ${s.n}</b>
+          <span>守前低</span><b>${Math.round(s.holds*100)}%</b>
+          <span>廣度</span><b>${Math.round(s.breadth*100)}%</b>
+          <span></span><b><button class="btn" data-export="${s.id}">匯出呢個板塊</button></b>
+        </div>
+      </div>
+      <div class="tblwrap"><table class="m"><thead><tr>
+        <th>代號</th><th>前低</th><th>RS</th><th>跌時縮量</th><th>${N} 日相對</th><th>${D.long_lookback} 日相對</th>
+        <th title="由 SPY 波段高位計起，跌少過大市幾多">下跌段相對</th><th>距 50 日線</th><th>Beta</th><th>股價</th>
+      </tr></thead><tbody>${rows}</tbody></table></div>
+    </div>`;
+  }
+
+  function renderTables(){
+    const byScore = (a,b) => b.score[N] - a.score[N];
+    const off = D.sectors.filter(s => !s.defensive);
+    let html = HEAD.replace('N 日相對', N+' 日相對');
+    D.group_order.filter(g => g !== '防守').forEach(g => {
+      const list = off.filter(s => s.group === g).sort(byScore);
+      if (list.length) html += `<div class="group-h">${esc(g)}</div>` + list.map(sectorRow).join('');
+    });
+    $('#off').innerHTML = html;
+    $('#def').innerHTML = HEAD.replace('N 日相對', N+' 日相對') + D.sectors.filter(s => s.defensive).sort(byScore).map(sectorRow).join('');
+    document.querySelectorAll('.row').forEach(el => el.onclick = () => {
+      openId = openId === el.dataset.id ? null : el.dataset.id; renderTables();
+    });
+    document.querySelectorAll('[data-export]').forEach(b => b.onclick = e => {
+      e.stopPropagation();
+      const s = D.sectors.find(x => x.id === b.dataset.export);
+      exportList(rankStocks(stocksByInd[s.id]||[]), s.name);
+    });
+    bindCharts();
+  }
+
+  function renderWeak(){
+    const sorted = D.sectors.slice().sort((a,b) => b.score[N] - a.score[N]);
+    const weakIds = new Set(sorted.slice(Math.ceil(sorted.length/2)).map(s => s.id));
+    const name = Object.fromEntries(D.sectors.map(s => [s.id, s.name]));
+    const list = D.stocks.filter(s => weakIds.has(s.ind) && s.hl && s.rh)
+      .sort((a,b) => (b.rel[N]??-9) - (a.rel[N]??-9)).slice(0, 20);
+    $('#weak').innerHTML = list.length ? `<div class="tblwrap"><table class="m"><thead><tr><th>代號</th><th style="text-align:left">板塊</th><th>${N} 日相對</th><th>RS</th><th>跌時縮量</th><th>Beta</th></tr></thead><tbody>` +
+      list.map(x => `<tr><td>${tk(x)}${x.dlike?'<span class="tag">似防守</span>':''}</td><td style="text-align:left">${esc(name[x.ind])}</td><td>${pct(x.rel[N])}</td>
+        <td>${x.lead?'<span class="flag ok">★ 領先</span>':'<span class="flag ok">✓ 新高</span>'}</td><td>${x.vd?'<span class="flag ok">✓</span>':'–'}</td><td>${x.beta ?? '–'}</td></tr>`).join('') +
+      '</tbody></table></div>' : '<div class="empty">暫時冇符合條件嘅股票</div>';
+  }
+
+  function exportList(list, label){
+    if (!list.length) return;
+    const txt = list.map(tvSym).join(',');
+    const blob = new Blob([txt], {type:'text/plain'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `screener_${D.data_date}_${label}.txt`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+  $('#export-all').onclick = () => {
+    const top = D.sectors.filter(s => !s.defensive).sort((a,b) => b.score[N]-a.score[N]).slice(0, 8);
+    const list = top.flatMap(s => rankStocks(stocksByInd[s.id]||[]).slice(0, D.top_n));
+    exportList(list, `強勢股_${N}日`);
+  };
+
+  function bindCharts(){
+    const tip = $('#tip');
+    document.querySelectorAll('.chart svg').forEach(svg => {
+      const s = D.sectors.find(x => x.id === svg.dataset.id);
+      const hit = svg.querySelector('.hit'), xh = svg.querySelector('.xh');
+      const n = s.rs_series.length, x0 = +hit.getAttribute('x'), w = +hit.getAttribute('width');
+      const move = ev => {
+        const pt = svg.createSVGPoint(); const e = ev.touches ? ev.touches[0] : ev;
+        pt.x = e.clientX; pt.y = e.clientY;
+        const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+        const i = Math.max(0, Math.min(n-1, Math.round((p.x - x0)/w*(n-1))));
+        const x = x0 + i*w/(n-1);
+        xh.setAttribute('x1', x); xh.setAttribute('x2', x); xh.setAttribute('visibility','visible');
+        const v = s.rs_series[i];
+        tip.innerHTML = `${D.chart_dates[i]} · RS ${v==null?'–':v.toFixed(1)}`;
+        tip.style.display = 'block'; tip.style.left = (e.clientX + 12) + 'px'; tip.style.top = (e.clientY - 28) + 'px';
+      };
+      const out = () => { xh.setAttribute('visibility','hidden'); tip.style.display = 'none'; };
+      hit.addEventListener('mousemove', move); hit.addEventListener('touchmove', move, {passive:true});
+      hit.addEventListener('mouseleave', out); hit.addEventListener('touchend', out);
+    });
+  }
+
+  function renderAll(){ renderMeta(); renderRegime(); renderLb(); renderInflow(); renderTables(); renderWeak(); }
+  renderAll();
+})();
+</script>
+</body>
+</html>

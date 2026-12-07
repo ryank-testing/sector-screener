@@ -54,6 +54,7 @@ h1{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
 .seg button[aria-pressed=true]{background:var(--accent);color:#000;font-weight:700}
 .btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--text);border-radius:8px;padding:7px 12px;font:inherit;cursor:pointer}
 .btn:hover{border-color:var(--accent)}
+#lbtoggle[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
 .lbl{color:var(--text-2);font-size:13px}
 
 /* 資金流入 */
@@ -162,6 +163,33 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
 .mwarn{margin-top:10px;padding:8px 10px;border:1px solid var(--warn);border-radius:8px;color:var(--warn);font-size:13px}
 .mnote{margin-top:10px;font-size:12px;color:var(--text-3)}
 @media (max-width:600px){.mi{grid-template-columns:minmax(0,1fr) auto}.mi .why{grid-column:1/-1}}
+.chead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--text-2)}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.legend b{color:var(--text);margin-left:4px}
+.rng button{min-width:44px;padding:4px 10px;font-size:12.5px}
+.summary{border-color:var(--accent)}
+.sline{font-size:14.5px;color:var(--text);margin:0 0 12px}
+.sgrp{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:6px 12px;align-items:start;padding:8px 0;border-top:1px solid var(--line)}
+.sgrp .lab{font-size:13px;font-weight:700}
+.sgrp .lab small{display:block;font-weight:400;color:var(--text-3);font-size:11.5px;margin-top:2px}
+.schips{display:flex;flex-wrap:wrap;gap:6px}
+.schip{border:1px solid var(--line-strong);background:var(--surface);color:var(--text);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer;text-align:left}
+.schip:hover{border-color:var(--accent)}
+.schip .sig{margin-left:6px;font-size:11.5px;color:var(--text-3)}
+.lab.l4{color:var(--good)}.lab.l3{color:var(--accent)}.lab.lw{color:var(--neg)}.lab.le{color:var(--warn)}
+@media (max-width:600px){.sgrp{grid-template-columns:1fr}}
+.coll>h2{cursor:pointer;min-height:44px;margin:-6px -8px 6px;padding:6px 8px;border-radius:8px;user-select:none}
+.coll>h2:hover{background:var(--accent-soft)}
+.ctog{flex:none;display:inline-flex;align-items:center;justify-content:center;margin-left:10px;width:36px;height:36px;padding:0;border-radius:50%;
+  border:1.5px solid var(--accent);color:var(--accent);background:var(--accent-soft);font-size:13px;font-weight:700;white-space:nowrap}
+.ctog svg{width:16px;height:16px;transition:transform .15s}
+.coll.collapsed .ctog svg{transform:rotate(-90deg)}
+.coll>h2:hover .ctog{background:var(--accent);color:#000}
+.coll.collapsed>h2{margin-bottom:-6px}
+.coll.collapsed>:not(h2){display:none!important}
+.coll>h2.h-ctl{display:flex;flex-wrap:wrap;row-gap:8px}
+.coll>h2.h-ctl>span:first-child{flex:1 1 220px}
 .langsw{display:inline-flex;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;margin-left:8px;vertical-align:middle}
 .langsw button{border:0;background:var(--surface);color:var(--text-2);padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
 .langsw button[aria-pressed=true]{background:var(--accent);color:#000;font-weight:700}
@@ -176,33 +204,35 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
   </header>
   <div id="demo" class="demo" hidden data-t="demo"></div>
 
+  <section class="card summary" id="summary-card"></section>
   <section class="card" id="regime-card"></section>
   <section class="card" id="macro-card" hidden></section>
 
   <div class="controls">
     <span class="lbl" data-t="lookback"></span>
     <div class="seg" id="lb" role="group"></div>
+    <button class="btn" id="lbtoggle" aria-pressed="false"></button>
     <button class="btn" id="export-all" data-t="exportAll"></button>
   </div>
 
-  <section class="card">
+  <section class="card coll" data-k="inflow">
     <h2 class="h-ctl"><span><span data-t="inflowH"></span><span class="info" tabindex="0" data-tip="inflow">i</span> <span class="sub" data-t="inflowSub"></span></span><span class="showctl"><span class="lbl" data-t="showTop"></span><span class="seg" id="hmn" role="group"></span></span></h2>
     <div class="hm" id="heatmap"></div>
     <div class="hm-legend"><span data-t="falling"></span><span class="hm-scale"></span><span data-t="rising"></span></div>
   </section>
 
-  <section class="card">
+  <section class="card coll" data-k="off">
     <h2 class="h-ctl"><span><span data-t="offH"></span> <span class="sub" data-t="offSub"></span></span><span class="showctl"><span class="lbl" data-t="showTop"></span><span class="seg topn" role="group"></span></span></h2>
     <div id="off"></div>
   </section>
 
-  <section class="card">
+  <section class="card coll" data-k="def">
     <h2 class="h-ctl"><span><span data-t="defH"></span> <span class="sub" data-t="defSub"></span></span><span class="showctl"><span class="lbl" data-t="showTop"></span><span class="seg topn" role="group"></span></span></h2>
     <div id="def"></div>
   </section>
 
-  <section class="card">
-    <h2><span data-t="weakH"></span><span class="info" tabindex="0" data-tip="weak">i</span> <span class="sub" data-t="weakSub"></span></h2>
+  <section class="card coll" data-k="weak">
+    <h2 class="h-ctl"><span><span data-t="weakH"></span><span class="info" tabindex="0" data-tip="weak">i</span> <span class="sub" data-t="weakSub"></span></span></h2>
     <div id="weak"></div>
   </section>
 
@@ -228,6 +258,8 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
   let LANG = store('lang') === 'en' ? 'en' : 'zh';
   let HMN = [5,10,15].includes(+store('hmn')) ? +store('hmn') : 10;
   let openId = null;
+  let HIDE_LB = store('hideLB') === '1';
+  const vis = list => HIDE_LB ? list.filter(x => !x.dlike) : list;
 
   // ---------- 文字（中文 / English） ----------
   const T = {
@@ -236,8 +268,12 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       macroNames:{us10y:'10 年美債息', curve:'2 年 / 10 年息差', hy_spread:'高收益債息差', dxy:'美元指數', vix:'VIX 恐慌指數', oil:'油價 (WTI)', fed_funds:'聯儲局利率', cpi:'CPI 通脹（按年）', unemployment:'失業率'},
       macroWarn:'留意：債息急升，但而家最強嘅進攻型板塊屬科技類，兩者有矛盾，要睇佢守唔守得住。',
       macroNote:'數據：Yahoo Finance 同美聯儲 FRED。解釋用固定規則，係歷史上多數情況，唔係定律；唔會影響板塊評分。',
+      collapse:'收埋', expand:'展開',
+      sumH:'今日總結', sumAll:'四個訊號齊', sumAllS:'最值得落去揾入市點', sum3:'三個訊號', sum3S:'繼續觀察', sumEarly:'早期輪動', sumEarlyS:'短線急升，長線仲喺中下游', sumWeak:'轉弱警號', sumWeakS:'而家排頭，但排名開始跌',
+      sumNone:'暫時冇', sigNames:['短線急升','持續向上','廣度夠','RS 新高'],
+      sumLine:(r,m,c)=>`市況：${r}${m ? '，宏觀' + m : ''}。今日有 ${c} 個板塊四個訊號齊。`,
       title:'板塊輪動 Screener', demo:'示範數據：全部數字係虛構，只用嚟睇版面。放上雲端之後會換成真數據。',
-      lookback:'回看日數', days:'日', exportAll:'匯出強勢股 → TradingView', exportOne:'匯出呢個板塊',
+      lookback:'回看日數', lbHide:'隱藏似防守股', lbShow:'顯示似防守股', days:'日', exportAll:'匯出強勢股 → TradingView', exportOne:'匯出呢個板塊',
       meta:(d,u,n)=>`數據日期 ${d} · 股票池 ${u} 隻 · ${n} 個板塊`,
       inflowH:'資金流入', inflowSub:'排名升得最多嘅板塊；格仔大細 = 成交額，越綠 = 升得越多', showTop:'顯示頭',
       falling:'↓ 排名跌', rising:'↑ 排名升',
@@ -249,7 +285,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       retest:'指數正在再試前低', retestNote:'留意邊啲板塊守得住', dist50:'距 50 DMA',
       overall:'總排名', stocks:'隻', up:n=>`↑${n} 位`, down:n=>`↓${n} 位`, flat:'持平',
       rel:n=>`${n} 日相對`, breadth:'廣度', holds:'守前低', rshigh:'RS 新高', rel60:'60 日相對', rshighN:'RS 新高成員',
-      rsCap:n=>`RS 線：板塊（等權重）÷ SPY，${n} 日，起點 = 100。線向上 = 跑贏大市。`,
+      mo:m=>`${m} 個月`,
       ticker:'代號', sector:'板塊', priorLow:'前低', rs:'RS', vd:'跌時縮量', downleg:'下跌段相對', beta:'Beta', price:'股價',
       held:'✓ 守住', broke:'✗ 穿咗', lead:'★ 領先', newHigh:'✓ 新高', lowbeta:'似防守',
       none:'暫時冇符合條件嘅股票', noRise:'暫時冇板塊排名上升', month:m=>`${m}月`, hmTitle:(n,r,c)=>`${n} · 排名 #${r} · 10 日 ${c} 位`,
@@ -266,6 +302,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
         '<b>似防守</b>：唔屬防守板塊，但 60 日 beta 低過 0.7，抗跌可能只係因為波動細。',
         '股票池：S&amp;P 1500 加 Nasdaq 上市股票，股價 &gt; $10、20 日平均成交額 &gt; $2,000 萬。數據：Yahoo Finance，收市後更新。'],
       tips:{
+        summary:'今日總結：每日自動用四個條件篩板塊。①短線急升：5 日排名 10 日內升 ≥ 5 位；②持續向上：對比 10 日前同 20 日前排名都升咗；③廣度夠：≥ 60% 成員 20 日跑贏 SPY；④RS 新高：≥ 30% 成員 RS 線創 60 日新高。早期輪動 = 5 日排頭三分一但 20 日排下半；轉弱 = 而家頭 8 名但 10 日跌 ≥ 3 位。只係篩選，唔係買賣訊號。',
         score:'板塊分數 0–100。你揀嘅 N 日相對表現 30%、廣度 25%、守前低比例 20%、RS 新高比例 15%、60 日相對表現 10%，全部轉做百分位再加權。',
         rc:'排名變化：上面對比 10 日前，下面對比 20 日前，升咗幾多位。由尾升上嚟通常係資金開始流入。',
         rel:'N 日相對：板塊（成員等權重）N 日回報減 SPY 同期回報。正數 = 跑贏大市。',
@@ -280,7 +317,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
         regime:'市況：跌市 = SPY 由 60 日高位跌 ≥ 5% 或者跌穿 50 DMA；回穩 = 跌市之後重上 20 DMA 兼 5 日冇再創新低；其他 = 升市。',
         inflow:'資金流入熱力圖：每格係一個板塊。格仔越大 = 成員 20 日平均成交額越大；越綠 = 10 日內排名升得越多。撳格仔會打開嗰個板塊。',
         weak:'弱板塊中嘅抗跌股：板塊分數排下半，但隻股守住前低兼 RS 線創新高，係逆市強勢股。',
-        rsline:'RS 線：板塊等權重指數 ÷ SPY，起點 = 100。線向上 = 跑贏大市，向下 = 跑輸。',
+        cmp:'板塊對比 S&P 500：綠線係板塊（成員等權重），灰線係 SPY，兩條都由揀定時段嘅第一日 = 0% 開始，每日一點。綠線喺灰線上面 = 跑贏大市。',
         priorlow:'前低：守住 = 最近 10 日最低收市冇跌穿之前 60 日嘅最低收市。'}
     },
     en: {
@@ -288,8 +325,12 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       macroNames:{us10y:'US 10Y yield', curve:'2s10s spread', hy_spread:'High-yield spread', dxy:'US Dollar Index', vix:'VIX', oil:'Oil (WTI)', fed_funds:'Fed funds rate', cpi:'CPI inflation (YoY)', unemployment:'Unemployment rate'},
       macroWarn:'Watch: yields are jumping, yet the top offensive sector is in tech. That conflicts, so check whether it holds.',
       macroNote:'Data: Yahoo Finance and the Federal Reserve (FRED). Explanations use fixed rules based on what usually happens, not laws; they do not affect sector scores.',
+      collapse:'Collapse', expand:'Expand',
+      sumH:'Daily Summary', sumAll:'All 4 signals', sumAllS:'Best candidates to look for entries', sum3:'3 signals', sum3S:'Keep watching', sumEarly:'Early rotation', sumEarlyS:'Short-term surge, still mid-to-low longer term', sumWeak:'Fading', sumWeakS:'Ranked near the top, but slipping',
+      sumNone:'None right now', sigNames:['Short-term surge','Sustained climb','Good breadth','RS high'],
+      sumLine:(r,m,c)=>`Regime: ${r}${m ? ', macro ' + m : ''}. ${c} sector${c===1?'':'s'} show all 4 signals today.`,
       title:'Sector Rotation Screener', demo:'Demo data: all numbers are made up, for layout only. Real data replaces it once deployed.',
-      lookback:'Lookback', days:'D', exportAll:'Export leaders → TradingView', exportOne:'Export this sector',
+      lookback:'Lookback', lbHide:'Hide low-beta', lbShow:'Show low-beta', days:'D', exportAll:'Export leaders → TradingView', exportOne:'Export this sector',
       meta:(d,u,n)=>`Data ${d} · ${u} stocks · ${n} sectors`,
       inflowH:'Money Inflow', inflowSub:'Sectors climbing fastest in rank; size = trading value, greener = bigger climb', showTop:'Show top',
       falling:'↓ Rank falling', rising:'↑ Rank rising',
@@ -301,7 +342,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       retest:'Index retesting prior low', retestNote:'watch which sectors hold', dist50:'vs 50 DMA',
       overall:'Overall', stocks:'stocks', up:n=>`↑${n}`, down:n=>`↓${n}`, flat:'Flat',
       rel:n=>`${n}D vs SPY`, breadth:'Breadth', holds:'Holding Low', rshigh:'RS High', rel60:'60D vs SPY', rshighN:'RS High members',
-      rsCap:n=>`RS line: sector (equal-weight) ÷ SPY, ${n} days, start = 100. Rising = outperforming.`,
+      mo:m=>`${m}M`,
       ticker:'Ticker', sector:'Sector', priorLow:'Prior Low', rs:'RS', vd:'Vol Dry-up', downleg:'Down-leg vs SPY', beta:'Beta', price:'Price',
       held:'✓ Held', broke:'✗ Broke', lead:'★ Leading', newHigh:'✓ New High', lowbeta:'Low-beta',
       none:'No matches right now', noRise:'No sector climbing yet', month:m=>['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1], hmTitle:(n,r,c)=>`${n} · Rank #${r} · 10D ${c}`,
@@ -318,6 +359,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
         '<b>Low-beta</b>: not in a defensive sector, but 60-day beta below 0.7, so resilience may just reflect low volatility.',
         'Universe: S&amp;P 1500 plus Nasdaq-listed stocks, price &gt; $10, 20-day average trading value &gt; $20M. Data: Yahoo Finance, updated after the close.'],
       tips:{
+        summary:'Daily summary: sectors screened automatically on four conditions. (1) Short-term surge: 5-day rank up ≥ 5 places in 10 days; (2) Sustained climb: rank up versus both 10 and 20 days ago; (3) Good breadth: ≥ 60% of members beat SPY over 20 days; (4) RS high: ≥ 30% of members at a 60-day RS high. Early rotation = top third on 5-day but bottom half on 20-day; Fading = top 8 now but down ≥ 3 places in 10 days. A screen, not a buy or sell signal.',
         score:'Sector score 0–100: N-day relative performance 30%, breadth 25%, holding prior low 20%, RS high 15%, 60-day relative performance 10%, each as a percentile, then weighted.',
         rc:'Rank change: top line versus 10 days ago, bottom line versus 20 days ago. A climb from the bottom often means money starting to flow in.',
         rel:'N-day vs SPY: sector (equal-weight) N-day return minus SPY return. Positive = beating the market.',
@@ -332,7 +374,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
         regime:'Regime: Downtrend = SPY down ≥ 5% from its 60-day high or below the 50 DMA; Stabilizing = back above the 20 DMA with no new low in 5 days; otherwise Uptrend.',
         inflow:'Money inflow heatmap: each tile is a sector. Bigger = larger 20-day average trading value; greener = bigger rank climb over 10 days. Tap a tile to open that sector.',
         weak:'Resilient stocks in weak sectors: bottom-half sectors, but the stock holds its prior low and its RS line is at a new high.',
-        rsline:'RS line: sector equal-weight index ÷ SPY, starting at 100. Rising = outperforming, falling = lagging.',
+        cmp:'Sector vs S&P 500: green is the sector (equal-weight members), grey is SPY. Both start at 0% on the first day of the chosen period, one point per day. Green above grey = outperforming.',
         priorlow:'Prior low: Held = lowest close of the last 10 days did not break the lowest close of the prior 60 days.'}
     }
   };
@@ -352,7 +394,13 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
   D.stocks.forEach(s => (stocksByInd[s.ind] = stocksByInd[s.ind] || []).push(s));
   const pct = (x,d=1) => x==null ? '–' : (x>0?'+':'') + (x*100).toFixed(d) + '%';
   const tvSym = s => (s.ex ? s.ex+':' : '') + s.s;
-  const tvUrl = sym => 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(sym);
+  // 手機撳代號就開 TradingView app：Android 用 intent 連結（冇裝 app 就開返網頁）；
+  // iPhone 用官方網址，有裝 app 會由系統轉去 app（Universal Link）
+  const IS_ANDROID = /Android/i.test(navigator.userAgent);
+  const tvWeb = sym => 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(sym);
+  const tvUrl = sym => IS_ANDROID
+    ? `intent://www.tradingview.com/chart/?symbol=${encodeURIComponent(sym)}#Intent;scheme=https;package=com.tradingview.tradingviewapp;S.browser_fallback_url=${encodeURIComponent(tvWeb(sym))};end`
+    : tvWeb(sym);
   const tk = s => `<a class="tk" href="${tvUrl(tvSym(s))}" target="_blank" rel="noopener" title="TradingView: ${esc(s.s)}">${esc(s.s)}</a>`;
   const rankStocks = list => list.slice().sort((a,b) =>
       (b.hl - a.hl) || (b.lead - a.lead) || ((b.rel[N]??-9) - (a.rel[N]??-9)));
@@ -372,6 +420,8 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
     $('#meta').textContent = t('meta')(D.data_date, D.universe_size, D.sectors.length);
     $('#demo').hidden = !D.demo;
     document.querySelectorAll('#langsw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === LANG));
+    document.querySelectorAll('.coll').forEach(sec => sec._label && sec._label());
+    const lt = $('#lbtoggle'); lt.textContent = HIDE_LB ? t('lbShow') : t('lbHide'); lt.setAttribute('aria-pressed', HIDE_LB);
   }
 
   function renderRegime(){
@@ -409,6 +459,43 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       ${warn ? `<div class="mwarn">${t('macroWarn')}</div>` : ''}
       <div class="mnote">${t('macroNote')}</div></details>`;
     card.querySelector('details').addEventListener('toggle', e => { macroOpen = e.target.open; store('macroOpen', macroOpen ? '1' : '0'); });
+  }
+
+  function signals(s){
+    const [k1,k2] = D.rank_change.map(String);
+    return [
+      s.rank_chg[k1]['5'] >= 5,
+      s.rank_chg[k1]['5'] > 0 && s.rank_chg[k2]['5'] > 0,
+      s.breadth >= 0.6,
+      s.rs_high >= 0.3,
+    ];
+  }
+  function renderSummary(){
+    const k1 = String(D.rank_change[0]), total = D.sectors.length;
+    const all = [], three = [];
+    D.sectors.forEach(s => { const c = signals(s).filter(Boolean).length; if (c === 4) all.push(s); else if (c === 3) three.push(s); });
+    const by5 = (a,b) => b.score['5'] - a.score['5'];
+    all.sort(by5); three.sort(by5);
+    const early = D.sectors.filter(s => s.rank['5'] <= Math.ceil(total/3) && s.rank['20'] > total/2).sort(by5);
+    const weak = D.sectors.filter(s => s.rank['5'] <= 8 && s.rank_chg[k1]['5'] <= -3).sort(by5);
+    const chip = s => {
+      const sg = signals(s), names = t('sigNames');
+      const title = names.map((n,i) => (sg[i] ? '✓ ' : '✗ ') + n).join(' · ');
+      return `<button class="schip" data-id="${s.id}" title="${esc(title)}">${esc(secName(s))}<span class="sig">${sg.filter(Boolean).length}/4</span></button>`;
+    };
+    const grp = (cls, lab, sub, list) => `<div class="sgrp"><div class="lab ${cls}">${lab}<small>${sub}</small></div><div class="schips">${list.length ? list.map(chip).join('') : `<span class="empty" style="padding:0">${t('sumNone')}</span>`}</div></div>`;
+    const M = D.macro;
+    $('#summary-card').innerHTML = `<h2>${t('sumH')}${info('summary')} <span class="sub">${esc(D.data_date)}</span></h2>
+      <p class="sline">${esc(t('sumLine')(t('regime')[D.regime.state], M && M.items && M.items.length ? t('macroTone')[M.tone] : '', all.length))}</p>
+      ${grp('l4', t('sumAll'), t('sumAllS'), all)}
+      ${grp('l3', t('sum3'), t('sum3S'), three)}
+      ${grp('le', t('sumEarly'), t('sumEarlyS'), early)}
+      ${grp('lw', t('sumWeak'), t('sumWeakS'), weak)}`;
+    $('#summary-card').querySelectorAll('.schip').forEach(b => b.onclick = () => {
+      openId = b.dataset.id; renderTables();
+      const r = document.querySelector(`.row[data-id="${openId}"]`);
+      if (r) { const d = r.closest('details'); if (d) d.open = true; r.scrollIntoView({behavior:'smooth', block:'center'}); }
+    });
   }
 
   function renderLb(){
@@ -469,7 +556,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
   }
 
   function sectorRow(s, pos){
-    const tops = rankStocks(stocksByInd[s.id]||[]).slice(0, D.top_n);
+    const tops = rankStocks(vis(stocksByInd[s.id]||[])).slice(0, D.top_n);
     const [k1,k2] = D.rank_change.map(String);
     return `<div class="row ${openId===s.id?'open':''}" data-id="${s.id}">
       <div class="c-name name"><span class="title"><span class="gnum">${pos}</span><span class="grp">${esc(grpName(s.group))}</span><span class="dot">·</span>${esc(secName(s))}</span><small>${t('overall')} #${s.rank[N]} · ${s.n} ${t('stocks')} · <a class="etf" href="${tvUrl(s.etf)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.etf)}</a></small></div>
@@ -479,35 +566,51 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
     </div>${openId===s.id ? detail(s) : ''}`;
   }
 
-  function rsChart(s){
+  const RANGES = {1:21, 2:42, 3:63};
+  let RANGE = [1,2,3].includes(+store('range')) ? +store('range') : 3;
+  function cmpChart(s){
+    const n = Math.min(RANGES[RANGE], D.chart_dates.length), off = D.chart_dates.length - n;
+    const base = (arr) => { const a = arr.slice(off), b0 = a.find(v => v != null) || 1; return a.map(v => v == null ? null : v / b0 * 100); };
+    const sec = base(s.idx_series || s.rs_series), spy = base(D.spy_series || []), dates = D.chart_dates.slice(off);
     const narrow = window.innerWidth < 760;
-    const ys = s.rs_series, dates = D.chart_dates, W = narrow ? 360 : 640, H = narrow ? 200 : 170, L = 40, R = 10, T0 = 10, B = 22;
-    const vals = ys.filter(v => v!=null);
-    let lo = Math.min(100, ...vals), hi = Math.max(100, ...vals);
-    const pad = (hi-lo)*0.08 || 1; lo -= pad; hi += pad;
-    const X = i => L + i*(W-L-R)/(ys.length-1), Y = v => T0 + (hi-v)*(H-T0-B)/(hi-lo);
-    const path = ys.map((v,i) => v==null ? '' : `${i&&ys[i-1]!=null?'L':'M'}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join('');
+    const W = narrow ? 360 : 640, H = narrow ? 210 : 190, L = 40, R = 12, T0 = 12, B = 22;
+    const vals = [...sec, ...spy].filter(v => v != null);
+    let lo = Math.min(...vals), hi = Math.max(...vals);
+    const pad = (hi-lo)*0.1 || 1; lo -= pad; hi += pad;
+    const X = i => L + i*(W-L-R)/(n-1), Y = v => T0 + (hi-v)*(H-T0-B)/(hi-lo);
+    const line = arr => arr.map((v,i) => v==null ? '' : `${i&&arr[i-1]!=null?'L':'M'}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join('');
     const raw = (hi-lo)/4, mag = Math.pow(10, Math.floor(Math.log10(raw)));
     const step = [1,2,5,10].map(m => m*mag).find(v => v >= raw);
     const ticks = []; for (let v = Math.ceil(lo/step)*step; v <= hi; v += step) ticks.push(v);
-    const months = []; dates.forEach((d,i) => { if (i>0 && d.slice(5,7)!==dates[i-1].slice(5,7)) months.push([i, +d.slice(5,7)]); });
-    const last = vals[vals.length-1];
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="RS ${esc(secName(s))}" data-id="${s.id}">
+    const marks = [];
+    dates.forEach((d,i) => { const prev = dates[i-1]; if (i > 0 && (RANGE === 1 ? (i % 5 === 0) : d.slice(5,7) !== prev.slice(5,7))) marks.push(i); });
+    const lab = i => RANGE === 1 ? `${+dates[i].slice(5,7)}/${+dates[i].slice(8)}` : t('month')(+dates[i].slice(5,7));
+    const ls = sec[sec.length-1], lp = spy[spy.length-1];
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(secName(s))} vs S&P 500" data-id="${s.id}">
       ${ticks.map(v => `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--text-3)">${+v.toFixed(2)}</text>`).join('')}
       <line x1="${L}" x2="${W-R}" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--text-3)" stroke-dasharray="3 3"/>
-      ${months.filter(([i]) => X(i) < W-R-22).map(([i,m]) => `<text x="${X(i)}" y="${H-6}" font-size="11" fill="var(--text-3)">${t('month')(m)}</text>`).join('')}
-      <path d="${path}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
-      <circle cx="${X(ys.length-1)}" cy="${Y(last)}" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+      ${marks.filter(i => X(i) < W-R-24).map(i => `<text x="${X(i)}" y="${H-6}" font-size="11" fill="var(--text-3)" text-anchor="middle">${lab(i)}</text>`).join('')}
+      <path d="${line(spy)}" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-linejoin="round"/>
+      <path d="${line(sec)}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
+      ${lp != null ? `<circle cx="${X(n-1)}" cy="${Y(lp)}" r="4" fill="var(--text-3)" stroke="var(--surface)" stroke-width="2"/>` : ''}
+      <circle cx="${X(n-1)}" cy="${Y(ls)}" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
       <line class="xh" x1="0" x2="0" y1="${T0}" y2="${H-B}" stroke="var(--text-3)" visibility="hidden"/>
-      <rect x="${L}" y="${T0}" width="${W-L-R}" height="${H-T0-B}" fill="transparent" class="hit"/>
+      <rect x="${L}" y="${T0}" width="${W-L-R}" height="${H-T0-B}" fill="transparent" class="hit" data-off="${off}" data-n="${n}"/>
     </svg>`;
   }
+  const chartHead = s => {
+    const n = Math.min(RANGES[RANGE], D.chart_dates.length), off = D.chart_dates.length - n;
+    const a = (s.idx_series || [])[off], b = (s.idx_series || []).at(-1), c = (D.spy_series || [])[off], d = (D.spy_series || []).at(-1);
+    const rs = a && c ? (b/a - 1) : null, rp = c ? (d/c - 1) : null;
+    return `<div class="chead"><div class="legend"><span><i style="background:var(--accent)"></i>${esc(secName(s))} <b>${pct(rs)}</b></span><span><i style="background:var(--text-3)"></i>S&P 500 (SPY) <b>${pct(rp)}</b></span>${info('cmp')}</div>
+      <div class="seg rng" role="group">${[1,2,3].map(m => `<button aria-pressed="${m===RANGE}" data-m="${m}">${t('mo')(m)}</button>`).join('')}</div></div>`;
+  };
 
   const lowBetaTag = () => `<span class="tag">${t('lowbeta')}</span>${info('beta')}`;
 
   function detail(s){
     const L60 = String(D.long_lookback);
-    const rows = rankStocks(stocksByInd[s.id]||[]).map(x => `<tr>
+    const rows = rankStocks(vis(stocksByInd[s.id]||[])).map(x => `<tr>
       <td>${tk(x)}${x.dlike ? lowBetaTag() : ''}</td>
       <td>${x.hl ? `<span class="flag ok">${t('held')}</span>` : `<span class="flag no">${t('broke')}</span>`}</td>
       <td>${x.lead ? `<span class="flag ok">${t('lead')}</span>` : x.rh ? `<span class="flag ok">${t('newHigh')}</span>` : '<span class="flag no">–</span>'}</td>
@@ -516,7 +619,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       <td>${pct(x.d50)}</td><td>${x.beta ?? '–'}</td><td>$${x.p}</td></tr>`).join('');
     return `<div class="detail">
       <div class="detail-top">
-        <div class="chart"><div class="cap">${t('rsCap')(D.chart_dates.length)}${info('rsline')}</div>${rsChart(s)}</div>
+        <div class="chart">${chartHead(s)}${cmpChart(s)}</div>
         <div class="dfacts">
           <span>${t('rel60')}</span><b>${pct(s.rel[L60])}</b>
           <span>${t('rshighN')}</span><b>${s.rs_high_n} / ${s.n}</b>
@@ -553,7 +656,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
     document.querySelectorAll('[data-export]').forEach(b => b.onclick = e => {
       e.stopPropagation();
       const s = D.sectors.find(x => x.id === b.dataset.export);
-      exportList(rankStocks(stocksByInd[s.id]||[]), s.id);
+      exportList(rankStocks(vis(stocksByInd[s.id]||[])), s.id);
     });
     bindCharts();
   }
@@ -561,7 +664,7 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
   function renderWeak(){
     const sorted = D.sectors.slice().sort((a,b) => b.score[N] - a.score[N]);
     const weakIds = new Set(sorted.slice(Math.ceil(sorted.length/2)).map(s => s.id));
-    const list = D.stocks.filter(s => weakIds.has(s.ind) && s.hl && s.rh)
+    const list = vis(D.stocks).filter(s => weakIds.has(s.ind) && s.hl && s.rh)
       .sort((a,b) => (b.rel[N]??-9) - (a.rel[N]??-9)).slice(0, 20);
     $('#weak').innerHTML = list.length ? `<div class="tblwrap"><table class="m"><thead><tr><th>${t('ticker')}</th><th style="text-align:left">${t('sector')}</th><th>${t('rel')(N)}${info('rel')}</th><th>${t('rs')}${info('lead')}</th><th>${t('vd')}${info('vd')}</th><th>${t('beta')}${info('beta')}</th></tr></thead><tbody>` +
       list.map(x => `<tr><td>${tk(x)}${x.dlike ? lowBetaTag() : ''}</td><td style="text-align:left">${esc(indName(x.ind))}</td><td>${pct(x.rel[N])}</td>
@@ -579,15 +682,17 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
   }
   $('#export-all').onclick = () => {
     const top = D.sectors.filter(s => !s.defensive).sort((a,b) => b.score[N]-a.score[N]).slice(0, 8);
-    exportList(top.flatMap(s => rankStocks(stocksByInd[s.id]||[]).slice(0, D.top_n)), `leaders_${N}d`);
+    exportList(top.flatMap(s => rankStocks(vis(stocksByInd[s.id]||[])).slice(0, D.top_n)), `leaders_${N}d`);
   };
 
   function bindCharts(){
     const tip = $('#tip');
+    document.querySelectorAll('.rng button').forEach(b => b.onclick = e => { e.stopPropagation(); RANGE = +b.dataset.m; store('range', RANGE); renderTables(); });
     document.querySelectorAll('.chart svg').forEach(svg => {
       const s = D.sectors.find(x => x.id === svg.dataset.id);
       const hit = svg.querySelector('.hit'), xh = svg.querySelector('.xh');
-      const n = s.rs_series.length, x0 = +hit.getAttribute('x'), w = +hit.getAttribute('width');
+      const off = +hit.dataset.off, n = +hit.dataset.n, x0 = +hit.getAttribute('x'), w = +hit.getAttribute('width');
+      const S = (s.idx_series || []).slice(off), P = (D.spy_series || []).slice(off);
       const move = ev => {
         const pt = svg.createSVGPoint(), e = ev.touches ? ev.touches[0] : ev;
         pt.x = e.clientX; pt.y = e.clientY;
@@ -595,9 +700,9 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
         const i = Math.max(0, Math.min(n-1, Math.round((p.x - x0)/w*(n-1))));
         const x = x0 + i*w/(n-1);
         xh.setAttribute('x1', x); xh.setAttribute('x2', x); xh.setAttribute('visibility','visible');
-        const v = s.rs_series[i];
-        tip.className = 'tip'; tip.textContent = `${D.chart_dates[i]} · RS ${v==null?'–':v.toFixed(1)}`;
-        tip.style.display = 'block'; tip.style.left = (e.clientX + 12) + 'px'; tip.style.top = (e.clientY - 28) + 'px';
+        const f = (arr) => arr[0] && arr[i] != null ? pct(arr[i]/arr[0] - 1) : '–';
+        tip.className = 'tip'; tip.textContent = `${D.chart_dates[off+i]} · ${secName(s)} ${f(S)} · SPY ${f(P)}`;
+        tip.style.display = 'block'; tip.style.left = Math.min(e.clientX + 12, window.innerWidth - tip.offsetWidth - 8) + 'px'; tip.style.top = (e.clientY - 30) + 'px';
       };
       const out = () => { xh.setAttribute('visibility','hidden'); tip.style.display = 'none'; };
       hit.addEventListener('mousemove', move); hit.addEventListener('touchmove', move, {passive:true});
@@ -628,11 +733,31 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
     window.addEventListener('scroll', () => { if (pinned) hide(); }, {passive:true});
   })();
 
+  // 每部分撳標題就收埋 / 打開，記住上次狀態
+  document.querySelectorAll('.coll').forEach(sec => {
+    const k = 'coll_' + sec.dataset.k;
+    if (store(k) === '1') sec.classList.add('collapsed');
+    const h = sec.querySelector('h2');
+    h.setAttribute('role','button'); h.setAttribute('tabindex','0');
+    const btn = document.createElement('span'); btn.className = 'ctog'; h.appendChild(btn);
+    sec._label = () => { btn.innerHTML = `<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`; btn.setAttribute('aria-label', sec.classList.contains('collapsed') ? t('expand') : t('collapse')); btn.title = btn.getAttribute('aria-label'); };
+    sec._label();
+    const toggle = () => {
+      sec.classList.toggle('collapsed'); sec._label();
+      store(k, sec.classList.contains('collapsed') ? '1' : '0');
+      h.setAttribute('aria-expanded', !sec.classList.contains('collapsed'));
+      if (sec.dataset.k === 'inflow' && !sec.classList.contains('collapsed')) renderInflow();
+    };
+    h.setAttribute('aria-expanded', !sec.classList.contains('collapsed'));
+    h.addEventListener('click', e => { if (e.target.closest('.showctl, .info, button')) return; toggle(); });
+    h.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === h){ e.preventDefault(); toggle(); } });
+  });
+  $('#lbtoggle').onclick = () => { HIDE_LB = !HIDE_LB; store('hideLB', HIDE_LB ? '1' : '0'); renderAll(); };
   document.querySelectorAll('#langsw button').forEach(b => b.onclick = () => { LANG = b.dataset.l; store('lang', LANG); renderAll(); });
   const hmRO = new ResizeObserver(() => renderInflow());
   hmRO.observe($('#heatmap'));
 
-  function renderAll(){ renderStatic(); renderRegime(); renderMacro(); renderLb(); renderInflow(); renderTables(); renderWeak(); }
+  function renderAll(){ renderStatic(); renderSummary(); renderRegime(); renderMacro(); renderLb(); renderInflow(); renderTables(); renderWeak(); }
   renderAll();
 })();
 </script>

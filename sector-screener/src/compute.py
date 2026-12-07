@@ -93,7 +93,7 @@ def sector_frame(px, members: pd.DataFrame, stocks: pd.DataFrame, bench, cfg):
         row["rs_high_n"] = int(st["rs_new_high"].sum())
         row["dv"] = float(st["dollar_vol"].sum())  # 成員 20 日平均成交額總和，熱力圖格仔大細用
         rows.append(row)
-        series[ind] = idx / spy
+        series[ind] = idx  # 等權重板塊指數
     return pd.DataFrame(rows).set_index("id"), series
 
 
@@ -136,11 +136,13 @@ def run_all(px, uni: pd.DataFrame, cfg, bench):
 
     chart_n = cfg["chart_days"]
     dates = [d.strftime("%Y-%m-%d") for d in px["close"].index[-chart_n:]]
+    spy_c = px["close"][bench].iloc[-chart_n:]
     sectors_out = []
     for ind in sec.index:
         info = INFO[ind]
-        s = series[ind].iloc[-chart_n:]
-        s = (s / s.iloc[0] * 100).round(2)
+        ix = series[ind].iloc[-chart_n:]
+        s = (ix / spy_c / (ix.iloc[0] / spy_c.iloc[0]) * 100).round(2)
+        ixn = (ix / ix.iloc[0] * 100).round(2)
         sectors_out.append({
             "id": ind, "name": info["name"], "group": info["group"], "etf": info["etf"],
             "defensive": info["group"] == DEFENSIVE_GROUP, "n": int(sec.at[ind, "n"]),
@@ -153,6 +155,7 @@ def run_all(px, uni: pd.DataFrame, cfg, bench):
             "breadth": round(sec.at[ind, "breadth"], 3), "holds": round(sec.at[ind, "holds"], 3),
             "rs_high": round(sec.at[ind, "rs_high"], 3), "rs_high_n": int(sec.at[ind, "rs_high_n"]), "dv": round(float(sec.at[ind, "dv"]) / 1e6, 1),
             "rs_series": [None if np.isnan(x) else float(x) for x in s.values],
+            "idx_series": [None if np.isnan(x) else float(x) for x in ixn.values],
         })
 
     dl = cfg["beta"]["defensive_like"]
@@ -182,6 +185,7 @@ def run_all(px, uni: pd.DataFrame, cfg, bench):
     return {
         "data_date": close.index[-1].strftime("%Y-%m-%d"),
         "chart_dates": dates,
+        "spy_series": [round(float(x), 2) for x in (spy_c / spy_c.iloc[0] * 100).values],
         "regime": regime(close[bench], cfg),
         "indices": indices,
         "group_order": GROUP_ORDER,

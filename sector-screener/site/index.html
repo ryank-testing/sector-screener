@@ -174,6 +174,10 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
 .sgrp .lab{font-size:13px;font-weight:700}
 .sgrp .lab small{display:block;font-weight:400;color:var(--text-3);font-size:11.5px;margin-top:2px}
 .schips{display:flex;flex-wrap:wrap;gap:6px}
+.srows{display:grid;gap:8px}
+.srow{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px;align-items:start}
+.stag{font-size:12px;color:var(--text-3);padding-top:6px}
+.srow+.srow{padding-top:8px;border-top:1px dashed var(--line)}
 .schip{border:1px solid var(--line-strong);background:var(--surface);color:var(--text);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer;text-align:left}
 .schip:hover{border-color:var(--accent)}
 .schip .sig{margin-left:6px;font-size:11.5px;color:var(--text-3)}
@@ -190,6 +194,20 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
 .coll.collapsed>:not(h2){display:none!important}
 .coll>h2.h-ctl{display:flex;flex-wrap:wrap;row-gap:8px}
 .coll>h2.h-ctl>span:first-child{flex:1 1 220px}
+.flow{padding-bottom:6px}
+.flow-h{font-size:14.5px;font-weight:700;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.flow-h .sub{font-weight:400;color:var(--text-2);font-size:13px;margin-left:6px}
+.flow-p{font-size:14px;line-height:1.6;color:var(--text);margin:0 0 10px}
+.fmx td,.fmx th{text-align:center}
+.fmx td:first-child,.fmx th:first-child{text-align:left}
+.fmx td{color:var(--text);font-weight:600}
+.fmx tbody tr{cursor:pointer}
+.fmx tbody tr:hover td:first-child{color:var(--accent)}
+.ftag{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.f-steady{color:var(--good)}.f-new{color:var(--warn)}.f-fading{color:var(--text-2)}.f-out{color:var(--neg)}.f-mixed{color:var(--text-3)}
+@media (max-width:600px){.fmx{font-size:12px}.fmx td,.fmx th{padding:6px 3px}.fmx td:first-child{white-space:normal}.fmx .grp{display:none}.ftag{font-size:10.5px;padding:1px 6px}}
+.sgrp.key{border:1px solid var(--accent);border-radius:10px;padding:10px;margin:6px 0;background:var(--accent-soft);position:relative}
+.keytag{grid-column:1/-1;font-size:11.5px;font-weight:700;color:var(--accent)}
 .langsw{display:inline-flex;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;margin-left:8px;vertical-align:middle}
 .langsw button{border:0;background:var(--surface);color:var(--text-2);padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
 .langsw button[aria-pressed=true]{background:var(--accent);color:#000;font-weight:700}
@@ -204,7 +222,10 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
   </header>
   <div id="demo" class="demo" hidden data-t="demo"></div>
 
-  <section class="card summary" id="summary-card"></section>
+  <section class="card summary coll" data-k="summary">
+    <h2 class="h-ctl"><span><span data-t="sumH"></span><span class="info" tabindex="0" data-tip="summary">i</span> <span class="sub" id="sum-date"></span></span></h2>
+    <div id="summary-body"></div>
+  </section>
   <section class="card" id="regime-card"></section>
   <section class="card" id="macro-card" hidden></section>
 
@@ -269,6 +290,23 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       macroWarn:'留意：債息急升，但而家最強嘅進攻型板塊屬科技類，兩者有矛盾，要睇佢守唔守得住。',
       macroNote:'數據：Yahoo Finance 同美聯儲 FRED。解釋用固定規則，係歷史上多數情況，唔係定律；唔會影響板塊評分。',
       collapse:'收埋', expand:'展開',
+      flH:'資金流向分析', jlH:'市況篩選', flKind:'流向', flKey:'而家市況最重要',
+      flTag:{steady:'持續流入', new:'新流入', fading:'流入減慢', out:'持續流出', mixed:'方向唔明'},
+      flSteady:(n,c)=>`資金持續流入 ${c} 個板塊，最強係${n}：5、10、20 日都跑贏大市。`,
+      flNew:n=>`新資金開始流入${n}：近 5 日轉強，但 20 日仲未跑贏，屬輪動早期。`,
+      flFading:n=>`${n}流入減慢：20 日仲跑贏，但近 5 日開始跑輸。`,
+      flOut:n=>`資金持續撤出${n}：5、10、20 日都跑輸。`,
+      flTilt:{off:'整體資金偏向進攻型板塊。', def:'整體資金偏向防守型板塊，市場避險情緒較重。', none:'暫時冇板塊三個時段都跑贏，資金方向未明。',
+        down_off:'跌市中資金仍流入進攻型板塊，呢啲係逆市吸資，最值得留意。', down_def:'跌市中資金躲入防守型板塊，屬典型避險，進攻型要等抗跌訊號。',
+        recover_off:'大市回穩，資金重返進攻型板塊，留意邊啲能夠持續跑贏。', recover_def:'大市回穩，但資金仍停留喺防守型板塊，反彈未必可靠。'},
+      offShort:'進攻型', defShort:'防守型',
+      jlLine:(r,m,rt)=>`市況：${r}${m ? '，宏觀' + m : ''}。${rt ? '指數正在再試前低，最緊要睇邊個守得住。' : ''}`,
+      jlResil:'抗跌、守住前低', jlResilS:'下跌段跌少過大市，而且大部分成員冇穿底', jlResilRetest:'指數再試前低，呢啲板塊守得住',
+      jlConf:'回穩後繼續跑贏', jlConfS:'抗跌之餘 5、10、20 日都跑贏，唔係反彈一日', jlConfDown:'大市未回穩，抗跌加持續跑贏，待回穩確認',
+      jlSolo:'板塊獨強', jlSoloS:'20 日跑贏 SPY、QQQ、IWM，而且多數成員一齊強',
+      jlTrap:'反彈陷阱', jlTrapS:'近 5 日彈得勁，但 20 日仲跑輸、大部分成員穿咗前低',
+      jlNames:{resist:'下跌段跌少過大市', holds:'≥ 60% 成員守住前低', persist:'5/10/20 日都跑贏', beatAll:'20 日跑贏 SPY、QQQ、IWM', broad:'≥ 60% 成員跑贏', bounce:'短線急彈但之前穿底'},
+      jlNote:'格仔入面個 % = 板塊成員喺下跌段平均跌少過大市幾多。門檻係起步值，未經歷史驗證；只係篩選，唔係買賣訊號。',
       sumH:'今日總結', sumAll:'四個訊號齊', sumAllS:'最值得落去揾入市點', sum3:'三個訊號', sum3S:'繼續觀察', sumEarly:'早期輪動', sumEarlyS:'短線急升，長線仲喺中下游', sumWeak:'轉弱警號', sumWeakS:'而家排頭，但排名開始跌',
       sumNone:'暫時冇', sigNames:['短線急升','持續向上','廣度夠','RS 新高'],
       sumLine:(r,m,c)=>`市況：${r}${m ? '，宏觀' + m : ''}。今日有 ${c} 個板塊四個訊號齊。`,
@@ -302,7 +340,8 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
         '<b>似防守</b>：唔屬防守板塊，但 60 日 beta 低過 0.7，抗跌可能只係因為波動細。',
         '股票池：S&amp;P 1500 加 Nasdaq 上市股票，股價 &gt; $10、20 日平均成交額 &gt; $2,000 萬。數據：Yahoo Finance，收市後更新。'],
       tips:{
-        summary:'今日總結：每日自動用四個條件篩板塊。①短線急升：5 日排名 10 日內升 ≥ 5 位；②持續向上：對比 10 日前同 20 日前排名都升咗；③廣度夠：≥ 60% 成員 20 日跑贏 SPY；④RS 新高：≥ 30% 成員 RS 線創 60 日新高。早期輪動 = 5 日排頭三分一但 20 日排下半；轉弱 = 而家頭 8 名但 10 日跌 ≥ 3 位。只係篩選，唔係買賣訊號。',
+        flow:'資金流向分析：將每個板塊嘅 5、10、20 日相對 SPY 表現擺埋一齊睇。持續流入 = 三個時段都跑贏；新流入 = 5 日跑贏而且強過 20 日，但 20 日仲未明顯跑贏；流入減慢 = 20 日跑贏但 5 日跑輸；持續流出 = 三個時段都跑輸。表格顏色越綠跑贏越多、越紅跑輸越多，撳一行打開嗰個板塊。',
+        summary:'今日總結（市況篩選）：①抗跌、守住前低 = 板塊成員喺 SPY 下跌段平均跌少過大市，而且 ≥ 60% 成員冇穿前低；②回穩後繼續跑贏 = ① 之上再加 5、10、20 日都跑贏 SPY，避免將反彈一日當龍頭；③板塊獨強 = 20 日回報高過 SPY、QQQ、IWM，而且 ≥ 60% 成員一齊跑贏，分清係板塊強定全市場強；④反彈陷阱 = 5 日跑贏超過 2%，但 20 日仲跑輸，而且少過 40% 成員守住前低。',
         score:'板塊分數 0–100。你揀嘅 N 日相對表現 30%、廣度 25%、守前低比例 20%、RS 新高比例 15%、60 日相對表現 10%，全部轉做百分位再加權。',
         rc:'排名變化：上面對比 10 日前，下面對比 20 日前，升咗幾多位。由尾升上嚟通常係資金開始流入。',
         rel:'N 日相對：板塊（成員等權重）N 日回報減 SPY 同期回報。正數 = 跑贏大市。',
@@ -326,6 +365,23 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
       macroWarn:'Watch: yields are jumping, yet the top offensive sector is in tech. That conflicts, so check whether it holds.',
       macroNote:'Data: Yahoo Finance and the Federal Reserve (FRED). Explanations use fixed rules based on what usually happens, not laws; they do not affect sector scores.',
       collapse:'Collapse', expand:'Expand',
+      flH:'Money Flow Analysis', jlH:'Regime Screen', flKind:'Flow', flKey:'Most relevant now',
+      flTag:{steady:'Steady inflow', new:'New inflow', fading:'Fading', out:'Steady outflow', mixed:'Unclear'},
+      flSteady:(n,c)=>`Money keeps flowing into ${c} sector${c===1?'':'s'}, led by ${n}: beating the market over 5, 10 and 20 days.`,
+      flNew:n=>`Fresh money is starting to move into ${n}: stronger over 5 days but not yet over 20, an early rotation.`,
+      flFading:n=>`Inflows are slowing in ${n}: still ahead over 20 days, but lagging over the last 5.`,
+      flOut:n=>`Money keeps leaving ${n}: lagging over 5, 10 and 20 days.`,
+      flTilt:{off:'Overall, flows favour offensive sectors.', def:'Overall, flows favour defensive sectors; the market is risk-averse.', none:'No sector is ahead on all three timeframes; direction is unclear.',
+        down_off:'Money is still flowing into offensive sectors during the decline: the strongest counter-trend signal to watch.', down_def:'In the decline, money is hiding in defensive sectors, a classic risk-off move; wait for resilience in offensive sectors.',
+        recover_off:'As the market stabilizes, money is returning to offensive sectors; watch which keep leading.', recover_def:'The market is stabilizing, but money is still parked in defensive sectors, so the bounce may not hold.'},
+      offShort:'Offensive', defShort:'Defensive',
+      jlLine:(r,m,rt)=>`Regime: ${r}${m ? ', macro ' + m : ''}.${rt ? ' The index is retesting its prior low, so what matters is who holds.' : ''}`,
+      jlResil:'Resilient, holding lows', jlResilS:'Fell less than the market in the down-leg, and most members held their prior low', jlResilRetest:'Index retesting its low; these sectors are holding',
+      jlConf:'Still leading after the bounce', jlConfS:'Resilient and beating SPY over 5, 10 and 20 days, not a one-day bounce', jlConfDown:'Market not stabilized yet; resilient and persistent, awaiting confirmation',
+      jlSolo:'Sector-specific strength', jlSoloS:'Beating SPY, QQQ and IWM over 20 days, with most members strong',
+      jlTrap:'Bounce traps', jlTrapS:'Sharp 5-day bounce, but still lagging over 20 days and most members broke their prior low',
+      jlNames:{resist:'Fell less than market in down-leg', holds:'≥ 60% holding prior low', persist:'Beating SPY on 5/10/20D', beatAll:'20D beats SPY, QQQ, IWM', broad:'≥ 60% of members beating SPY', bounce:'Sharp bounce after breaking lows'},
+      jlNote:'The % on each chip = how much less than the market the members fell, on average, in the down-leg. Thresholds are starting values, not back-tested; a screen, not a buy or sell signal.',
       sumH:'Daily Summary', sumAll:'All 4 signals', sumAllS:'Best candidates to look for entries', sum3:'3 signals', sum3S:'Keep watching', sumEarly:'Early rotation', sumEarlyS:'Short-term surge, still mid-to-low longer term', sumWeak:'Fading', sumWeakS:'Ranked near the top, but slipping',
       sumNone:'None right now', sigNames:['Short-term surge','Sustained climb','Good breadth','RS high'],
       sumLine:(r,m,c)=>`Regime: ${r}${m ? ', macro ' + m : ''}. ${c} sector${c===1?'':'s'} show all 4 signals today.`,
@@ -359,7 +415,8 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
         '<b>Low-beta</b>: not in a defensive sector, but 60-day beta below 0.7, so resilience may just reflect low volatility.',
         'Universe: S&amp;P 1500 plus Nasdaq-listed stocks, price &gt; $10, 20-day average trading value &gt; $20M. Data: Yahoo Finance, updated after the close.'],
       tips:{
-        summary:'Daily summary: sectors screened automatically on four conditions. (1) Short-term surge: 5-day rank up ≥ 5 places in 10 days; (2) Sustained climb: rank up versus both 10 and 20 days ago; (3) Good breadth: ≥ 60% of members beat SPY over 20 days; (4) RS high: ≥ 30% of members at a 60-day RS high. Early rotation = top third on 5-day but bottom half on 20-day; Fading = top 8 now but down ≥ 3 places in 10 days. A screen, not a buy or sell signal.',
+        flow:'Money flow analysis: each sector\'s 5, 10 and 20-day performance versus SPY, side by side. Steady inflow = ahead on all three; New inflow = ahead over 5 days and stronger than its 20-day, but not clearly ahead over 20 yet; Fading = ahead over 20 days but lagging over 5; Steady outflow = behind on all three. Greener cells = further ahead, redder = further behind. Tap a row to open that sector.',
+        summary:'Daily summary (regime screen): (1) Resilient = members fell less than SPY on average during the down-leg, and ≥ 60% held their prior low; (2) Still leading = (1) plus beating SPY over 5, 10 and 20 days, so a one-day bounce is not mistaken for leadership; (3) Sector-specific strength = 20-day return above SPY, QQQ and IWM with ≥ 60% of members beating SPY, separating sector strength from market strength; (4) Bounce traps = 5-day outperformance above 2% while still lagging over 20 days, with under 40% holding their prior low.',
         score:'Sector score 0–100: N-day relative performance 30%, breadth 25%, holding prior low 20%, RS high 15%, 60-day relative performance 10%, each as a percentile, then weighted.',
         rc:'Rank change: top line versus 10 days ago, bottom line versus 20 days ago. A climb from the bottom often means money starting to flow in.',
         rel:'N-day vs SPY: sector (equal-weight) N-day return minus SPY return. Positive = beating the market.',
@@ -461,40 +518,113 @@ details.macro[open] summary .arrow{transform:rotate(90deg)}
     card.querySelector('details').addEventListener('toggle', e => { macroOpen = e.target.open; store('macroOpen', macroOpen ? '1' : '0'); });
   }
 
-  function signals(s){
-    const [k1,k2] = D.rank_change.map(String);
-    return [
-      s.rank_chg[k1]['5'] >= 5,
-      s.rank_chg[k1]['5'] > 0 && s.rank_chg[k2]['5'] > 0,
-      s.breadth >= 0.6,
-      s.rs_high >= 0.3,
-    ];
+  // 今日總結：市況篩選（全部用板塊成員計）
+  function sectorFacts(s){
+    const mem = stocksByInd[s.id] || [];
+    const dls = mem.map(x => x.dl).filter(v => v != null);
+    const dl = dls.length ? dls.reduce((a,b) => a + b, 0) / dls.length : null;   // 下跌段平均相對 SPY
+    const ir = sym => { const i = D.indices.find(x => x.s === sym); return i ? i.ret['20'] : null; };
+    const spy = ir('SPY'), qqq = ir('QQQ'), iwm = ir('IWM');
+    const abs20 = spy == null ? null : s.rel['20'] + spy;
+    const others = [spy, qqq, iwm].filter(v => v != null);
+    return {
+      resist: dl != null && dl > 0,                       // 下跌段跌少過大市
+      holds: s.holds >= 0.6,                              // ≥ 60% 成員守住前低
+      persist: s.rel['5'] > 0 && s.rel['10'] > 0 && s.rel['20'] > 0,   // 5 / 10 / 20 日都跑贏
+      beatAll: abs20 != null && others.length && abs20 > Math.max(...others),  // 20 日跑贏 SPY、QQQ、IWM
+      broad: s.breadth >= 0.6,                            // ≥ 60% 成員一齊跑贏
+      bounce: s.rel['5'] > 0.02 && s.rel['20'] < 0 && s.holds < 0.4,     // 短線反彈但之前穿底
+      dl
+    };
   }
   function renderSummary(){
-    const k1 = String(D.rank_change[0]), total = D.sectors.length;
-    const all = [], three = [];
-    D.sectors.forEach(s => { const c = signals(s).filter(Boolean).length; if (c === 4) all.push(s); else if (c === 3) three.push(s); });
-    const by5 = (a,b) => b.score['5'] - a.score['5'];
-    all.sort(by5); three.sort(by5);
-    const early = D.sectors.filter(s => s.rank['5'] <= Math.ceil(total/3) && s.rank['20'] > total/2).sort(by5);
-    const weak = D.sectors.filter(s => s.rank['5'] <= 8 && s.rank_chg[k1]['5'] <= -3).sort(by5);
-    const chip = s => {
-      const sg = signals(s), names = t('sigNames');
-      const title = names.map((n,i) => (sg[i] ? '✓ ' : '✗ ') + n).join(' · ');
-      return `<button class="schip" data-id="${s.id}" title="${esc(title)}">${esc(secName(s))}<span class="sig">${sg.filter(Boolean).length}/4</span></button>`;
+    const by5 = (a,b) => b.score[N] - a.score[N];
+    const F = Object.fromEntries(D.sectors.map(s => [s.id, sectorFacts(s)]));
+    const resil = D.sectors.filter(s => F[s.id].resist && F[s.id].holds).sort(by5);
+    const confirmed = resil.filter(s => F[s.id].persist);
+    const solo = D.sectors.filter(s => F[s.id].beatAll && F[s.id].broad).sort(by5);
+    const traps = D.sectors.filter(s => F[s.id].bounce).sort(by5);
+    const st = D.regime.state;
+    const chip = (s, keys) => {
+      const f = F[s.id], names = t('jlNames');
+      const title = keys.map(k => (f[k] ? '✓ ' : '✗ ') + names[k]).join(' · ');
+      return `<button class="schip" data-id="${s.id}" title="${esc(title)}">${esc(secName(s))}${f.dl != null ? `<span class="sig">${pct(f.dl)}</span>` : ''}</button>`;
     };
-    const grp = (cls, lab, sub, list) => `<div class="sgrp"><div class="lab ${cls}">${lab}<small>${sub}</small></div><div class="schips">${list.length ? list.map(chip).join('') : `<span class="empty" style="padding:0">${t('sumNone')}</span>`}</div></div>`;
+    const grp = (cls, lab, sub, list, keys) => {
+      const off = list.filter(s => !s.defensive), def = list.filter(s => s.defensive);
+      const row = (tag, l) => `<div class="srow"><span class="stag">${tag}</span><div class="schips">${l.length ? l.map(s => chip(s, keys)).join('') : `<span class="empty" style="padding:0">${t('sumNone')}</span>`}</div></div>`;
+      return `<div class="sgrp"><div class="lab ${cls}">${lab}<small>${sub}</small></div><div class="srows">${row(t('offShort'), off)}${row(t('defShort'), def)}</div></div>`;
+    };
     const M = D.macro;
-    $('#summary-card').innerHTML = `<h2>${t('sumH')}${info('summary')} <span class="sub">${esc(D.data_date)}</span></h2>
-      <p class="sline">${esc(t('sumLine')(t('regime')[D.regime.state], M && M.items && M.items.length ? t('macroTone')[M.tone] : '', all.length))}</p>
-      ${grp('l4', t('sumAll'), t('sumAllS'), all)}
-      ${grp('l3', t('sum3'), t('sum3S'), three)}
-      ${grp('le', t('sumEarly'), t('sumEarlyS'), early)}
-      ${grp('lw', t('sumWeak'), t('sumWeakS'), weak)}`;
-    $('#summary-card').querySelectorAll('.schip').forEach(b => b.onclick = () => {
+    $('#sum-date').textContent = D.data_date;
+
+    // ---- 資金流向分析：5 / 10 / 20 日一齊睇 ----
+    const r = (x, n) => x.rel[String(n)];
+    const flowOf = x => {
+      const a = r(x,5), b = r(x,10), c = r(x,20);
+      if (a > 0 && b > 0 && c > 0) return 'steady';
+      if (a > 0 && a > c && c <= 0.01) return 'new';
+      if (c > 0 && a < 0) return 'fading';
+      if (a < 0 && b < 0 && c < 0) return 'out';
+      return 'mixed';
+    };
+    const strength = x => r(x,5) + r(x,10) + r(x,20);
+    const FL = {steady:[], new:[], fading:[], out:[], mixed:[]};
+    D.sectors.forEach(x => FL[flowOf(x)].push(x));
+    FL.steady.sort((a,b) => strength(b) - strength(a));
+    FL.new.sort((a,b) => (r(b,5) - r(b,20)) - (r(a,5) - r(a,20)));
+    FL.fading.sort((a,b) => r(a,5) - r(b,5));
+    FL.out.sort((a,b) => strength(a) - strength(b));
+    const names = l => LANG === 'en' ? l.slice(0, 3).map(x => secName(x)).join('; ') : l.slice(0, 3).map(x => `「${secName(x)}」`).join('');
+    const defShare = FL.steady.length ? FL.steady.filter(x => x.defensive).length / FL.steady.length : 0;
+    const tilt = !FL.steady.length ? 'none' : defShare >= 0.5 ? 'def' : 'off';
+    const sentences = [];
+    if (FL.steady.length) sentences.push(t('flSteady')(names(FL.steady), FL.steady.length));
+    if (FL.new.length) sentences.push(t('flNew')(names(FL.new)));
+    if (FL.fading.length) sentences.push(t('flFading')(names(FL.fading)));
+    if (FL.out.length) sentences.push(t('flOut')(names(FL.out)));
+    sentences.push(t('flTilt')[st + '_' + tilt] || t('flTilt')[tilt]);
+
+    // 矩陣：資金最強 + 新流入嘅板塊，5 / 10 / 20 日相對表現
+    const pick = [...FL.steady.slice(0, 5), ...FL.new.slice(0, 3)];
+    const cell = v => {
+      const k = Math.min(Math.abs(v) / 0.08, 1);
+      const bg = v >= 0 ? `rgba(34,211,107,${0.12 + 0.55*k})` : `rgba(255,90,82,${0.12 + 0.55*k})`;
+      return `<td style="background:${bg}">${pct(v)}</td>`;
+    };
+    const tag = x => `<span class="ftag f-${flowOf(x)}">${t('flTag')[flowOf(x)]}</span>`;
+    const matrix = pick.length ? `<div class="tblwrap"><table class="m fmx"><thead><tr><th>${t('sector')}</th><th>${t('flKind')}</th><th>5D</th><th>10D</th><th>20D</th></tr></thead><tbody>
+      ${pick.map(x => `<tr data-id="${x.id}"><td><span class="grp">${esc(grpName(x.group))} · </span>${esc(secName(x))}</td><td>${tag(x)}</td>${cell(r(x,5))}${cell(r(x,10))}${cell(r(x,20))}</tr>`).join('')}
+      </tbody></table></div>` : '';
+
+    // 篩選組別跟市況排次序：跌市 → 抗跌；回穩 → 回穩後跑贏；升市 → 板塊獨強
+    const G = {
+      resil: grp('l4', t('jlResil'), D.regime.retest_low ? t('jlResilRetest') : t('jlResilS'), resil, ['resist','holds']),
+      conf: grp('l3', t('jlConf'), st === 'down' ? t('jlConfDown') : t('jlConfS'), confirmed, ['resist','holds','persist']),
+      solo: grp('le', t('jlSolo'), t('jlSoloS'), solo, ['beatAll','broad']),
+      trap: grp('lw', t('jlTrap'), t('jlTrapS'), traps, ['bounce'])
+    };
+    const order = st === 'down' ? ['resil','conf','solo','trap'] : st === 'recover' ? ['conf','resil','solo','trap'] : ['solo','conf','resil','trap'];
+    const first = G[order[0]].replace('<div class="sgrp">', `<div class="sgrp key"><div class="keytag">${t('flKey')}</div>`);
+
+    $('#summary-body').innerHTML = `
+      <div class="flow">
+        <div class="flow-h">${t('flH')}<span class="info" tabindex="0" data-tip="flow">i</span></div>
+        <p class="flow-p">${sentences.map(esc).join(' ')}</p>
+        ${matrix}
+      </div>
+      <div class="flow-h" style="margin-top:14px">${t('jlH')}<span class="sub">${esc(t('jlLine')(t('regime')[st], M && M.items && M.items.length ? t('macroTone')[M.tone] : '', D.regime.retest_low))}</span></div>
+      ${first}${order.slice(1).map(k => G[k]).join('')}
+      <p class="mnote">${t('jlNote')}</p>`;
+    $('#summary-body').querySelectorAll('.fmx tr[data-id]').forEach(tr => tr.onclick = () => {
+      openId = tr.dataset.id; renderTables();
+      const row = document.querySelector(`.row[data-id="${openId}"]`);
+      if (row) { const sec = row.closest('.coll'); if (sec && sec.classList.contains('collapsed')) sec.querySelector('h2').click(); const d = row.closest('details'); if (d) d.open = true; row.scrollIntoView({behavior:'smooth', block:'center'}); }
+    });
+    $('#summary-body').querySelectorAll('.schip').forEach(b => b.onclick = () => {
       openId = b.dataset.id; renderTables();
       const r = document.querySelector(`.row[data-id="${openId}"]`);
-      if (r) { const d = r.closest('details'); if (d) d.open = true; r.scrollIntoView({behavior:'smooth', block:'center'}); }
+      if (r) { const sec = r.closest('.coll'); if (sec && sec.classList.contains('collapsed')) sec.querySelector('h2').click(); const d = r.closest('details'); if (d) d.open = true; r.scrollIntoView({behavior:'smooth', block:'center'}); }
     });
   }
 
